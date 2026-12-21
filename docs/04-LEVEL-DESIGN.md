@@ -2,7 +2,7 @@
 ## Level Design Document: Avarta, Spatial Structure and Encounter Progression
 
 **Document:** WH-LD-001  
-**Version:** 2.0  
+**Version:** 2.1  
 **Status:** Reconstructed spatial baseline  
 **Companion documents:** [SRS](01-SRS.md) · [Design Bible](02-DESIGN-BIBLE.md) · [Narrative Bible](03-NARRATIVE.md) · [Character Sketches](05-CHARACTER-SKETCHES.md) · [Screenplay](06-SCREENPLAY.md)
 
@@ -130,30 +130,38 @@ The Moon, Mercury, Venus, Sun, Mars, Jupiter, Saturn, Fixed Stars and Primum Mob
 
 # 4. High-level route and timing
 
-| Scene ID | Realm / segment | Location | Target time |
-|---|---|---|---:|
-| PRO-01 | Prologue | The Last Room | 15–20 min |
-| INF-01 | Circles: Vestibule and Limbo | Kajalvan, Saankri Pol, Nirvar Aangan | 15–20 min |
-| INF-02 | Circles 2–3 | Rangmahal, Chulha Bazaar | 15–20 min |
-| INF-03 | Circles 4–5 | Lohar Maidan, Kansar Nala | 10–15 min |
-| INF-04 | Circle 6 | Rakhkot ke Garbh | 10–15 min |
-| INF-05 | Circle 7 | Tridhar Ghati | 15–20 min |
-| INF-06 | Circle 8 | Bhitar Kot and ten trenches | 20–25 min |
-| INF-07 | Circle 9 | Neel Sar | 10–15 min |
-| PUR-01 | Ante-Purgatory | Khar Pat | 15–20 min |
-| PUR-02 | Seven terraces | Savan Dungar | 30–40 min |
-| PUR-03 | Earthly Paradise | Vasantara | 15–20 min |
-| PAR-01 | Spheres 1–3 | Taraval | 15–20 min |
-| PAR-02 | Spheres 4–8 | Sukhavan | 25–35 min |
-| PAR-03 | Sphere 9 and Empyrean | Antar Pol, Anant Aangan | 15–20 min |
+The expected first playthrough is designed for **5 hours 10 minutes (310 minutes)**. The normal first-playthrough tolerance is **5 hours to 5 hours 25 minutes**, depending on exploration speed, puzzle-solving and dialogue choices. Optional discoveries and fully explored dialogue branches may add approximately 20–35 minutes.
 
-The estimate leaves room for optional conversations and discoveries while keeping the typical first playthrough below five hours.
+These are production budgets, not guarantees. They must be validated through timed playtests with players who have not seen the levels before. Do not make the game reach the target through forced walking, repeated backtracking, unskippable exposition or inflated interaction animations.
+
+| Sequence ID | Realm / segment | Location | Target time |
+|---|---|---|---:|
+| PRO-01 | Prologue | The Last Room | 18 min |
+| INF-01 | Inferno: Dark Wood, Vestibule and Limbo | Kajalvan, Saankri Pol, Nirvar Aangan | 20 min |
+| INF-02 | Inferno: Circles 2–3 | Rangmahal, Chulha Bazaar | 20 min |
+| INF-03 | Inferno: Circles 4–5 | Lohar Maidan, Kansar Nala | 15 min |
+| INF-04 | Inferno: Circle 6 | Rakhkot ke Garbh | 15 min |
+| INF-05 | Inferno: Circle 7 | Tridhar Ghati | 18 min |
+| INF-06 | Inferno: Circle 8 | Bhitar Kot | 32 min |
+| INF-07 | Inferno: Circle 9 | Neel Sar | 15 min |
+| PUR-01 | Purgatorio: Ante-Purgatory | Khar Pat | 20 min |
+| PUR-02 | Purgatorio: Seven terraces | Savan Dungar | 44 min |
+| PUR-03 | Purgatorio: Earthly Paradise | Vasantara | 18 min |
+| PAR-01 | Paradiso: Spheres 1–3 | Taraval | 22 min |
+| PAR-02 | Paradiso: Spheres 4–8 | Sukhavan | 35 min |
+| PAR-03 | Paradiso: Sphere 9 and Empyrean | Antar Pol, Anant Aangan | 18 min |
+
+**Total expected route: 310 minutes / 5 hours 10 minutes.**
+
+The sequence IDs above are level containers, not individual dramatic scenes. The screenplay contains 61 individually identified scene units within those containers, plus two mutually exclusive endings.
 
 # 5. Scene and screenplay linking contract
 
-Every scene ID is stable. The Screenplay uses the same ID and location wording in its heading. Links below are canonical anchors and must be updated only if the Screenplay heading changes.
+Every parent sequence ID identifies a playable level container. Every child scene ID identifies a distinct dramatic beat with its own location, trigger, cast, player activity, dialogue or environmental event and target duration. The story is authored around 61 child scene units, not 16 monolithic scenes.
 
-| Scene ID | Screenplay section |
+## 5.1 Sequence-level screenplay links
+
+| Sequence ID | Screenplay section |
 |---|---|
 | PRO-01 | [The Farewell](06-SCREENPLAY.md#pro-01-the-farewell) |
 | INF-01 | [Kajalvan, Saankri Pol and Nirvar Aangan](06-SCREENPLAY.md#inf-01-kajalvan-saankri-pol-and-nirvar-aangan) |
@@ -171,6 +179,76 @@ Every scene ID is stable. The Screenplay uses the same ID and location wording i
 | PAR-03 | [Antar Pol and Anant Aangan](06-SCREENPLAY.md#par-03-antar-pol-and-anant-aangan) |
 | END-FALL | [The Fall](06-SCREENPLAY.md#end-fall-the-fall) |
 | END-EMBRACE | [The Embrace](06-SCREENPLAY.md#end-embrace-the-embrace) |
+
+## 5.2 Detailed dramatic scene register
+
+The target time includes traversal, observation, puzzle-solving and conversation. It does not mean uninterrupted dialogue. Branch times are mutually exclusive. Timing estimates are to be validated in playtests.
+
+| Dramatic scene ID | Scene | Location | Target | Screenplay |
+|---|---|---|---:|---|
+| PRO-01-S01 | Arrival and recognition | Dharaval, The Last Room | 6 min | [Open scene](06-SCREENPLAY.md#pro-01-s01-arrival-and-recognition) |
+| PRO-01-S02 | The offer and refusal | Dharaval, The Last Room | 12 min | [Open scene](06-SCREENPLAY.md#pro-01-s02-the-offer-and-refusal) |
+| INF-01-S01 | The guide in Kajalvan | Kajalvan / Saankri Pol / Nirvar Aangan | 4 min | [Open scene](06-SCREENPLAY.md#inf-01-s01-the-guide-in-kajalvan) |
+| INF-01-S02 | The three shapes | Kajalvan / Saankri Pol / Nirvar Aangan | 4 min | [Open scene](06-SCREENPLAY.md#inf-01-s02-the-three-shapes) |
+| INF-01-S03 | Saankri Pol and the Banner-Chasers | Kajalvan / Saankri Pol / Nirvar Aangan | 4 min | [Open scene](06-SCREENPLAY.md#inf-01-s03-saankri-pol-and-the-banner-chasers) |
+| INF-01-S04 | Aakhri Deorhi and the Ferryman | Kajalvan / Saankri Pol / Nirvar Aangan | 4 min | [Open scene](06-SCREENPLAY.md#inf-01-s04-aakhri-deorhi-and-the-ferryman) |
+| INF-01-S05 | Nirvar Aangan and the Weaver | Kajalvan / Saankri Pol / Nirvar Aangan | 4 min | [Open scene](06-SCREENPLAY.md#inf-01-s05-nirvar-aangan-and-the-weaver) |
+| INF-02-S01 | The Wind of Spectacle | Rangmahal / Chulha Bazaar | 6 min | [Open scene](06-SCREENPLAY.md#inf-02-s01-the-wind-of-spectacle) |
+| INF-02-S02 | The Lovers of Rangmahal | Rangmahal / Chulha Bazaar | 5 min | [Open scene](06-SCREENPLAY.md#inf-02-s02-the-lovers-of-rangmahal) |
+| INF-02-S03 | Chulha Bazaar and Piuba | Rangmahal / Chulha Bazaar | 9 min | [Open scene](06-SCREENPLAY.md#inf-02-s03-chulha-bazaar-and-piuba) |
+| INF-03-S01 | The Twin Wheels | Lohar Maidan / Kansar Nala | 8 min | [Open scene](06-SCREENPLAY.md#inf-03-s01-the-twin-wheels) |
+| INF-03-S02 | Kansar Nala | Lohar Maidan / Kansar Nala | 7 min | [Open scene](06-SCREENPLAY.md#inf-03-s02-kansar-nala) |
+| INF-04-S01 | Arrival at the Lower Citadel | Rakhkot ke Garbh | 2 min | [Open scene](06-SCREENPLAY.md#inf-04-s01-arrival-at-the-lower-citadel) |
+| INF-04-S02 | Main confrontation | Rakhkot ke Garbh | 7 min | [Open scene](06-SCREENPLAY.md#inf-04-s02-main-confrontation) |
+| INF-04-S03 | Optional questions | Rakhkot ke Garbh | 4 min | [Open scene](06-SCREENPLAY.md#inf-04-s03-optional-questions) |
+| INF-04-S04 | Exit | Rakhkot ke Garbh | 2 min | [Open scene](06-SCREENPLAY.md#inf-04-s04-exit) |
+| INF-05-S01 | Lohit Ghat | Lohit Ghat / Kantar Van / Rakhpaat | 6 min | [Open scene](06-SCREENPLAY.md#inf-05-s01-lohit-ghat) |
+| INF-05-S02 | Kantar Van | Lohit Ghat / Kantar Van / Rakhpaat | 4 min | [Open scene](06-SCREENPLAY.md#inf-05-s02-kantar-van) |
+| INF-05-S03 | Rakhpaat and Brijeshwar Lahiri | Lohit Ghat / Kantar Van / Rakhpaat | 8 min | [Open scene](06-SCREENPLAY.md#inf-05-s03-rakhpaat-and-brijeshwar-lahiri) |
+| INF-06-S01 | Entering the machine | Bhitar Kot | 2 min | [Open scene](06-SCREENPLAY.md#inf-06-s01-entering-the-machine) |
+| INF-06-S02 | Rangrez Chowk | Bhitar Kot | 2 min | [Open scene](06-SCREENPLAY.md#inf-06-s02-rangrez-chowk) |
+| INF-06-S03 | Bhadra Kothi and Mahant Bhanudaas | Bhitar Kot | 4 min | [Open scene](06-SCREENPLAY.md#inf-06-s03-bhadra-kothi-and-mahant-bhanudaas) |
+| INF-06-S04 | Ravayat Daptar and the backward record | Bhitar Kot | 3 min | [Open scene](06-SCREENPLAY.md#inf-06-s04-ravayat-daptar-and-the-backward-record) |
+| INF-06-S05 | Kalbeli Kacheri and Manak Mahal | Bhitar Kot | 3 min | [Open scene](06-SCREENPLAY.md#inf-06-s05-kalbeli-kacheri-and-manak-mahal) |
+| INF-06-S06 | Dohra Bhandar, Vag Dalan and Janjal Gali | Bhitar Kot | 3 min | [Open scene](06-SCREENPLAY.md#inf-06-s06-dohra-bhandar-vag-dalan-and-janjal-gali) |
+| INF-06-S07 | The Woman with the Petition | Bhitar Kot | 5 min | [Open scene](06-SCREENPLAY.md#inf-06-s07-the-woman-with-the-petition) |
+| INF-06-S08 | The Young Convenor and the Lawyer from the Cattle Road | Bhitar Kot | 4 min | [Open scene](06-SCREENPLAY.md#inf-06-s08-the-young-convenor-and-the-lawyer-from-the-cattle-road) |
+| INF-06-S09 | Sanad Kothi and the missing page | Bhitar Kot | 3 min | [Open scene](06-SCREENPLAY.md#inf-06-s09-sanad-kothi-and-the-missing-page) |
+| INF-06-S10 | Janmela Chowk and the public tally wall | Bhitar Kot | 2 min | [Open scene](06-SCREENPLAY.md#inf-06-s10-janmela-chowk-and-the-public-tally-wall) |
+| INF-06-S11 | The archive choice | Bhitar Kot | 1 min | [Open scene](06-SCREENPLAY.md#inf-06-s11-the-archive-choice) |
+| INF-07-S01 | The descent to the lake | Neel Sar | 3 min | [Open scene](06-SCREENPLAY.md#inf-07-s01-the-descent-to-the-lake) |
+| INF-07-S02 | The three reflections | Neel Sar | 2 min | [Open scene](06-SCREENPLAY.md#inf-07-s02-the-three-reflections) |
+| INF-07-S03 | Carrying the record | Neel Sar | 10 min | [Open scene](06-SCREENPLAY.md#inf-07-s03-carrying-the-record) |
+| PUR-01-S01 | The shore and the Former Editor | Khar Pat | 4 min | [Open scene](06-SCREENPLAY.md#pur-01-s01-the-shore-and-the-former-editor) |
+| PUR-01-S02 | The Court Poet | Khar Pat | 3 min | [Open scene](06-SCREENPLAY.md#pur-01-s02-the-court-poet) |
+| PUR-01-S03 | The Singer of the Western Province | Khar Pat | 3 min | [Open scene](06-SCREENPLAY.md#pur-01-s03-the-singer-of-the-western-province) |
+| PUR-01-S04 | Dev's lament for the western province | Khar Pat | 8 min | [Open scene](06-SCREENPLAY.md#pur-01-s04-devs-lament-for-the-western-province) |
+| PUR-01-S05 | The province as memory, not verdict | Khar Pat | 2 min | [Open scene](06-SCREENPLAY.md#pur-01-s05-the-province-as-memory-not-verdict) |
+| PUR-02-S01 | Rudrai — Pride | Savan Dungar | 6 min | [Open scene](06-SCREENPLAY.md#pur-02-s01-rudrai-pride) |
+| PUR-02-S02 | Nimri Ghat — Envy | Savan Dungar | 6 min | [Open scene](06-SCREENPLAY.md#pur-02-s02-nimri-ghat-envy) |
+| PUR-02-S03 | Dhuvar — Wrath | Savan Dungar | 7 min | [Open scene](06-SCREENPLAY.md#pur-02-s03-dhuvar-wrath) |
+| PUR-02-S04 | Baval Dhaar — Sloth | Savan Dungar | 4 min | [Open scene](06-SCREENPLAY.md#pur-02-s04-baval-dhaar-sloth) |
+| PUR-02-S05 | Kansari Kot — Avarice and Prodigality | Savan Dungar | 6 min | [Open scene](06-SCREENPLAY.md#pur-02-s05-kansari-kot-avarice-and-prodigality) |
+| PUR-02-S06 | Amrai — Gluttony | Savan Dungar | 5 min | [Open scene](06-SCREENPLAY.md#pur-02-s06-amrai-gluttony) |
+| PUR-02-S07 | Sanjh Dari — Borrowed Identity | Savan Dungar | 5 min | [Open scene](06-SCREENPLAY.md#pur-02-s07-sanjh-dari-borrowed-identity) |
+| PUR-02-S08 | Virgil's farewell | Savan Dungar | 5 min | [Open scene](06-SCREENPLAY.md#pur-02-s08-virgils-farewell) |
+| PUR-03-S01 | Beatrice at the garden threshold | Vasantara | 4 min | [Open scene](06-SCREENPLAY.md#pur-03-s01-beatrice-at-the-garden-threshold) |
+| PUR-03-S02 | The two streams | Vasantara | 7 min | [Open scene](06-SCREENPLAY.md#pur-03-s02-the-two-streams) |
+| PUR-03-S03 | Gayatri's memory | Vasantara | 7 min | [Open scene](06-SCREENPLAY.md#pur-03-s03-gayatris-memory) |
+| PAR-01-S01 | Sphere 1 — The Moon: Imperfect Courage | Taraval | 5 min | [Open scene](06-SCREENPLAY.md#par-01-s01-sphere-1-the-moon-imperfect-courage) |
+| PAR-01-S02 | The Teacher Poet | Taraval | 7 min | [Open scene](06-SCREENPLAY.md#par-01-s02-the-teacher-poet) |
+| PAR-01-S03 | Sphere 2 — Mercury: Measured Ambition | Taraval | 4 min | [Open scene](06-SCREENPLAY.md#par-01-s03-sphere-2-mercury-measured-ambition) |
+| PAR-01-S04 | Sphere 3 — Venus: Transformed Passion | Taraval | 6 min | [Open scene](06-SCREENPLAY.md#par-01-s04-sphere-3-venus-transformed-passion) |
+| PAR-02-S01 | Sphere 4 — The Sun: The Two Garlands | Sukhavan | 6 min | [Open scene](06-SCREENPLAY.md#par-02-s01-sphere-4-the-sun-the-two-garlands) |
+| PAR-02-S02 | The Reforming Lexicographer | Sukhavan | 4 min | [Open scene](06-SCREENPLAY.md#par-02-s02-the-reforming-lexicographer) |
+| PAR-02-S03 | Sphere 5 — Mars: The Ancestor | Sukhavan | 13 min | [Open scene](06-SCREENPLAY.md#par-02-s03-sphere-5-mars-the-ancestor) |
+| PAR-02-S04 | Sphere 6 — Jupiter: The Unlikely Just | Sukhavan | 5 min | [Open scene](06-SCREENPLAY.md#par-02-s04-sphere-6-jupiter-the-unlikely-just) |
+| PAR-02-S05 | Sphere 7 — Saturn: The Contemplatives | Sukhavan | 3 min | [Open scene](06-SCREENPLAY.md#par-02-s05-sphere-7-saturn-the-contemplatives) |
+| PAR-02-S06 | Sphere 8 — The Fixed Stars: The Three Quiet Tests | Sukhavan | 4 min | [Open scene](06-SCREENPLAY.md#par-02-s06-sphere-8-the-fixed-stars-the-three-quiet-tests) |
+| PAR-03-S01 | The Primum Mobile | Antar Pol / Anant Aangan | 3 min | [Open scene](06-SCREENPLAY.md#par-03-s01-the-primum-mobile) |
+| PAR-03-S02 | Anant Aangan — The reunion | Antar Pol / Anant Aangan | 15 min | [Open scene](06-SCREENPLAY.md#par-03-s02-anant-aangan-the-reunion) |
+
+**Total: 61 dramatic scene units.** The two ending scenes are mutually exclusive and are not added together in the 310-minute expected route.
 
 A level section may link to more than one screenplay scene if optional and main-path scenes are separate. Do not place a dialogue block inside this document.
 
