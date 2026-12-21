@@ -1,1536 +1,469 @@
 # The Weight of Heaven
-## Narrative Bible, Story Treatment and Dialogue Script
+## Narrative Bible and Story Architecture
 
 **Document:** WH-NAR-001  
-**Version:** 2.1  
-**Status:** Creator-named cast baseline; full story draft for creator review  
-**Companion documents:** [SRS](01-SRS.md), [Design Bible](02-DESIGN-BIBLE.md), [Level Design](04-LEVEL-DESIGN.md), [Character Sketches](05-CHARACTER-SKETCHES.md)  
-**Source references:** [Reinterpretation](../refs/Reinterpretation.md), [Dante dialogue and canto notes](../refs/summary-and-dialogs.md)
+**Version:** 3.0  
+**Status:** Reconstructed narrative baseline for creator review  
+**Companion documents:** [SRS](01-SRS.md) · [Design Bible](02-DESIGN-BIBLE.md) · [Level Design](04-LEVEL-DESIGN.md) · [Character Sketches](05-CHARACTER-SKETCHES.md) · [Screenplay](06-SCREENPLAY.md) · [Historical Reference Register](07-HISTORICAL-REFERENCE-REGISTER.md)  
+**Primary creative references:** [Creator's reinterpretation map](../refs/Reinterpretation.md) · [Dante canto and dialogue notes](../refs/summary-and-dialogs.md)
 
-> This document establishes a proposed playable story and original dialogue for The Weight of Heaven. It converts the creator's approved premise and reference material into a compact game narrative. Character names, biographies and dialogue below are the proposed canon for this draft and should be treated as the current working version until revised by the creator.
+> This document defines what happens, why it happens and what each sequence must accomplish. It does not contain playable dialogue. All spoken lines, lyrical passages, optional exchanges and cinematic dialogue belong in the Screenplay. Character psychology and performance rules belong in Character Sketches. Spatial implementation belongs in Level Design.
 
 ---
 
-# PART I — STORY IDENTITY
-
-## Naming and cultural texture
-
-The recurring cast uses the names selected by the creator. Do not invent replacements or standardise these names. Virgil and Beatrice remain player-customisable: their development names identify their Dantean roles, while the player supplies the displayed name and portrait.
-
-### Creator-approved character naming map
-
-| Dantean / source reference | Game character | Game role |
-|---|---|---|
-| Dante | Dev | Protagonist |
-| Gema (creator's mapping) | Gayatri | Wife |
-| Virgil | Virgil, player-customisable | Guide through Inferno and Purgatorio |
-| Beatrice | Beatrice, player-customisable | Guide through Paradiso |
-| Brunetto Latini | Brijeshwar Lahiri | Admired mentor |
-| Guido Cavalcanti | Giridhar Lakshmipati | Former friend and intellectual rival |
-| La Pia (reinterpreted as the ration-line mother) | Piuba | Mother encountered in the Feast of Crumbs and later in Jupiter |
-| Marco Lombardo | Manish Lodhi | Elder who challenges fatalism and explains moral agency |
-| Pope Boniface VIII | Mahant Bhanudaas | Fictional religious-political authority encountered in the Inverted Office |
-
-The guide names Virgil and Beatrice are role labels only. Players replace their displayed names and portraits during play. The creator-approved names in this table supersede all earlier assistant-proposed names.
+# PART I — CREATIVE IDENTITY
 
 ## 1. Logline
 
-A bereaved essayist who believes himself unfit for Heaven undertakes a journey through a politically haunted afterlife to see his dead wife one last time. Across Inferno, Purgatorio and Paradiso, he discovers that the people he revered were capable of cruelty, the people he despised were capable of grace, and the moral categories he trusted were built to serve power. He changes how he treats the world, but reaches Heaven still convinced that he himself cannot belong there.
+Dev, a 36-year-old essayist who believes he has forfeited the right to enter Heaven, crosses a politically haunted afterlife to see his dead wife Gayatri one final time. Across the descent, ascent and luminous worlds above, he discovers that the people he reduced to categories were more complicated than his arguments allowed, that his heroes were capable of grave compromises, and that his own words helped make harm appear reasonable. He learns to take responsibility, but reaches the final reunion still convinced that everyone deserves mercy except him.
 
 ## 2. The emotional contract
 
-The player's reason to continue is not a promise of power, treasure, revenge or conventional redemption. It is the possibility of one final encounter with Gayatri.
+The player's reason to continue is intimate: Dev wants to see Gayatri, tell her that he loves her, kiss her and say goodbye before accepting what he believes is his fate.
 
-The journey has two distinct transformations:
+Gayatri already knows what Dev has done. She does not need the journey to reveal his sins to her. She offers to accompany him, and Dev refuses because he believes he should face the consequences alone. That refusal is loving in intention but controlling in effect: he once again decides what another person is allowed to choose.
 
-1. **The dismantling of external dogmas.** Dev learns to question political, social and ideological categories through which he has judged other people. He recognises how easily reputation, identity, faction, class and institutional approval become substitutes for moral judgement.
-2. **The failure to dismantle the final private dogma.** Dev becomes more compassionate and more responsible, yet continues to believe that he is uniquely unworthy of grace, rest and love.
+The journey has two transformations:
 
-The tragedy is not that he learns nothing. The tragedy is that he learns to extend humanity to almost everyone except himself.
+1. **The dismantling of external dogmas.** Dev learns that political affiliation, social identity, class, reputation, religious authority, institutional approval and public dissent are not reliable substitutes for knowing a person.
+2. **The persistence of the final private dogma.** Dev changes his conduct and accepts responsibility, but continues to believe that he is uniquely unworthy of love, rest and belonging.
 
-The game must not imply that his past harm becomes irrelevant because he suffers. His development is meaningful because he begins to take responsibility and behave differently. His guilt is real. His conclusion that he is irredeemable is not necessarily true.
+The tragedy is not that Dev learns nothing. He learns to extend humanity to people he once judged from a distance. He fails to extend that same possibility to himself.
 
-## 3. Tone
+His guilt must remain real. Suffering is not restitution. A late apology does not entitle him to forgiveness, and no character is obliged to absolve him. The optimistic ending is not a declaration that he has become innocent. It is the possibility that accountability and love can coexist.
 
-The narrative tone is intimate, perceptive, occasionally dry, politically observant and emotionally restrained. It must never become a sequence of speeches in which every character explains the theme.
+## 3. Thematic pillars
 
-People should speak from immediate concerns:
-- A mother talks about food before she talks about ideology.
-- A clerk talks about the form he signed before he talks about the institution.
-- A mentor talks about the fear of a republic collapsing before he admits what he justified.
-- A rival talks about his missing son before he discusses the article that made the public stop listening.
-- A wife talks to the husband she knows, not to an abstract symbol of guilt.
+### 3.1 A person is not a category
 
-Humour may appear in small human exchanges, especially through the guides, but it must not turn suffering into a punchline.
+Every realm confronts Dev with a gap between a public label and the human being underneath it. A ration recipient is not a vote. A protester is not a crowd. A public official is not the entire state. A dissenter is not automatically correct. A survivor is not a symbol whose purpose is to educate the protagonist.
 
-## 4. The fictional world
+### 3.2 Systems matter, and choices still matter
 
-### 4.1 The Sunken Republic
+The game does not pretend that people have equal power, equal safety or equal options. Structural pressure can make choices brutally constrained. It also does not treat people as mechanical products of their environment. Dev must learn to distinguish unequal agency from absent agency.
 
-The political setting is a fictional ancient-modern republic of stone, glass, neon, brass lamps, broadcast towers, ash and monumental civic architecture. Its capital is **Sere**. Its official institutions claim to preserve an ancient civilisational mandate, while their everyday operation increasingly rewards loyalty, access, conformity and proximity to power.
+### 3.3 Memory is not a verdict
 
-Citizens commonly call the country **the Republic**. Its old constitutional name has almost disappeared from ordinary speech. The phrase **the Great Mandate** is used by official ceremonies and loyalist organisations to describe the Republic's supposedly sacred historical mission.
+The past cannot be made harmless by forgetting it, and a good action does not cancel a harmful one like an entry in a ledger. The two streams at Vasantara alter Dev's relationship with memory: one softens the grip of shame, the other restores neglected memories of care. Neither erases the record.
 
-This is a veiled fictional allegory. It must not use contemporary Indian party names, real politicians, real party logos or direct one-to-one fictional stand-ins. It translates political mechanisms from the creator's paper into original institutions, rituals, locations and characters.
+### 3.4 Love is not exoneration
 
-### 4.2 Institutions and social mechanisms
+Gayatri's love does not excuse Dev, and Dev's shame does not give him the right to reject her choice on her behalf. Their relationship remains a particular, lived relationship rather than a metaphor for universal forgiveness.
 
-- **The Mandate:** The dominant civilisational political doctrine. It presents loyalty as moral duty and dissent as evidence of betrayal.
-- **The Sashes:** Informal ideological street enforcers who patrol neighbourhoods, police behaviour and intimidate people while officials claim not to control them.
-- **The Office of Verification:** A centralised information authority that certifies acceptable accounts and labels inconvenient records counterfeit.
-- **The Bureau of Continuity:** A network of legal and administrative offices that can delay hearings, freeze accounts, classify people and bury cases in procedure.
-- **The Twin Houses:** Two immense merchant dynasties whose ports, towers, power grids and public contracts are tied to the ruling order.
-- **The Grand Tally:** The Republic's public voting ritual. Its ceremonies preserve the appearance of choice even when available choices and administrative conditions have already been shaped.
-- **The Public Voice:** A broadcast system that repeats official explanations across screens, speakers, handheld mirrors and civic monuments.
+### 3.5 A homeland is more than its government
 
-These labels are fictional and can be renamed during production. Their underlying dramatic functions are fixed for this draft.
+The western province's story is neither a golden-age fable nor a single story of decline. Dev must confront violence, public memory, industrial ambition, infrastructure, caste mobilisation, electoral change, cultural inheritance and ordinary lives without turning the province into a verdict.
 
-## 5. Relationship to Dante
+## 4. Tone and dramatic restraint
 
-The game adapts the broad journey and dramatic architecture of Dante's public-domain Divine Comedy:
-- Inferno: nine circles, including the Ten Trenches of Fraud.
-- Purgatorio: the coastal Ante-Purgatory, seven terraces and the Earthly Paradise.
-- Paradiso: the nine spheres and the Empyrean.
+The game is intimate, perceptive, politically literate, occasionally dry and emotionally restrained. It must never become a sequence of lectures.
 
-The game is not a canto-by-canto retelling. It compresses and reinterprets the source into a short, playable narrative. Dante's use of contemporary political figures behind the language of allegory is a structural inspiration, not a reason to copy his exact accusations or wording.
+People speak from immediate concerns before they speak about ideas. A mother talks about food. A clerk remembers a form. A survivor remembers who came to the door. A teacher remembers a classroom. An organiser remembers the people who arrived. A poet notices what language can carry and what power tries to make it carry.
 
-All dialogue in this document is original game dialogue. Do not import long passages from modern translations of Dante.
+Not every character is equally articulate. Not every person understands the whole political system. Some are funny, some are evasive, some are wrong, some refuse to answer. Silence and physical action are often more meaningful than an extra paragraph of exposition.
 
-## 6. Runtime and structure
+The screenplay may use poetry, song and original-language verse. Historical poets must speak through carefully researched literary registers, not generic faux-archaic language. New verses written for the game must be labelled as original pastiche, not attributed historical quotations.
 
-Target a typical first playthrough of approximately **3.5 to 4.5 hours**, remaining under five hours.
+---
+
+# PART II — THE WORLD OF AVARTA
+
+## 5. Canonical naming and linguistic texture
+
+The fictional country is **Avarta**, formally the **Avarta Ganarajya**. Its capital is **Dharaval**. Its western province carries the central regional memory of the game and is deliberately informed by Gujarat's modern history, but it is not called Gujarat inside the fictional world.
+
+All in-game names are written in plain Romanised form in production documents. Do not use scholarly diacritics. Do not force every word into Sanskrit. Avarta's language landscape contains old Sanskritic forms, evolved Prakrit and regional speech, Gujarati-like western vernaculars, Hindavi registers, Persianate court and administrative vocabulary, and ordinary local forms that have changed over generations.
+
+A place may have an old ceremonial name, a shortened street name and a nickname that appears only in dialogue. Institutional language should sound formal; neighbourhood language should sound lived-in. Not every name needs a transparent translation.
+
+### 5.1 Country, capital and institutions
+
+| Existing working label | Canonical in-world name | Function |
+|---|---|---|
+| Sunken Republic | Avarta | Common name of the country |
+| Formal Republic | Avarta Ganarajya | Formal constitutional name |
+| Sere | Dharaval | Capital |
+| Great Mandate | Adi Riti | State doctrine of inherited civilisational purpose |
+| The Mandate | Riti | Everyday name for the doctrine |
+| The Sashes | Rakhwal | Informal ideological street enforcers |
+| Office of Verification | Sanad Daftar | Information and record-certification authority |
+| Bureau of Continuity | Kayam Kacheri | Legal and administrative network |
+| Twin Houses | Dohra Gharana | Two commercial dynasties |
+| Grand Tally | Janmela | Public electoral ritual |
+| Public Voice | Goonj | State-aligned broadcast network |
+| Registrar | Daftari | Recurring procedural voice |
+
+The terms above are not literal translations of contemporary Indian institutions. They are the vocabulary of a fictional society with its own history.
+
+### 5.2 Inferno locations
+
+| Dantean / design function | Canonical location |
+|---|---|
+| Dark Wood | Kajalvan |
+| Vestibule / Quiet Corridor | Saankri Pol |
+| Gate | Aakhri Deorhi |
+| Limbo / Unmarked Courtyard | Nirvar Aangan |
+| Wind of Spectacle | Rangmahal |
+| Feast of Crumbs | Chulha Bazaar |
+| Twin Wheels | Lohar Maidan |
+| Black Canal | Kansar Nala |
+| Lower Citadel | Rakhkot |
+| Flaming Vaults | Rakhkot ke Garbh |
+| Three Belts | Tridhar Ghati |
+| Boiling Blood | Lohit Ghat |
+| Wood of Thorns | Kantar Van |
+| Burning Plain | Rakhpaat |
+| Ten-Trench complex | Bhitar Kot |
+| Market of Praise | Rangrez Chowk |
+| Inverted Office | Bhadra Kothi |
+| Backward Archive | Ravayat Daptar |
+| Black Tar Tribunal | Kalbeli Kacheri |
+| Lead Robes | Manak Mahal |
+| Identity Exchange | Dohra Bhandar |
+| Tongue Gallery | Vag Dalan |
+| Discord Studio | Janjal Gali |
+| Verification Bureau | Sanad Kothi |
+| Grand Tally Hall | Janmela Chowk |
+| Frozen Lake | Neel Sar |
+| Central ice chamber | Madh Kothar |
+
+The Dantean subregions Caïna, Antenora and Ptolomaea remain internal structural references. Do not present those names as Avartan place names.
+
+### 5.3 Purgatorio locations
+
+| Dantean / design function | Canonical location |
+|---|---|
+| Coastal Ante-Purgatory | Khar Pat |
+| Mist Mountain | Savan Dungar |
+| Terrace 1: Bent Boulders | Rudrai |
+| Terrace 2: Sewn Eyes | Nimri Ghat |
+| Terrace 3: Blind Smoke | Dhuvar |
+| Terrace 4: Running Ridge | Baval Dhaar |
+| Terrace 5: Face-Down in the Dust | Kansari Kot |
+| Terrace 6: Unreachable Orchard | Amrai |
+| Terrace 7: Wall of Fire | Sanjh Dari |
+| Earthly Paradise / Summit Garden | Vasantara |
+| First stream | Nirjari |
+| Second stream | Smarai |
+
+### 5.4 Paradiso locations
+
+| Dantean / design function | Canonical location |
+|---|---|
+| Luminous Approach | Taraval |
+| Ordered Garden | Sukhavan |
+| Last Threshold | Antar Pol |
+| Empyrean / Final Reunion | Anant Aangan |
+
+Moon, Mercury, Venus, Sun, Mars, Jupiter, Saturn, Fixed Stars and Primum Mobile remain the internal cosmological identifiers for the nine spheres. They are useful for the Dantean structure and production tracking; they need not be spoken as ordinary place names by Avartan characters.
+
+## 6. Avarta and the western province
+
+Avarta is an ancient-modern republic of stone, salt, glass, brass, neon, textile markets, dry riverbeds, industrial belts, ports, stepwells, broadcast towers and monumental civic architecture. It is not a fantasy version of one real city. Its culture is layered, internally diverse and older than its current political order.
+
+The western province is the principal site of Dev's inherited political memory. Its 2002–2026 history draws deliberately on Gujarat. In the game, events, offices, slogans, public rituals and individual characters are fictionalised. The historical correspondence is retained in the creator-only [Historical Reference Register](07-HISTORICAL-REFERENCE-REGISTER.md).
+
+### 6.1 Historical spine for the fictional province
+
+The game's private reference timeline must preserve the following distinctions:
+
+- **2002: violence and contested responsibility.** The Sabarmati Express train fire at Godhra on 27 February was followed by widespread communal violence in Gujarat, with Muslim communities particularly targeted in many documented attacks. Human Rights Watch's April 2002 report recorded survivor testimony and allegations concerning official and police conduct. These are attributed findings and allegations from that report, not a substitute for the full historical and legal record. The game should focus on the human consequences, displacement, fear, public memory and the pursuit of accountability, not sensationalise violence.
+- **2002 onward: relief, rehabilitation and legal pursuit.** The aftermath includes questions about relief, rehabilitation, investigation, testimony and the ability of survivors to pursue claims over many years. The Supreme Court's 24 June 2022 judgment upheld acceptance of the SIT closure report in the specific larger-conspiracy complaint brought by Zakia Ahsan Jafri. The game must not conflate that legal disposition with a claim that the violence or individual survivors' experiences were unreal.
+- **2003 onward: investment and development narrative.** Gujarat's Vibrant Gujarat investment summit began in 2003. The state increasingly presented itself through industrial growth, infrastructure, ports, manufacturing, investment promotion and administrative initiatives. The game's debate is not whether development happened or did not happen; it is how growth is measured, who benefits, what remains unmeasured and how a regional model becomes a national political story.
+- **2014: the national transition.** The long-serving Gujarat chief minister, in office from October 2001, resigned in May 2014 and became Prime Minister on 26 May 2014. This public career trajectory is a deliberate, recognisable reference. The game may use dated posters, archived speeches and a change of office, but it must not invent private dialogue or motives for the real person.
+- **2015: the Patidar reservation agitation.** A large youth-led movement sought reservation and recognition for the Patidar community. It became a major social and political event, with mass rallies, police action, internal disagreements and changing political relationships.
+- **2016: the Una incident and Dalit mobilisation.** The public flogging of Dalit men in Una by self-styled cow-protection vigilantes triggered widespread protest and renewed attention to caste violence and dignity. The fictional province may contain a documented protest march, a lawyer-organiser and testimonies, but the game must not assign invented private statements to real activists or survivors.
+- **2017: a closely contested assembly election.** The Gujarat result was 99 seats for the BJP and 77 for Congress in a 182-seat assembly, with other parties and independents taking the remaining seats. The game can echo the closeness through a public tally and competing interpretations, not claim that a result explains every citizen's views.
+- **2022: a markedly different result.** The BJP won 156 seats, Congress 17 and AAP 5 in the 182-seat assembly. This is a recognisable numerical clue, not a moral judgement on voters.
+- **2024–25 and 2026: the present economic horizon.** The Comptroller and Auditor General's State Finances Audit Report records Gujarat's 2024–25 nominal GSDP at ₹26,72,025 crore and nominal growth of 10.15 per cent against 2023–24. The 2026–27 budget analysis gives a current-price GSDP projection of ₹33,24,676 crore, an estimated 11 per cent rise over the 2025–26 revised estimate. These are nominal and budget figures, not proof of equal household prosperity or a direct measure of living standards.
+
+### 6.2 How the history appears in the story
+
+The province's history is distributed across several encounters instead of delivered as one lecture:
+
+- **Inferno:** records, testimony, a missing page, institutional delay and the distance between an official account and the people who experienced an event.
+- **Purgatorio:** Dev asks what happened to the province, how its identity changed, and why public pride and public grief can occupy the same place.
+- **Paradiso:** an elder discusses inherited memory, the development narrative, changing movements, elections and the future without presenting the past as innocent or the present as settled.
+
+The game does not stage a literal recreation of the 2002 violence. It does not use real party names, campaign logos, identifiable real-world uniforms or invented quotations from public figures. It must acknowledge the train fire and the subsequent violence without making the event a puzzle, spectacle or backdrop for Dev's self-discovery. Survivors and affected communities must retain agency and their own narrative purposes.
+
+## 7. The historical and literary method
+
+Dante's contemporary references made the political and cultural world of his readers part of the poem. This game adapts that method: some Avartan figures are fictional, some are composites, and some are carefully researched historical references whose identities can be inferred from descriptions and public clues.
+
+The in-game script does not need to state the historical person's name. The creator's private register records the source identity, why the reference belongs, which clues are safe to use, what is uncertain, and what must not be invented.
+
+Historical poets may receive original verses in a language or register associated with their literary work:
+- Amir Khusrau: primarily Persian court poetry, with only limited and contested surviving Hindavi material. Do not pretend that a newly written Hindavi stanza is a recovered Khusrau poem.
+- Narsinh Mehta: medieval Gujarati bhakti poetry, preserved and transmitted through a complex manuscript and oral history.
+- Kabir: mixed vernacular language commonly described as Sadhukkari, not one standardised modern Hindi dialect.
+- Mirabai: padas associated with Rajasthani and Braj registers; her historical life is partly layered with later devotional traditions.
+- Narmad: nineteenth-century Gujarati poet, writer, lexicographer and social reformer.
+- Savitribai Phule: Marathi poet and educator whose writing and public work are tied to education and social equality.
+
+All new verses are original pastiche written for this game. They must be labelled as such in the Screenplay. Do not present them as authentic historical quotations. Language specialists and native readers should review every line before voice recording.
+
+---
+
+# PART III — RELATIONSHIP TO DANTE
+
+## 8. Adaptation architecture
+
+The work is an original reinterpretation inspired by the public-domain *Divine Comedy*. The game preserves the broad moral and spatial movement, not a canto-by-canto transcription.
+
+| Dantean structure | Game treatment |
+|---|---|
+| Dark Wood and guide's arrival | Dev's disorientation and the arrival of a player-customisable guide |
+| Nine Circles of Inferno | Seven connected playable chapters representing all nine circles |
+| Ten Trenches of Fraud | One connected subterranean complex with ten distinct spaces |
+| Nine subdivisions of Treachery | Frozen Neel Sar and its central mirror |
+| Ante-Purgatory | Khar Pat, where Dev meets those who waited too long to act |
+| Seven terraces | Seven distinct traversal and encounter spaces on Savan Dungar |
+| Earthly Paradise | Vasantara and the two streams |
+| Nine spheres | A sequence of changing perception and encounters |
+| Empyrean | Anant Aangan and the final reunion |
+
+The source's political function is retained through contemporary social memory, but medieval Florentine people are not simply given Indian names. Every analogue must make sense in Avarta's cultural and historical world.
+
+## 9. Intended runtime
+
+Target a typical first playthrough of **3.5 to 4.5 hours**, never exceeding five hours for the expected path.
 
 | Segment | Target |
 |---|---:|
-| Prologue: The Farewell | 15–20 min |
-| Inferno | 75–90 min |
-| Purgatorio | 65–80 min |
-| Paradiso | 55–70 min |
-| Final reunion and ending | 10–15 min |
+| Prologue | 15–20 minutes |
+| Inferno | 75–90 minutes |
+| Purgatorio | 65–80 minutes |
+| Paradiso | 55–70 minutes |
+| Final reunion and ending | 10–15 minutes |
 
-The nine circles, seven terraces and nine spheres are all represented. Some are compact areas or connected sequences within a playable chapter, not separate full-length levels. The Ten Trenches are one continuous multi-part environment. The nine spheres are a progressively changing ascent sequence.
-
----
-
-# PART II — CANONICAL CHARACTERS
-
-See [05-CHARACTER-SKETCHES.md](05-CHARACTER-SKETCHES.md) for full biographies, appearance, voice, behavioural rules, recurring dialogue patterns and performance notes.
-
-## 7. Principal cast
-
-### 7.1 Dev — protagonist (Dante archetype)
-
-Age 36. A former civic essayist and editor from Sere. Intelligent, observant, rhetorically gifted and increasingly isolated by his own certainty. He has done real harm through selective publication, public humiliation and the treatment of people as symbols. He is not the architect of the Republic's authoritarian system, but he helped its language travel further than he understood. He is also not a secretly innocent man. His shame is real; his conclusion that he is irredeemable is not necessarily true.
-
-### 7.2 Gayatri — his wife (Gema in the creator's reference mapping)
-
-Age 34 at death. A public-school teacher and volunteer keeper of a neighbourhood reading room. She knew Dev's failures, saw his tenderness and his cruelty, and loved him without pretending the two cancelled each other out. She died before the game begins and has ascended to Heaven. She offers to accompany him wherever his fate leads; he refuses. She appears first through a brief memory/echo in the Earthly Paradise and finally in person in the Empyrean.
-
-### 7.3 Virgil — Guide of the Lower Road (player-customisable)
-
-A player-customisable guide. The player supplies a photograph, crops it to the male guide's portrait surface and chooses the displayed name. The authored narrative role is the guide through Inferno and Purgatorio. The guide is observant, dry, rational, compassionate without sentimentality and honest about the limits of reason. The name "Virgil" is the development/default label; in dialogue UI, use the player's selected name.
-
-### 7.4 Beatrice — Guide of the Upper Light (player-customisable)
-
-A second player-customisable guide, with a separate model and portrait frame. The authored narrative role is the guide through Paradiso. She is precise, direct, patient with confusion and unwilling to substitute comforting certainty for truth. She is not Gayatri, not a romantic rival and not a replacement wife. The name "Beatrice" is the development/default label; in dialogue UI, use the player's selected name.
-
-### 7.5 Brijeshwar Lahiri — admired mentor (Brunetto Latini archetype)
-
-A celebrated essayist, editor and former teacher to Dev. Once a genuine reformer, he gradually accepted cruelty and institutional abuse as necessary costs of preserving the Republic. He gave Dev his first major platform and encouraged the article that damaged Giridhar Lakshmipati's family. He is not a cartoon villain: he remembers real instability and believes that collapse would have killed more people. His tragedy is that he converted fear into permission.
-
-### 7.6 Giridhar Lakshmipati — former friend and intellectual rival (Guido Cavalcanti archetype)
-
-A historian, essayist and former intellectual companion of Dev. They once exchanged drafts and argued about poetry and history, but their friendship fractured as their political positions hardened into public rivalry. Giridhar challenged the Mandate's official historical narrative and refused to endorse a state-approved account. His son was detained after the publication of a dossier that Dev helped make credible. Giridhar is proud, combative and sometimes unfair, but his fear for his son is immediate and genuine. He does not owe Dev forgiveness.
-
-### 7.7 Piuba — ration-line mother (La Pia reinterpretation)
-
-A mother from one of Sere's lower districts. During the Republic's ration programme she accepted food carrying the Mandate's smiling insignia and shared part of it with a neighbour whose household had been removed from the register. Dev once dismissed people like her as proof that targeted welfare had purchased public loyalty. She exposes the distance between an essay's clean categories and a family's need to eat.
-
-### 7.8 Manish Lodhi — the quiet elder (Marco Lombardo archetype)
-
-A former mediator and teacher who spent his life helping neighbours settle disputes outside official spectacle. He appears in the Blind Smoke of Purgatorio and later in the Sphere of Mars after completing his ascent. He challenges Dev's fatalism: systems shape choices, but they do not make every human choice inevitable.
-
-### 7.9 Mahant Bhanudaas — the sacred broker (Pope Boniface VIII archetype)
-
-A powerful religious-political authority whose public role is to bless the Republic's ceremonies, legitimise appointments and reassure citizens that the Great Mandate remains morally sanctioned. In the Inverted Office, the player discovers that Bhanudaas traded access to sacred offices and ceremonial legitimacy for contracts, protection and political influence. He is a fictional individual, not a representative of an entire faith or community.
-
-Bhanudaas is composed, courteous and accustomed to being obeyed. He does not think of himself as a simple profiteer. He believes the institution must survive, and he tells himself that compromise is the price of keeping its doors open. His contradiction is that he speaks constantly about the sacred while treating it as negotiable property.
-
-He appears physically in Trench 2, the Inverted Office, and is heard again through a ceremonial recording near the Grand Tally. His dialogue exposes the bargain without turning him into a one-note villain.
-
-### 7.10 The Registrar — recurring institutional voice
-
-Not a single villainous person but a performed voice of the Office of Verification. It is heard through screens, public speakers, sealed terminals and the Frozen Lake. Its tone is calm, reassuring, procedural and quietly coercive. It never shouts. It speaks as though every injustice were a clerical inconvenience.
-
-## 8. Other speaking roles
-
-One-scene speakers may include:
-- The Ferryman at the river threshold.
-- The Banner-Chaser in the Vestibule.
-- A pair of merchant-princes at the Twin Wheels.
-- The Canal Voices.
-- A wounded clerk in the Wood of Thorns.
-- The Sash Captain in the Boiling Blood.
-- The Ten-Trench operators and recorded voices.
-- The Ante-Purgatory editor.
-- The Bent-Boulder essayist.
-- The two rival souls on the Sewn-Eye terrace.
-- The Running Ridge official.
-- The Face-Down broker.
-- The Orchard critic.
-- The two scholars in the Sun.
-- The collective voice of the Unlikely Just.
-- The Three Quiet Voices at the Fixed Stars.
-
-Do not expand the speaking cast without a narrative reason. A short game benefits from a small number of memorable voices.
+Optional dialogue and discoveries deepen the experience but should not be required to understand the central story. The game should feel complete without exhausting every conversation branch.
 
 ---
 
-# PART III — COMPLETE STORY TREATMENT AND PLAYABLE SCRIPT
+# PART IV — CANONICAL CHARACTER AND STORY STRUCTURE
 
-## 9. PROLOGUE — THE FAREWELL
+## 10. Character documentation boundary
 
-**Level ID:** P-00  
-**Location:** The Last Room  
-**Dramatic purpose:** Establish the marriage, the protagonist's self-condemnation, Gayatri's knowledge and love, her offer, and his refusal.
+Full appearance, psychology, history, relationship, arc, voice and performance information is in [Character Sketches](05-CHARACTER-SKETCHES.md). The Screenplay holds every spoken line. This document only identifies dramatic function and story placement.
 
-### 9.1 Scene direction
+### 10.1 Core cast
 
-The opening begins in a quiet domestic room, not in a cosmic spectacle. It should feel recognisably lived in: a table, a cup, a folded lesson sheet, a book with a repaired spine, a small object the couple used every day. There is no explanatory narration.
+- **Dev:** A 36-year-old former civic essayist and editor from Dharaval. He published an incomplete dossier about Giridhar's son, saw a missing page and chose to publish the material selectively. His writing helped make a detention appear justified. He is neither the architect of Avarta's system nor secretly innocent.
+- **Gayatri:** Dev's wife, 34 at death, a public-school teacher and keeper of a neighbourhood reading room. She knew Dev's failures and loved him without pretending they cancelled each other out. She has ascended before the game begins.
+- **Virgil:** Player-customisable guide through Inferno and Purgatorio. The name is a development label; the player supplies portrait and displayed name.
+- **Beatrice:** Player-customisable guide through Paradiso. Separate model and authored role from Gayatri.
+- **Brijeshwar Lahiri:** Dev's admired mentor and former teacher. He encouraged the publication of the incomplete dossier and justified compromises as necessary to protect the Republic.
+- **Giridhar Lakshmipati:** Dev's former friend, historian and intellectual rival. His son was detained after the dossier became credible in public. Giridhar does not owe Dev forgiveness.
+- **Piuba:** A mother from a lower district who accepted a ration bag carrying the Mandate's insignia and shared food with a neighbour removed from the register. Dev once reduced people like her to proof of political loyalty.
+- **Manish Lodhi:** A former mediator and teacher who challenges Dev's fatalism while acknowledging unequal choices.
+- **Mahant Bhanudaas:** A fictional religious-political authority who traded ceremonial legitimacy and access for contracts and protection. He is one person, not a representation of an entire faith or community.
+- **Daftari:** The institutional voice of the Sanad Daftar. It is a procedural persona rather than a single villainous individual.
 
-Gayatri stands in a rectangle of soft light. The room is not clearly the house they shared and not clearly Heaven. It is a memory rendered as a place.
+### 10.2 Other recurring or supporting roles
 
-Dev approaches. The player can inspect two or three personal objects. Their descriptions should be short and specific, never a lore dump.
+The Ferryman, Banner-Chaser, Merchant-Princes, Sash Captain, former editor, unnamed clerk, two former rivals, terrace essayist, broker, critic, Registrar's assistants and the three quiet voices remain fictional. They should be written as distinct people with limited knowledge rather than as mouthpieces for the entire story.
 
-### 9.2 Opening dialogue
+## 11. Story treatment
 
-**GAYATRI:** You took your time.
+### PRO-01 — The Farewell
 
-**DEV:** I wasn't sure I was allowed to come this far.
+In an intimate room resembling a shared home, Dev meets Gayatri. She offers to accompany him wherever the path leads. He refuses, believing he should not make her descend with him. She recognises the old pattern in his refusal but lets him leave. His stated purpose is to see her once more and say goodbye. The player feels the emotional cost of that choice before the journey begins.
 
-**GAYATRI:** You always did wait for permission when it was the one thing you wanted.
+### INFERNO — Descent through consequence
 
-**DEV:** I wanted to see you.
+#### INF-01 — Kajalvan, Saankri Pol and Nirvar Aangan
 
-**GAYATRI:** I know.
+Dev wakes in Kajalvan, unable to reach a bright hill. The lower guide appears and becomes customisable. The travellers enter Saankri Pol, where the Banner-Chasers pursue an empty standard, pass Aakhri Deorhi, cross a dark river with the Ferryman and arrive in Nirvar Aangan. Its teachers, dissenters and quiet elders are not tortured. Their exclusion from the Mandate's official order is not proof that they were morally perfect or that the institution's judgement is true.
 
-**DEV:** Just once. I don't want to ask for anything else.
+#### INF-02 — Rangmahal and Chulha Bazaar
 
-**GAYATRI:** You say that as though wanting one thing makes the rest of you disappear.
+In Rangmahal, people are swept around screens, portraits and public chants. Dev hears the difference between enthusiasm and belonging. Chulha Bazaar places abundance and hunger in the same freezing rain. Piuba's ration-line appearance is a staged memory of a living-world moment, not a claim that recipients of food are condemned for accepting it. Dev may help her retrieve a spilled bag. Her later appearance in Jupiter is her soul, encountered without the label he once assigned her.
 
-**DEV:** You know what I am.
+The Lovers of Rangmahal are a fictional pair whose story explores desire, reputation and self-deception. They are not a direct retelling of a real Indian tragedy.
 
-**GAYATRI:** I know what you did. I know what you refused to do. I know the things you said when you were frightened and called them principles afterward.
+#### INF-03 — Lohar Maidan and Kansar Nala
 
-**DEV:** Then you know I don't belong where you are.
+At Lohar Maidan, two merchant-princes push vast containers representing ports, towers, grids and public contracts against one another. Their language makes private advantage sound like national necessity. Kansar Nala contains the angry and the sullen. Dev hears his own old rhetorical cadence repeated by a voice that has turned grievance into an identity.
 
-**GAYATRI:** I know you have mistaken a sentence you passed on yourself for a law of the universe.
+#### INF-04 — Rakhkot ke Garbh
 
-**DEV:** I hurt people.
+Inside the fiery vaults, Dev meets Giridhar Lakshmipati. Their former friendship is revealed through old intellectual intimacy, not merely political disagreement. Giridhar confronts Dev about the missing page and the damage to his son. Dev may acknowledge, deflect or defend. No dialogue branch makes Giridhar forgive him or reveals the son's fate.
 
-**GAYATRI:** Yes.
+#### INF-05 — Tridhar Ghati
 
-**DEV:** I hurt you.
+The three belts represent violence against others, against the self and against the sacred order. Rakhwal enforcers patrol Lohit Ghat while magistrates refuse to intervene. In Kantar Van, a clerk's record has been removed from a tree-like body. At Rakhpaat, Dev meets Brijeshwar Lahiri. The mentor recognises his own compromises and insists that Dev cannot make him the sole author of Dev's decisions.
 
-**GAYATRI:** Yes.
+#### INF-06 — Bhitar Kot and the Ten Trenches
 
-**DEV:** And you still—
+Bhitar Kot is a connected subterranean city of offices, tribunals, studios, archives and ceremonial halls. Its ten sections represent distinct forms of fraud. Mahant Bhanudaas appears at Bhadra Kothi; Daftari is heard throughout. The player traces the path of Dev's dossier through records and finds the missing page.
 
-**GAYATRI:** Love you. Don't make me say it as if I am defending a position in one of your essays.
+A separate record cluster carries the fictional western province's memory of the 2002 violence, survivor petitions, relief, rehabilitation and later legal proceedings. It includes a public-history echo of a woman who pursued legal accountability over many years. She is not reduced to a puzzle clue, and the game does not invent a private confession or testimony for the real person whose public history inspired the reference.
 
-A pause. Dev looks away.
+The player may open the full archive, take the page privately or destroy the file. The choice changes the later story but does not create a visible moral grade.
 
-**DEV:** I don't know what to do with that.
+#### INF-07 — Neel Sar
 
-**GAYATRI:** You don't have to do anything with it. You can let it be true.
+The final circle is a vast, frozen lake. Its central mirror-statue has three brass wings and distorts Truth, Mercy and Agency. The player's task is to carry the missing page across the ice. The Daftari voice reduces betrayal to a procedural exception. Dev finally states what belongs to him: his sentence, his signature and his silence afterward. The guide cannot absolve him or carry the record for him.
 
-**DEV:** You're there. I'm here. I don't know where I'll end up.
+### PURGATORIO — The work of changing
 
-**GAYATRI:** Then I'll go with you.
+#### PUR-01 — Khar Pat
 
-**DEV:** No.
+The shore is populated by people who delayed, compromised or remained silent under unequal pressures. A former editor explains why fear can be real without becoming a universal excuse. The Court Poet and the Singer of the Western Province appear as distinct historical-literary references. The latter recognises Dev's regional speech and asks him to speak about the place he came from.
 
-**GAYATRI:** Dev—
+This is the Sordello-function scene. The recognition of a shared homeland triggers Dev's lament about the western province. He asks what became of it between 2002 and 2026: its violence and unresolved memory, its investment and infrastructure story, the migration of its political leadership to the national stage, its caste movements, protests, elections and future. The poet refuses to let Dev turn the region into one story. The player encounters brief environmental records from the different periods; the scene is a conversation with memory, not a political lecture.
 
-**DEV:** You have already done enough for me. You don't have to descend because I cannot bear where I belong.
+#### PUR-02 — Savan Dungar and the seven terraces
 
-**GAYATRI:** You are deciding my fate for me again.
+The mountain is a continuous climb with seven authored spaces:
 
-**DEV:** I'm trying to spare you.
+1. **Rudrai:** Pride. Public writers carry stones bearing their own celebrated lines.
+2. **Nimri Ghat:** Envy. Former rivals sit without faction marks and must cooperate to open a shared passage.
+3. **Dhuvar:** Wrath. Manish Lodhi explains constrained agency and rejects both fatalism and equal-blame simplification.
+4. **Baval Dhaar:** Sloth. Runners repeat the safer moment they waited for until fear can no longer disguise itself as philosophy.
+5. **Kansari Kot:** Avarice and prodigality. Brokers and reformers reveal the hunger beneath accumulation and spectacle.
+6. **Amrai:** Gluttony. Critics who fed on outrage learn the discipline of silence before describing another person's life.
+7. **Sanjh Dari:** Lust and borrowed identity. The flames burn away the labels Dev used to organise his world. He must enter the final ascent as a grieving husband, not a faction or public role.
 
-**GAYATRI:** I know. You have always been very good at making a cage sound like a gift.
+Virgil's final responsibility is to take Dev to the edge of his understanding. He does not accompany him into the upper realm.
 
-**DEV:** I need to do this myself.
+#### PUR-03 — Vasantara
 
-**GAYATRI:** You need to walk. That is not the same as being alone.
+Beatrice appears and becomes customisable. She is not Gayatri. The garden contains Nirjari and Smarai. Nirjari softens the compulsive grip of shame; Smarai restores memories of care and good action. Drinking from either or both is not a moral switch and cannot erase responsibility.
 
-**DEV:** I can't ask you to follow me into whatever waits below.
+A brief memory of Gayatri appears. It is not a second physical reunion. Dev proceeds upward while still uncertain that he belongs in Heaven.
 
-**GAYATRI:** You didn't ask. I offered.
+### PARADISO — A changed scale of perception
 
-**DEV:** I know.
+#### PAR-01 — Taraval: Moon, Mercury and Venus
 
-**GAYATRI:** Then go. But don't turn my love into a punishment you have to survive.
+The Moon contains people who acted under pressure and can speak about compromise without pretending it was harmless. A teacher's classroom remembers the work of women who opened education to people previously excluded. The scene's historical reference to Savitribai Phule is carried by Marathi verse, an open classroom and biographical clues, not by a speech explaining her identity.
 
-**DEV:** I only want to see you once more.
+Mercury contains officials and organisers whose small, imperfect actions protected particular people. Venus contains former firebrands whose passion has changed into care. The Princess Singer, informed by Mirabai's poetic tradition, is not presented as a fully documented biographical reconstruction.
 
-**GAYATRI:** Then keep walking.
+#### PAR-02 — Sukhavan: Sun, Mars, Jupiter, Saturn and the Fixed Stars
 
-Gayatri reaches for him. He almost takes her hand, then stops. The light shifts. She does not vanish dramatically; the room simply loses its depth, leaving the doorway.
+At the Sun, two intellectual garlands recognise virtues and blind spots in their own traditions. The Weaver's presence carries Kabir's resistance to fixed religious and caste categories through a mixed vernacular poetic voice.
 
-### 9.3 Player interaction
+At Mars, Manish reappears. A fictional Ancestor carries the Cacciaguida function and asks Dev to distinguish genuine cultural inheritance from nostalgia used as political command. This is the second, deeper regional history scene. It returns to the western province's 2002–2026 timeline but shifts the question from what happened to what people inherit and what they choose to do next. The Ancestor draws on India's traditions of civic reform and mass movements, including the idea that political change must also be social and personal. The Ancestor is a composite, not a disguised biography of one leader.
 
-The player may inspect:
+At Jupiter, the Unlikely Just include Piuba and people Dev once dismissed. Trajan and Ripheus are retained as a paired literary cameo in the internal Dantean reference, but the Avartan scene uses unnamed figures whose moral standing surprises Dev. At Saturn, Avarta becomes small in the distance without becoming meaningless. The Fixed Stars ask about belief, hope and love without grading Dev's answers.
 
-- **The repaired book:** "The spine was coming apart. She fixed it with thread from the sewing tin. You kept saying you'd buy a new one."
-- **The lesson sheet:** "Three children's names. Your handwriting in the margin, correcting a date. Hers underneath, correcting your correction."
-- **The cup:** "A chipped rim. Neither of you ever threw it away."
+#### PAR-03 — Antar Pol and Anant Aangan
 
-These are optional and do not affect the ending. They establish that the marriage existed in ordinary details, not only grand declarations.
+At the Primum Mobile, Dev approaches a point of light and finally stops trying to turn every mystery into a case he can win. The cosmic architecture dissolves into Anant Aangan, a quiet room that resembles but does not duplicate the prologue home. Gayatri is there. Dev has no inventory, journal or puzzle prompt. The final conversation is about love, harm, apology and his continuing belief that he cannot stay.
 
-### 9.4 Transition
+## 12. Endings
 
-Dev steps through the doorway. The sound of the house is replaced by a low wind moving through an enormous tiled corridor.
+### 12.1 Ending A — The Fall
+
+This is the intended and more likely ending. Dev and Gayatri kiss. When the kiss ends, Dev releases the embrace first. He falls backwards into the void. Gayatri reaches for him. The screen fades to black.
+
+The game does not confirm whether this is cosmic judgement, self-rejection or an unresolved act of despair. Do not add a narrator or verdict.
+
+### 12.2 Ending B — The Embrace
+
+This is a difficult optimistic ending. The kiss ends, Dev expects to fall, and Gayatri continues to hold him. He is allowed to remain. The screen fades to white.
+
+This is not a perfection checklist. It requires the player to have taken responsibility, made a meaningful act of public repair, and shown repeated compassion, humility and agency. The game must not tell the player that they purchased Heaven.
 
 ---
 
-## 10. INFERNO — THE SUNKEN REPUBLIC
-
-**Act movement:** Dev's certainty begins to fracture. The player discovers that institutional classifications and public reputations are not reliable substitutes for individual moral judgement.
-
-**Visual language:** Claustrophobic architecture, screens, brass lamps, ash, tiled corridors, civic monuments, neon signs and oppressive scale. Inferno must contain occasional beauty and quiet human tenderness.
-
-### 10.1 I-01 — The Dark Wood and the Quiet Corridor
-
-**Dantean functions:** Dark Wood, the guide's arrival, Vestibule, gate, opportunists, river crossing and Limbo.
-
-Dev wakes in a dark wood whose trees are made from bent signposts, cables and dead branches. A bright hill is visible beyond the trees. Three shapes block its path: a sleek animal made of reflected screens, a heavy horned silhouette and a pale many-eyed creature. They are not boss fights. They embody appetite, force and consuming fear. The path closes whenever Dev approaches.
-
-A human figure waits between the trees. The player uploads a photograph, crops it to the male guide's portrait surface and supplies a name. The figure's model remains authored; only the face portrait and displayed name change.
-
-**DEV:** Are you real?
-
-**VIRGIL:** I have been asked that before. The people asking were rarely in a position to check.
-
-**DEV:** Who sent you?
-
-**VIRGIL:** Someone who is not here.
-
-**DEV:** My wife?
-
-**VIRGIL:** You said her name before you opened your eyes.
-
-**DEV:** Can you take me to her?
-
-**VIRGIL:** I can take you where the path goes. I cannot promise what waits at the end.
-
-**DEV:** That's not an answer.
-
-**VIRGIL:** It is the first honest one you're likely to hear.
-
-They reach the Vestibule: an endless tiled lobby. Pale figures chase a blank luminous banner. Brass flies sting their faces and hands. No one holds the banner for long.
-
-**DEV:** They did nothing.
-
-**VIRGIL:** They did not choose.
-
-**DEV:** That's different?
-
-**VIRGIL:** Sometimes. Sometimes it is the same thing with a kinder name.
-
-**DEV:** They look afraid.
-
-**VIRGIL:** Most people do when the choice they avoided becomes visible.
-
-A Banner-Chaser briefly stops.
-
-**BANNER-CHASER:** Don't write me down. I never signed anything.
-
-**DEV:** What were you waiting for?
-
-**BANNER-CHASER:** For the noise to stop. For someone else to be wrong first. For the right moment.
-
-**VIRGIL:** And did it come?
-
-The figure runs after the banner again.
-
-The Gate stands ahead. Its inscription reads:
-
-**"BEYOND THIS THRESHOLD, YOUR EXCUSES WILL NOT WALK FOR YOU."**
-
-**DEV:** That's not the same as abandoning hope.
-
-**VIRGIL:** No. Hope is not what the gate asks you to leave.
-
-At the river, the Ferryman refuses to take Dev.
-
-**FERRYMAN:** The living do not cross here.
-
-**DEV:** I'm not living.
-
-**FERRYMAN:** Your shadow disagrees.
-
-**VIRGIL:** He walks under a permission neither of us issued.
-
-**FERRYMAN:** Then let the one who issued it come and carry him.
-
-The water moves without sound. A narrow craft appears. The crossing is playable as a short traversal sequence, not a combat encounter.
-
-Limbo is a twilight courtyard-library. Honest teachers, unnamed dissenters and quiet elders sit among unread books. They are not tortured. They are simply outside the approved gate of the Great Mandate.
-
-**DEV:** They did what was right.
-
-**VIRGIL:** Some did.
-
-**DEV:** And this is where they end up?
-
-**VIRGIL:** You are already trying to turn a place into a verdict. Look first.
-
-**DEV:** What am I supposed to learn here?
-
-**VIRGIL:** That a label is not a life.
-
-### 10.2 I-02 — The Wind of Spectacle and the Feast of Crumbs
-
-**Dantean functions:** Circle 2, Lust; Circle 3, Gluttony.  
-**Primary character:** Piuba.
-
-The Wind of Spectacle is a storm of posters, glowing portraits, stadium noise and crowd chants. Figures are swept in circles around enormous screens. The wind grows stronger when the player looks directly at a central portrait. The challenge is to cross between sheltered structures while reading the pattern of gusts.
-
-**DEV:** They look happy.
-
-**VIRGIL:** They are loud.
-
-**DEV:** There is a difference?
-
-**VIRGIL:** You used to know one.
-
-A Crowd Voice speaks from several directions:
-
-**CROWD VOICE:** Say it with us. Say it until it is yours.
-
-**DEV:** What are they saying?
-
-**VIRGIL:** Listen to the words after the chant. They are never the same.
-
-The Feast of Crumbs is a freezing rain of soot and wet paper. Above, bloated figures fight over gold plates. Below, families wait for identical white ration bags stamped with the Great Mandate's smiling insignia. The bags are not magical. The food is real. The weather is real.
-
-Piuba stands near the end of the queue, holding a ration bag. The player may inspect the insignia and the small tear in the bag's seam.
-
-**Continuity note:** Piuba's appearance in the Feast is a remembered echo of a living-world moment staged by the realm, not a declaration that ration recipients are literally condemned to Circle 3. The player is encountering the public category and the human life hidden inside it. Her later appearance in Jupiter is her soul, encountered without the label Dev once placed on her.
-
-**DEV:** You waited here.
-
-**PIUBA:** So did everyone else.
-
-**DEV:** They put their face on the food.
-
-**PIUBA:** The food still went into a pot.
-
-**DEV:** You knew what the bag was meant to say.
-
-**PIUBA:** I knew what my daughter was meant to eat.
-
-**DEV:** You took it.
-
-**PIUBA:** Yes.
-
-**DEV:** And you stood under their banner.
-
-**PIUBA:** I stood under a roof that leaked. The banner was on the bag.
-
-**DEV:** They bought your silence.
-
-**PIUBA:** Did they? I gave half of it to the woman upstairs. Her name wasn't on the register anymore. Would you like to put that in your next essay?
-
-The player may ask:
-
-**"Why keep the bag?"**
-
-**PIUBA:** "Because the shop was empty and the child was hungry. If the Republic wants to call that loyalty, it can. I call it dinner."
-
-**"Why help your neighbour?"**
-
-**PIUBA:** "She had a fever. Her boy couldn't lift the pot. What was I supposed to do, wait for a permission slip?"
-
-**"You knew what the symbol meant."**
-
-**PIUBA:** "Of course. I knew what it meant to them. I also knew what it meant to my kitchen."
-
-Dev has no perfect reply. He sees his own published phrase, "gratitude is the cheapest chain", printed on a discarded paper bag, detached from its original context and reused as a slogan by the crowd.
-
-**DEV:** I wrote that.
-
-**PIUBA:** Then you know how a sentence travels after you let it go.
-
-If the player chooses to help Piuba retrieve a spilled ration bag, a hidden flag records a practical act of compassion. If the player refuses or leaves, the main story continues. The scene must not shame the player through a morality message.
-
-### 10.3 I-03 — The Twin Wheels and the Black Canal
-
-**Dantean functions:** Circle 4, Greed; Circle 5, Wrath and Sullenness.
-
-The Twin Wheels are two gigantic merchant-princes pushing iron containers shaped like ports, power stations and towers across an oil-slicked plain. They push against one another while clerks shovel blank promissory slips into a furnace. The player manipulates freight locks and counterweights to cross the plain.
-
-The two princes speak in an overlapping exchange:
-
-**FIRST MERCHANT:** The Republic needs scale.
-
-**SECOND MERCHANT:** The Republic needs stability.
-
-**FIRST MERCHANT:** Stability requires contracts.
-
-**SECOND MERCHANT:** Contracts require confidence.
-
-**FIRST MERCHANT:** Confidence requires us.
-
-**SECOND MERCHANT:** And us.
-
-A clerk dropping slips whispers:
-
-**CLERK:** They used to say the wheels moved the country. Nobody says who oils them.
-
-The Black Canal is a dark waterway beneath a rusted bridge. The wrathful scream into glowing handheld mirrors, repeating slogans and accusations. Beneath the surface, the sullen gurgle in silence. The player must cross by operating sluice gates and avoiding the fighting figures.
-
-A voice in the canal repeats one of Dev's old argumentative rhythms, but not his exact words.
-
-**CANAL VOICE:** If you cannot change the machine, at least make sure everyone knows who built it.
-
-**DEV:** I said that.
-
-**VIRGIL:** You said versions of it.
-
-**DEV:** It was true.
-
-**VIRGIL:** Was it useful?
-
-**DEV:** It was true.
-
-**VIRGIL:** You keep answering a different question.
-
-The player can stop at a ledge and listen. The Canal Voice eventually speaks:
-
-**CANAL VOICE:** I was right about so much. I was right about the fear. Right about the money. Right about the men on the screens. I was right until I needed someone to blame for not being able to fix it.
-
-**DEV:** Who are you?
-
-**CANAL VOICE:** A voice that learned your cadence.
-
-The protagonist hears his own style in the performance. The canal does not explain that he is responsible for everything; it reveals that his anger also became a habit he enjoyed.
-
-### 10.4 I-04 — The Flaming Vaults
-
-**Dantean function:** Circle 6, Heresy.  
-**Primary character:** Giridhar Lakshmipati.
-
-The Lower Citadel contains stone tombs with interiors of fire. Dissenters and rival thinkers stand in the vaults. Their arguments are not all correct. They are not all innocent. Their punishment is not proof that the Republic's accusation was true.
-
-Dev recognises Giridhar Lakshmipati, once his friend and intellectual sparring partner, later a public rival.
-
-**DEV:** Giridhar.
-
-**GIRIDHAR:** You still say my name like we're about to argue over a footnote.
-
-**DEV:** We used to argue over worse.
-
-**GIRIDHAR:** We used to trust each other with unfinished thoughts. That was before we started publishing them as weapons.
-
-**DEV:** I read what happened to your son.
-
-**GIRIDHAR:** No. You read the report. You helped write the sentence everyone used instead of his name.
-
-**DEV:** I didn't send him there.
-
-**GIRIDHAR:** You didn't need to. You made it easier for people to stop asking where he went.
-
-**DEV:** Your work was not beyond criticism.
-
-**GIRIDHAR:** It wasn't. I was vain. I was cruel in print. I liked humiliating men who deserved it, and sometimes I kept going after they stopped deserving it.
-
-**DEV:** Then you understand.
-
-**GIRIDHAR:** I understand that being wrong about one thing doesn't make the person who hurt you right.
-
-**DEV:** I used the dossier because I believed it.
-
-**GIRIDHAR:** You used the parts you believed. You saw the missing page. You decided it was inconvenient.
-
-Silence.
-
-**DEV:** I was told the source was reliable.
-
-**GIRIDHAR:** By Brijeshwar?
-
-Dev does not answer.
-
-**GIRIDHAR:** Your article didn't arrest my son, Dev. It made the arrest sound deserved.
-
-**DEV:** I am sorry.
-
-**GIRIDHAR:** That is a beginning. It is not a receipt.
-
-The player can ask:
-
-**"Do you know where your son is?"**
-
-**GIRIDHAR:** "I know where the last letter came from. I know which office stamped it. I do not know whether he is alive. Don't turn my uncertainty into a clue you can solve."
-
-**"Would you have done anything differently?"**
-
-**GIRIDHAR:** "Yes. I would have listened before I wrote. I would have stopped calling contempt courage."
-
-**"Can you forgive me?"**
-
-**GIRIDHAR:** "I am not a gate. You do not get through me by asking the right question."
-
-This conversation is a central accountability checkpoint. The player may accept the harm without defending himself, shift blame entirely to Brijeshwar, or become defensive. Record the choice, but do not make Giridhar forgive him in any branch.
-
-### 10.5 I-05 — The Three Belts
-
-**Dantean function:** Circle 7, Violence: Boiling Blood, Wood of Thorns and Burning Plain.
-
-**Belt 1 — Boiling Blood:** Sash-clad enforcers patrol a river of blood. They enforce neighbourhood rules outside the written law. Magistrates watch from balconies and decline to intervene. A single short threat encounter can be avoided by using cover, a pressure mechanism or a timed crossing. Combat is possible only as a limited escape action; it is not the intended solution.
-
-A Sash Captain says:
-
-**SASH CAPTAIN:** We kept the streets quiet.
-
-**DEV:** People were afraid to speak.
-
-**SASH CAPTAIN:** Quiet is quiet.
-
-**VIRGIL:** There are many ways to measure a street.
-
-**Belt 2 — The Wood of Thorns:** Disillusioned clerks, crushed whistleblowers and young scholars appear as knotted trees. Papers are stripped from their branches by flying shadows. The player can recover one paper and return it to a tree, revealing a name that was removed from an official record.
-
-A wounded clerk says:
-
-**CLERK:** They told me the form was temporary.
-
-**DEV:** What did it do?
-
-**CLERK:** It made a person disappear from the list. Then the list was the only place anyone was allowed to look.
-
-**Belt 3 — The Burning Plain:** Ash falls across a broad plain. Dev meets Brijeshwar Lahiri, his admired mentor and former teacher, whose role echoes Brunetto Latini. Brijeshwar is still articulate, still brilliant and still capable of tenderness. His failures are visible in the things he now calls necessary.
-
-**BRIJESHWAR:** You have become difficult to find.
-
-**DEV:** I thought you would be lower.
-
-**BRIJESHWAR:** You thought a great many things about where people belonged.
-
-**DEV:** You taught me how to write.
-
-**BRIJESHWAR:** I taught you how to make an argument survive contact with a hostile room.
-
-**DEV:** You taught me to leave out what weakened the point.
-
-**BRIJESHWAR:** I taught you to choose what mattered.
-
-**DEV:** You told me the dossier was clean.
-
-**BRIJESHWAR:** I told you it was credible.
-
-**DEV:** You knew the page was missing.
-
-**BRIJESHWAR:** I knew there were questions. I believed the larger danger was real.
-
-**DEV:** It was real.
-
-**BRIJESHWAR:** Yes.
-
-**DEV:** And you used that to make the rest acceptable.
-
-**BRIJESHWAR:** I watched the Republic nearly tear itself apart. I saw people killed in streets by men who did not care which flag was over the station. I thought order was the thing we had to save first.
-
-**DEV:** First became always.
-
-**BRIJESHWAR:** It did.
-
-**DEV:** You could have stopped.
-
-**BRIJESHWAR:** So could you.
-
-Brijeshwar's answer must land. He does not absolve Dev or take all the blame.
-
-**BRIJESHWAR:** I am not asking you to forgive me. I am asking you not to make me the only author of what you chose.
-
-**DEV:** I wanted you to be right.
-
-**BRIJESHWAR:** I wanted that too.
-
-Brijeshwar looks toward the falling ash.
-
-**BRIJESHWAR:** I loved the Republic. Then I loved the idea of being the man who could save it. There is a difference. It took me too long to notice.
-
-The player may leave immediately or ask one final question. Brijeshwar cannot be rescued or defeated. His scene is a confrontation, not a boss battle.
-
-### 10.6 I-06 — The Ten Trenches of the Machine
-
-**Dantean function:** Circle 8, Fraud.  
-**Recurring voice:** The Registrar.
-
-This is one continuous subterranean city of bureaus, studios, tribunals and administrative machines. The Ten Trenches are short connected spaces with distinct visual rules. They do not require ten full levels.
-
-1. **The Market of Praise:** Panderers sell outrage and admiration according to the current buyer.
-2. **The Inverted Office:** Gatekeepers exchange public trust and sacred office for monopolies, contracts and favours. Mahant Bhanudaas, a fictional religious-political authority, appears here.
-3. **The Backward Archive:** Chronicle-writers walk backwards, rewriting yesterday to justify tomorrow.
-4. **The Black Tar Tribunal:** Accounts are frozen, dossiers sealed and hearings delayed until the person waiting forgets what the accusation was.
-5. **The Lead Robes:** Magistrates wear gilded robes lined with crushing lead and hold sealed evidence the accused cannot read.
-6. **The Identity Exchange:** Auditors and brokers merge and split identities among shell houses and blank bonds.
-7. **The Tongue Gallery:** Strategists speak in persuasive flames about a golden age always just beyond the next cliff.
-8. **The Discord Studio:** Rumour-makers carry their own slogans as severed lanterns.
-9. **The Verification Bureau:** Every uncomfortable fact is stamped COUNTERFEIT and sent to an incinerator.
-10. **The Grand Tally:** A ceremonial voting hall where the result is already written on the wall before the doors open. A recorded blessing by Mahant Bhanudaas plays over the hall, linking religious sanction to the public ritual.
-
-The Inverted Office is lined with inverted stone shafts. At their entrance stands **Mahant Bhanudaas**, an influential religious authority whose blessing appears on civic ceremonies, appointments and official broadcasts. His robes are immaculate; the ledgers behind him are not.
-
-**MAHANT BHANUDAAS:** You have mistaken the office for the bargain.
-
-**DEV:** Then explain the bargain.
-
-**MAHANT BHANUDAAS:** The institution needed protection. The Republic offered it.
-
-**DEV:** In exchange for appointments, contracts and your blessing.
-
-**MAHANT BHANUDAAS:** In exchange for the doors remaining open.
-
-**DEV:** Who was kept outside?
-
-**MAHANT BHANUDAAS:** Every institution has a threshold.
-
-**DEV:** You made the threshold a market.
-
-**MAHANT BHANUDAAS:** I kept the institution alive.
-
-**DEV:** And what did it become?
-
-**MAHANT BHANUDAAS:** Something that could still speak.
-
-**DEV:** That isn't the same as something that tells the truth.
-
-Bhanudaas does not shout. He looks toward the ceremonial seal above the shaft.
-
-**MAHANT BHANUDAAS:** People wanted certainty. I gave them a ceremony.
-
-**DEV:** They wanted you to tell them what was right.
-
-**MAHANT BHANUDAAS:** They wanted someone to say it with authority.
-
-**DEV:** And you wanted them to keep listening.
-
-The player may inspect the appointment ledger, take a copy of the contract register, or leave it untouched. The ledger reveals the exchange of offices and favours, but it does not imply that every religious person or institution in the Republic participated in the bargain.
-
-The Registrar is heard throughout.
-
-**REGISTRAR:** Your concern has been received.
-
-**DEV:** By whom?
-
-**REGISTRAR:** By the relevant office.
-
-**DEV:** Which office?
-
-**REGISTRAR:** The office responsible for determining relevance.
-
-**DEV:** I want to see the evidence.
-
-**REGISTRAR:** Evidence is available to authorised persons.
-
-**DEV:** Who authorises them?
-
-**REGISTRAR:** The authorised authority.
-
-The player completes a multi-stage puzzle involving records, locked cabinets, a routing mechanism and a verification stamp. The puzzle is about tracing a document across offices, not about guessing a code. Optional files expose the route by which Dev's article became an official talking point.
-
-A former records assistant's note reads:
-
-> "The first copy was incomplete. The second was marked complete. The third was the only one anyone was allowed to see."
-
-The player reaches the Verification Bureau and finds a copy of the missing page from the Giridhar dossier. It does not prove that Giridhar was perfect. It proves that the evidence was more uncertain than Dev represented.
-
-The Registrar speaks again:
-
-**REGISTRAR:** The record is internally consistent.
-
-**DEV:** It is missing a page.
-
-**REGISTRAR:** The page is not part of the record.
-
-**DEV:** It was part of the event.
-
-**REGISTRAR:** The event is not the record.
-
-**DEV:** Then the record is a lie.
-
-**REGISTRAR:** The record is complete.
-
-The player chooses one:
-- **Open the archive:** Make the unredacted chain visible to every waiting figure. This is the strongest truth-and-repair action.
-- **Take the page:** Preserve the evidence privately. This is not a purely selfish act; it may keep the evidence safe, but it does not repair the public record.
-- **Destroy the file:** Prevent its continued use, but remove the evidence from those who might need it.
-
-The choice affects ending conditions and later callbacks. It does not create a generic good or evil label.
-
-### 10.7 I-07 — The Frozen Lake
-
-**Dantean function:** Circle 9, Treachery.  
-**Spatial idea:** Complete silence, white ice, stillness and reflected faces.
-
-The player crosses three named regions:
-- **Caïna:** kinship and neighbourhood betrayal.
-- **Antenora:** betrayal of civic trust and community.
-- **Ptolomaea:** betrayal of guests and those who entered under protection.
-- The central ice is **Judecca**, the deepest point.
-
-The frozen lake contains figures trapped in the ice, some holding one another in hatred, some embracing, some looking away. It is not a combat arena.
-
-The Registrar's voice is heard from below the ice:
-
-**REGISTRAR:** Betrayal is an exception. Exceptions require no explanation.
-
-At the centre stands a towering frozen mirror-statue with three brass wings. It is not a horned demon. Its wings generate the cold that keeps the lake still. Its three reflective faces distort three ideas: Truth, Mercy and Agency.
-
-Dev sees his own reflection holding the page he chose not to publish. The reflection is not an omniscient judge; it is an arrangement of things he already knows.
-
-**DEV:** I didn't know what would happen.
-
-**VIRGIL:** You knew enough to stop.
-
-**DEV:** I thought the cause mattered more.
-
-**VIRGIL:** It did matter.
-
-**DEV:** Then why—
-
-**VIRGIL:** Because a thing can matter and still not excuse what you do for it.
-
-**DEV:** I did not make the machine.
-
-**VIRGIL:** No.
-
-**DEV:** I did not arrest Giridhar's son.
-
-**VIRGIL:** No.
-
-**DEV:** I did not tell the offices to bury the page.
-
-**VIRGIL:** No.
-
-**DEV:** Then what is mine?
-
-**VIRGIL:** Your sentence. Your signature. Your silence afterward.
-
-Dev's reflection places the page on the ice. The player must pick it up and carry it to the far shore. This is the first time the game makes the physical inventory metaphor explicit: the protagonist must carry a record of what he did, not to display it as a trophy, but because dropping it would be another evasion.
-
-**DEV:** I thought if I could name the people responsible, I would know what to do with myself.
-
-**VIRGIL:** Names are useful. They are not a cure.
-
-The player exits the frozen lake through a narrow dark passage. The stars appear.
-
-**VIRGIL:** We are below the mountain now. The rest is climbing.
+# PART V — CHOICE AND CONTINUITY
+
+## 13. Narrative state
+
+Use structured event flags and choice records, not a visible moral meter. The following are stable event identifiers for implementation:
+
+- `owned_dev_harm`: Dev acknowledges his role in the dossier without transferring all responsibility to Brijeshwar or the system.
+- `opened_unredacted_archive`: Dev makes the missing page and full record visible.
+- `helped_piuba`: Dev performs a concrete act of help at Chulha Bazaar.
+- `refused_crowd_dehumanisation`: Dev rejects the reduction of Rangmahal's crowd to one category.
+- `accepted_personal_agency`: Dev acknowledges the choices he made within structural pressure.
+- `completed_rudrai_repair`: Dev helps shift the boulder without claiming the credit.
+- `shared_nimri_objects`: Dev completes the shared-object puzzle without restoring faction marks.
+- `carried_khar_pat_letters`: Dev helps the former editor carry letters and testimony.
+- `carried_the_record`: Dev carries the missing page across Neel Sar.
+- `chose_both_memories`: Dev deliberately accepts memory of both harm and care at Vasantara.
+- `rejected_false_certainty`: Dev acknowledges uncertainty in the Fixed Stars.
+- `accepted_gayatris_hand`: Dev accepts Gayatri's continued embrace when the rare ending is available.
+
+The rare ending requires accountability and meaningful repair, plus a tested combination of additional actions demonstrating compassion, humility, solidarity and agency. It must be achievable without completing every optional activity. The exact threshold remains a playtesting decision.
+
+## 14. Branching rules
+
+- Choices must sound like things Dev could plausibly say, not moral labels.
+- Include silence, refusal and leaving where the scene allows.
+- Do not provide one obviously saintly response and one obviously villainous response in every conversation.
+- Do not force agreement with a character's politics to proceed.
+- Do not make apology automatically produce forgiveness.
+- A clue may deepen or alter the player's interpretation without making an earlier conversation dishonest.
+- No one-scene cameo should become a mandatory lore lecture.
+- The player's selected guide names are display variables only. Their portrait and name do not change character identity, dialogue conditions or scene logic.
+
+## 15. Screenplay and level-design contracts
+
+Every scripted scene has a stable scene ID. The Level Design document specifies its spatial trigger, path, interactive object and state dependencies. The Screenplay contains the full dialogue, performance, branch options, original verse and audio direction.
+
+Use reciprocal links:
+- Level Design links to the matching Screenplay scene.
+- Screenplay links to the matching Level Design section.
+- Narrative story beats cite scene IDs and link to both.
+
+No dialogue should live only in a character biography or level brief. Character Sketches may describe sentence rhythm and vocal qualities, but never contain sample dialogue.
+
+## 16. Historical, cultural and political accuracy rules
+
+1. The 2002 violence must be handled through survivor dignity, memory, accountability and the reality of displacement. Never turn it into spectacle or a puzzle.
+2. Distinguish documented facts, allegations, legal findings, public claims and artistic interpretation.
+3. Never write invented private thoughts, motives or confessions for a recognisable real person.
+4. Use composite characters for contested wrongdoing, institutional collusion, bribery or private conversations.
+5. Historical poets may be recognisable through public biographical and literary clues, but their new lines must be explicitly identified as original pastiche.
+6. Verify language register and historical details before recording. A native or specialist language reviewer must approve every original-language poem.
+7. Do not make all Avartans speak the same Hindi. Regional and social register matters.
+8. Do not reduce Gujarat, India, any religion, caste, community or political constituency to one moral personality.
+9. Do not make one election result stand for the inner beliefs of every voter.
+10. The game is an authored reinterpretation, not an accusation index. Real-world reference notes remain in the creator's private research register.
 
 ---
 
-## 11. PURGATORIO — THE MIST MOUNTAIN
-
-**Act movement:** Dev moves from recognising contradictions to changing his conduct. The seven terraces are represented as a connected climb with seven distinct visual and gameplay challenges.
-
-**Visual language:** Salt air, wet stone, mist, grey-to-gold dawn, open space, visible vertical progress and ordinary human effort. Unlike Inferno, there are no labels carved into each terrace. The player must infer what the place is about.
-
-### 11.1 P-01 — The Coastal Shore (Ante-Purgatory)
-
-The player emerges at a quiet shore. Exhausted functionaries, editors, clerks and ordinary citizens sit among pieces of broken civic equipment. They are not monsters. Many waited too long to speak, often because they feared what might happen to their families.
-
-A former editor speaks to Dev:
-
-**VESSA:** You were quick to write about people who stayed silent.
-
-**DEV:** I thought silence protected the powerful.
-
-**VESSA:** Sometimes it does.
-
-**DEV:** And sometimes?
-
-**VESSA:** Sometimes a woman has two children and a door that can be kicked in. I did not become brave because you named cowardice in a column.
-
-**DEV:** I didn't know what you were afraid of.
-
-**VESSA:** You didn't ask.
-
-The player may help the former editor carry a crate of unfiled letters up the shore. This is an optional physical interaction and a small act of repair. If the player opens the crate, some letters contain private pleas that were never sent. They are not all noble or true. They are human records.
-
-Virgil explains that he cannot climb for Dev. The protagonist must move under his own power.
-
-### 11.2 P-02 — The Seven Terraces
-
-#### Terrace 1: The Bent Boulders (Pride)
-
-Famous essayists, commentators and movement architects carry enormous slabs engraved with their best sentences. Some are crushed by the weight of their own names.
-
-A Bent-Boulder Essayist speaks:
-
-**ESSAYIST:** I used to think the weight proved the words mattered.
-
-**DEV:** And now?
-
-**ESSAYIST:** Now I know I liked seeing my name carved larger than the person I was writing about.
-
-The player can help one person shift a stone without taking credit. The puzzle is a weight-and-placement mechanism; success requires redirecting load, not brute strength.
-
-**ESSAYIST:** You can put it down. The sentence will still be there.
-
-This can set a humility-related flag if the player completes the repair without claiming the inscription.
-
-#### Terrace 2: The Sewn Eyes (Envy)
-
-Former rivals from opposing salons sit in coarse cloth with their eyelids sewn shut. Their banners and faction colours are gone. They hear only each other's breathing.
-
-Two souls, **the first former rival** and **the second former rival**, speak in turns.
-
-**NERAL:** I knew his arguments before I knew his face.
-
-**SOVIN:** I knew his face from the posters. I never read the arguments.
-
-**DEV:** You hated each other?
-
-**NERAL:** We needed each other to stay wrong.
-
-**SOVIN:** If he was right, I had to become someone else. I preferred him to be a monster.
-
-The player must bring two objects from opposite sides of the terrace and place them in a shared resting space. The objects are identical except for their faction marks. Removing the marks allows the mechanism to open.
-
-The point is not that the two sides are identical. It is that identity-based hatred made understanding impossible.
-
-#### Terrace 3: The Blind Smoke (Wrath)
-
-A thick smoke hides the path. The player follows sound, touch and occasional light. Manish Lodhi stands beside a low wall.
-
-**DEV:** They built the machine to make people afraid.
-
-**MANISH:** Yes.
-
-**DEV:** They taught people who to hate.
-
-**MANISH:** Yes.
-
-**DEV:** They made the truth difficult to find.
-
-**MANISH:** Yes.
-
-**DEV:** Then what could anyone have done?
-
-**MANISH:** You have described the walls. You have not described the hands.
-
-**DEV:** The hands were trained.
-
-**MANISH:** Training is not a chain around every finger.
-
-**DEV:** You make it sound simple.
-
-**MANISH:** It is not simple. It is still a choice. A rigged room is not an empty room. Someone still decides whether to lock the door behind them.
-
-**DEV:** So everyone is responsible?
-
-**MANISH:** Everyone is responsible for what they can choose. Not everyone has the same choices. If you erase the difference, you become cruel. If you erase choice, you become comfortable.
-
-Manish asks Dev what he did when he discovered the missing page.
-
-**DEV:** I told myself the larger truth mattered more.
-
-**MANISH:** That is a very large blanket. It covers a great deal.
-
-The player can choose to acknowledge his own agency or retreat to a purely systemic explanation. The latter does not stop progress, but it weakens the accountability path.
-
-#### Terrace 4: The Running Ridge (Sloth)
-
-Figures run endlessly along a narrow cliff path. They are people who always waited for a safer election, a cleaner moment, a braver neighbour or a guarantee that action would work.
-
-A former policy officer calls out:
-
-**RUNNER:** There was always another meeting. Another appeal. Another reason not to be the first name on the page.
-
-**DEV:** Were you afraid?
-
-**RUNNER:** Of course.
-
-**DEV:** Then what should you have done?
-
-**RUNNER:** I should have stopped pretending that fear was a philosophy.
-
-The gameplay is a traversal sequence with moving platforms and pressure windows. The player should feel effort, not precision-platforming frustration.
-
-#### Terrace 5: Face-Down in the Dust (Avarice and Prodigality)
-
-Brokers, donors and ambitious reformers lie face-down. Their hands clutch contracts, titles and ceremonial objects. Some grasp too much; others have scattered everything to purchase the appearance of generosity.
-
-A Broker speaks without lifting his face:
-
-**BROKER:** I bought access. Then I bought a reputation for giving it away.
-
-**DEV:** Did it satisfy you?
-
-**BROKER:** For a while. Then the room got larger.
-
-**DEV:** What did you want?
-
-**BROKER:** To stop being afraid that I was ordinary.
-
-The player moves a heavy ledger from a pedestal to a shared table. The puzzle tests whether an object can be useful without being owned.
-
-#### Terrace 6: The Unreachable Orchard (Gluttony)
-
-Starved critics and commentators reach for fruit that recedes from their hands. They fed on outrage, gossip and moral superiority. The place is not a comic punishment for eating; it is an image of endless consumption without nourishment.
-
-A Critic says:
-
-**CRITIC:** I could tell you what everyone had done wrong.
-
-**DEV:** Could you tell them what they needed?
-
-**CRITIC:** I was busy being right.
-
-**DEV:** Were you?
-
-**CRITIC:** Often enough to become unbearable.
-
-The player listens to three conflicting testimonies and must resist selecting one as the complete account. The puzzle is a simple document arrangement: the correct outcome requires placing all three accounts together, including the one that contradicts the protagonist's preference.
-
-#### Terrace 7: The Wall of Fire (Lust / Borrowed Identity)
-
-The fire burns away borrowed identities rather than flesh. Words appear briefly in the flames: rebel, patriot, sceptic, loyalist, intellectual, victim, hero, traitor. They fade as the player crosses.
-
-Virgil does not command Dev to enter.
-
-**DEV:** What if I come out with nothing?
-
-**VIRGIL:** You will come out with what you carried honestly.
-
-**DEV:** And if that is not enough?
-
-**VIRGIL:** Then you will know it was yours.
-
-Dev crosses.
-
-At the top, Virgil gives his farewell.
-
-**DEV:** You knew where every path led.
-
-**VIRGIL:** No.
-
-**DEV:** You brought me here.
-
-**VIRGIL:** I brought you to the edge of what I can explain.
-
-**DEV:** What happens now?
-
-**VIRGIL:** Someone else will walk with you.
-
-**DEV:** Will I see you again?
-
-**VIRGIL:** You will remember the road. That is not the same thing.
-
-The guide steps back. The player customises the second guide's photograph and name when Beatrice appears at the garden threshold.
-
-### 11.3 P-03 — The Earthly Paradise (Summit Garden)
-
-The Summit Garden is a quiet, wind-swept courtyard with two clear streams: **Lethe**, which washes away the sharpness of shame, and **Eunoë**, which restores the memory of good actions. Do not treat either stream as a literal memory wipe that removes accountability. The sequence is about gaining a fuller memory rather than obsessively replaying only the worst moment.
-
-Beatrice appears as the second guide. She is not Gayatri. Her player-selected portrait and name are shown.
-
-**BEATRICE:** You expected a gate.
-
-**DEV:** I expected a verdict.
-
-**BEATRICE:** You have spent a long time asking for one.
-
-**DEV:** Is this the end?
-
-**BEATRICE:** It is the end of this climb.
-
-**DEV:** Where is Virgil?
-
-**BEATRICE:** Where his road ends.
-
-**DEV:** Is he gone?
-
-**BEATRICE:** He has not failed you. A guide can only take you as far as the guide's sight reaches.
-
-Dev approaches the two streams. In the water he sees a brief image of Gayatri, not the final reunion: the remembered movement of her hands repairing a book spine.
-
-**GAYATRI'S ECHO:** Was all that anger for justice? Or was anger easier to carry than grief?
-
-**DEV:** I don't know.
-
-**GAYATRI'S ECHO:** You don't have to answer me quickly.
-
-The image disappears. It is a memory, not a second physical meeting. The player may drink from Lethe, Eunoë or both. The intended path encourages both, but neither should function as a binary good/evil switch.
-
-**BEATRICE:** Lethe does not make an event harmless. Eunoë does not make a kindness payment. One softens the grip of the worst memory. The other reminds you that it was never the only one.
-
-**DEV:** If I remember the good, does it balance the bad?
-
-**BEATRICE:** You are still trying to keep accounts.
-
-**DEV:** How else do you judge a life?
-
-**BEATRICE:** Carefully. And with less confidence than you want.
-
-The path opens upward into Paradiso.
+# PART VI — SOURCE AND PRODUCTION NOTES
+
+## 17. Core source notes
+
+The following sources inform the historical reference spine. The game is not a documentary and must not reproduce their language as dialogue.
+
+- Human Rights Watch, [“We Have No Orders to Save You” (30 April 2002)](https://www.hrw.org/report/2002/04/30/we-have-no-orders-save-you/state-participation-and-complicity-communal-violence), for survivor testimony and the organisation's documented allegations concerning the 2002 violence.
+- Supreme Court of India, [Zakia Ahsan Jafri v. State of Gujarat (24 June 2022)](https://api.sci.gov.in/supremecourt/2018/34207/34207_2018_3_1502_36189_Judgement_24-Jun-2022.pdf), for the specific legal disposition of the larger-conspiracy complaint.
+- Cambridge University Press, [“Relief Instead of Rights: The Governance of Communal Violence”](https://www.cambridge.org/core/books/abs/communal-violence-forced-migration-and-the-state/relief-instead-of-rights-the-governance-of-communal-violence/49FF187CE241DA0FAC05734E0C999371), for scholarly examination of relief, rehabilitation and governance after communal violence.
+- Vibrant Gujarat, [official summit history](https://vibrantgujarat.com/vg-overview), and the Prime Minister's Office, [20 years of the Vibrant Gujarat Global Summit](https://www.pmindia.gov.in/en/news_updates/pm-addresses-programme-marking-20-years-celebration-of-vibrant-gujarat-global-summit/), for the 2003 launch and public investment narrative.
+- The Indian Express, [the Patidar agitation and its later political effects](https://indianexpress.com/article/cities/ahmedabad/gujarat-hardlook-patidar-agitation-a-fight-for-reservation-and-recognition-10207645/), for the 2015 movement, its leadership, the 2016 Una incident and subsequent political developments.
+- Association for Democratic Reforms, [Gujarat Assembly Election 2022 analysis](https://www.adrindia.org/sites/default/files/Gujarat_Assembly_Elections_2022_Criminal_and_Financial_background_details_of_Winning_Candidates_English.pdf), for the 2022 seat distribution.
+- Comptroller and Auditor General of India, [Gujarat State Finances Audit Report 2024–25](https://digitalreports.cag.gov.in/sfar/gujarat/chapter/1?from=app-1.4), for the state's recorded nominal GSDP.
+- PRS Legislative Research, [Gujarat Budget Analysis 2026–27](https://prsindia.org/budgets/states/gujarat-budget-analysis-2026-27), for budget estimates and projections.
+
+Historical poet and language sources are detailed in [Historical Reference Register](07-HISTORICAL-REFERENCE-REGISTER.md).
+
+## 18. Final continuity checklist
+
+- Dev's harm is specific, documented and not erased by his suffering.
+- Gayatri knows the truth before the journey and has independent agency.
+- Virgil and Beatrice are separate, player-customisable guides.
+- Brijeshwar is neither wholly monstrous nor absolved by fear.
+- Giridhar does not forgive Dev on demand; his son's fate is not a collectible mystery.
+- Piuba is not condemned for accepting food.
+- Manish distinguishes unequal circumstances from the erasure of agency.
+- Mahant Bhanudaas is a fictional individual, not a representation of a whole faith.
+- Daftari is an institutional persona, not the same character as Bhanudaas.
+- The western province is more than its political leadership or its worst tragedy.
+- The Gujarat reference is historically recognisable but culturally fictionalised.
+- The poets' languages are distinct, researched and reviewed.
+- All spoken lines belong in the Screenplay.
+- All scene placements and gameplay dependencies belong in Level Design.
+- All character descriptions and performance rules belong in Character Sketches.
+- The intended ending remains the fall; the embrace remains possible but difficult.
 
 ---
 
-## 12. PARADISO — THE NINE SPHERES OF UNLABELED LIGHT
-
-**Act movement:** The political vocabulary gradually falls away. The protagonist sees people and actions without the labels that previously made judgement easy. The final question becomes personal.
-
-**Visual language:** Weightless space, luminous but not sterile architecture, increasingly abstract scale, pale colour, gold, blue, ivory and restrained surreal geometry. The spheres should feel like successive changes in perception rather than nine unrelated maps.
-
-### 12.1 H-01 — Moon, Mercury and Venus
-
-#### Sphere 1: The Moon — Imperfect Courage
-
-Translucent silver-lit figures stand in a quiet place. A clerk, **the unnamed clerk**, tells of signing a form that helped a family escape immediate danger but also made another person disappear from the official record.
-
-**DEV:** You signed it.
-
-**IRIA:** I did.
-
-**DEV:** You knew what it meant.
-
-**IRIA:** I knew what the first page meant. I did not know what the second office would do with it.
-
-**DEV:** You could have refused.
-
-**IRIA:** Yes.
-
-**DEV:** Then why didn't you?
-
-**IRIA:** Because a child was behind the door. I chose the danger I could see. I have spent a long time asking whether I should have seen further.
-
-**DEV:** Do you regret it?
-
-**IRIA:** I regret the harm. I do not regret keeping the child alive.
-
-The scene establishes that coerced compromise and malice are not identical. It does not declare every compromise innocent.
-
-#### Sphere 2: Mercury — Measured Ambition
-
-A small group of administrators and builders worked inside flawed institutions to make limited improvements. Their work was neither revolutionary nor useless.
-
-A former administrator says:
-
-**ADMINISTRATOR:** We repaired the water line. We kept the school open. We stopped one eviction. None of it changed the Republic.
-
-**DEV:** Then what was it worth?
-
-**ADMINISTRATOR:** Ask the people who drank the water.
-
-Beatrice explains that action should not be judged only by whether it changes history at a monumental scale.
-
-**BEATRICE:** You were drawn to actions large enough to be remembered. Most lives are kept alive by smaller ones.
-
-#### Sphere 3: Venus — Transformed Passion
-
-Former firebrands and lovers appear in a warm, rose-coloured space. Their passion is not erased; it has become tenderness and attention.
-
-One former agitator says:
-
-**FORMER FIREBRAND:** I thought intensity was proof of sincerity.
-
-**DEV:** Wasn't it?
-
-**FORMER FIREBRAND:** Sometimes. Sometimes it was only noise that made me feel alive.
-
-The player can speak with two figures who once hated one another and now share a quiet task. Their reconciliation is not based on pretending their arguments never mattered.
-
-### 12.2 H-02 — Sun, Mars, Jupiter, Saturn and the Fixed Stars
-
-#### Sphere 4: The Sun — The Two Garlands
-
-Two concentric garlands of scholars and writers rotate slowly. One circle is rooted in inherited heritage; the other in secular reason. Neither is assigned the role of final authority. Each names the virtues of the other and the blind spots of its own tradition.
-
-**SCHOLAR OF THE INNER GARLAND:** We preserved memory and sometimes mistook age for truth.
-
-**SCHOLAR OF THE OUTER GARLAND:** We challenged superstition and sometimes mistook suspicion for intelligence.
-
-**INNER SCHOLAR:** We protected belonging and sometimes made belonging conditional.
-
-**OUTER SCHOLAR:** We defended independence and sometimes forgot that people need one another.
-
-**DEV:** Which of you is right?
-
-**BOTH:** Often, neither alone.
-
-**BEATRICE:** They have not stopped disagreeing. They have stopped treating disagreement as proof of corruption.
-
-The puzzle is an arrangement of two rotating rings. Each ring has a different set of valid alignments; the mechanism only opens when both are allowed to retain their own pattern while sharing a common centre.
-
-#### Sphere 5: Mars — The Elder's Prophecy
-
-A silver-haired ancestor of the Republic appears within a cross-shaped constellation. He remembers hospitality, fierce debate, local generosity and resilience before these virtues were recruited as slogans.
-
-Manish Lodhi appears here after completing his ascent. His presence confirms that the elder from the Blind Smoke has continued his journey.
-
-**MANISH:** You look smaller from here.
-
-**DEV:** So does everything.
-
-**MANISH:** That is not the same as meaning less.
-
-The Ancestor speaks:
-
-**ANCESTOR:** Our old streets were not innocent. We had our cruelties, our exclusions, our little kings. But we knew how to argue across a table and still leave room for a guest.
-
-**DEV:** People tell stories about a better past when they want the present to obey them.
-
-**ANCESTOR:** Yes. Nostalgia is a convenient historian. But a lie about the past does not make every good thing in it false.
-
-**DEV:** What do I do if I return?
-
-**ANCESTOR:** You will speak without a tribe. You will disappoint the throne and the crowd. You will be lonely.
-
-**DEV:** Is that a prophecy?
-
-**ANCESTOR:** It is a warning. Do not mistake loneliness for proof that you are right.
-
-#### Sphere 6: Jupiter — The Unlikely Just
-
-Ordinary, unlabeled souls form a vast balance of light. It includes people Dev once dismissed as ignorant, compromised or complicit. Piuba appears among them.
-
-**DEV:** You are here.
-
-**PIUBA:** You sound surprised.
-
-**DEV:** I thought I understood your place.
-
-**PIUBA:** You understood the bag.
-
-**DEV:** I thought taking it meant accepting the story printed on it.
-
-**PIUBA:** I took the food. I did not give them my mind.
-
-**DEV:** I wrote about people like you.
-
-**PIUBA:** You wrote about a crowd. I was trying to get home before the rain.
-
-**DEV:** I made you into an argument.
-
-**PIUBA:** You made many people into arguments. That is what a page can do when the writer forgets it is full of people.
-
-A collective voice forms from the lights:
-
-**THE JUST:** You have been measuring justice from a distance. You have mistaken the part you can see for the whole.
-
-**DEV:** Then how am I supposed to judge?
-
-**THE JUST:** With care. With evidence. With humility. And with the knowledge that your sight remains finite.
-
-#### Sphere 7: Saturn — The Contemplatives
-
-A ladder of quiet glass rises into darkness. The player climbs and looks down. The Sunken Republic becomes a tiny blue-grey shape, then a point.
-
-**DEV:** All of it.
-
-**BEATRICE:** Yes.
-
-**DEV:** The banners. The towers. The broadcasts. The borders. The whole fight.
-
-**BEATRICE:** It mattered to the people living in it.
-
-**DEV:** It looks so small.
-
-**BEATRICE:** Scale is not a verdict either.
-
-Let the camera hold. Do not add an explanatory speech. This is a visual pause.
-
-#### Sphere 8: The Fixed Stars — The Three Quiet Tests
-
-Three calm voices speak from three points of light. They are not examiners scoring an answer. The player receives one question at a time.
-
-**FIRST VOICE:** What do you still believe, now that your heroes have fallen?
-
-Player response options:
-- "That people deserve dignity even when I disagree with them."
-- "That truth matters, even when it embarrasses my side."
-- "I don't know what I believe without someone to argue against."
-
-**SECOND VOICE:** What do you still hope for, knowing no perfect republic waits below?
-
-Player response options:
-- "That people can make something kinder without making it pure."
-- "That I can repair one thing I once helped break."
-- "I don't know how to hope without expecting to be disappointed."
-
-**THIRD VOICE:** Who do you love, once the arguments end?
-
-Player response options:
-- "Gayatri."
-- "My answer has always been Gayatri."
-- "I never stopped."
-
-The choices shape final dialogue tone and record the player's stated beliefs. None independently determines the ending.
-
-#### Sphere 9: The Primum Mobile — The Point of Light
-
-A tiny centre of light is surrounded by nine rings. The player sees the rings move in relation to one another. No collection objective or conventional puzzle is required. The sequence is observational.
-
-**DEV:** I want to understand it.
-
-**BEATRICE:** Of course.
-
-**DEV:** I want to know what makes it fair.
-
-**BEATRICE:** I know.
-
-**DEV:** I want to know why some people get more than others.
-
-**BEATRICE:** I know.
-
-**DEV:** And?
-
-**BEATRICE:** You do not have to turn every mystery into a case you can win.
-
-The camera slowly approaches the point. The rings become sound, then light, then silence.
-
-### 12.3 H-03 — The Empyrean and the Final Reunion
-
-The vast architecture dissolves into a quiet sunlit room. It resembles the prologue room but is not an exact copy. No thrones, tribunal, scales or official verdict are visible. Gayatri stands in the room.
-
-Dev approaches. The player has no inventory, journal or interaction prompts except the final conversation. The game gives the reunion space.
-
-**GAYATRI:** You came.
-
-**DEV:** I did.
-
-**GAYATRI:** You look tired.
-
-**DEV:** I went a long way.
-
-**GAYATRI:** I know.
-
-**DEV:** I saw people I thought I understood.
-
-**GAYATRI:** And?
-
-**DEV:** I didn't.
-
-**GAYATRI:** That sounds like a start.
-
-**DEV:** I saw Brijeshwar.
-
-**GAYATRI:** I wondered if you would.
-
-**DEV:** He was still trying to explain himself.
-
-**GAYATRI:** And you?
-
-**DEV:** I kept waiting for someone to explain me.
-
-Gayatri looks at him. She does not interrupt.
-
-**DEV:** I hurt people. I made them carry sentences I wrote about them. I made you live beside a man who could dismantle an argument and still not hear the person speaking to him.
-
-**GAYATRI:** Yes.
-
-**DEV:** I am sorry.
-
-**GAYATRI:** I know.
-
-**DEV:** I wanted to say it properly. I wanted to say it without making it another argument.
-
-**GAYATRI:** You are doing that now.
-
-**DEV:** I love you. I loved you when I was being difficult. I loved you when I made everything harder than it needed to be. I love you now. I wanted one more chance to tell you where you could hear it from me.
-
-**GAYATRI:** I heard it in the ordinary things too.
-
-**DEV:** I don't know if I can stay.
-
-**GAYATRI:** You have not asked me what I want.
-
-**DEV:** I know what you want.
-
-**GAYATRI:** You know what you fear I will ask.
-
-**DEV:** I want to kiss you.
-
-**GAYATRI:** Then come here.
-
-They embrace and kiss. Hold the shot. No music swell until after the player has had time to remain in the moment.
-
-### 12.4 Ending A — The Fall (intended, more likely)
-
-This is the default outcome when the accumulated action pattern does not unlock the rare continuation.
-
-The kiss ends. Dev releases Gayatri first. A pull opens beneath him; the room loses its floor and becomes a dark vertical void. Gayatri reaches for him.
-
-**GAYATRI:** Dev—
-
-He falls without a scream. The camera does not follow him all the way down. The image fades to black.
-
-Do not show a judge, a sentence, a numerical score or a demon announcing his failure. Do not explain whether the fall is cosmic judgement, his own refusal to accept belonging, a law of the afterlife or a deliberately unresolved combination.
-
-The emotional meaning is that Dev has reached the thing he wanted and still cannot remain. His development was real, but his final dogma remained unchallenged.
-
-### 12.5 Ending B — The Embrace (rare optimistic continuation)
-
-The rare continuation becomes available only if the player has shown a coherent pattern of accountability, repair, compassion and independent moral judgement across the journey. It is not a reward for collecting every object.
-
-The kiss ends. Dev begins to loosen his hold, expecting the fall. Gayatri keeps her arms around him.
-
-**DEV:** I can't stay.
-
-**GAYATRI:** You keep saying what you cannot do.
-
-**DEV:** I don't deserve—
-
-**GAYATRI:** I know what you are about to say.
-
-**DEV:** You know what I did.
-
-**GAYATRI:** I do.
-
-**DEV:** Then why are you holding me?
-
-**GAYATRI:** Because I love you. You were never the only person allowed to decide what that means.
-
-Dev looks at her, frightened rather than suddenly cured.
-
-**DEV:** I don't know how to believe you.
-
-**GAYATRI:** Then don't make belief the price of being held.
-
-She holds him. The screen fades to white.
-
-This ending does not declare Dev innocent, perfect or beyond accountability. It permits the possibility that love and belonging are not trophies reserved for flawless people.
-
----
-
-# PART IV — CHOICE SYSTEM AND ENDING LOGIC
-
-## 13. Narrative variables
-
-Use explicit named flags and event records. No visible morality meter.
-
-### 13.1 Core event flags
-
-- **owned_harm_to_salen:** Dev acknowledges his role without shifting all blame to Brijeshwar or the system.
-- **opened_unredacted_archive:** Dev chooses to make the missing page and complete record visible.
-- **helped_edda:** Dev helps Piuba with the spilled ration bag or another concrete need.
-- **refused_crowd_dehumanisation:** Dev declines to reduce the Wind of Spectacle crowd to a single contemptuous category.
-- **accepted_personal_agency:** Dev acknowledges that systemic pressure did not remove every choice he made.
-- **completed_pride_repair:** Dev helps shift the Bent Boulder without claiming the credit.
-- **shared_the_terrace_objects:** Dev completes the Sewn-Eye task without restoring faction marks.
-- **helped_vessa:** Dev carries the letters with the former editor.
-- **carried_the_record:** Dev carries the page out of the Frozen Lake rather than abandoning it.
-- **chose_eunoe_memory:** Dev deliberately remembers good actions as well as harm.
-- **rejected_false_certainty:** Dev gives a nuanced answer in the Fixed Stars rather than claiming complete knowledge.
-- **accepted_maras_hand:** Final interaction choice, available only when the rare ending condition is met.
-
-### 13.2 Ending design
-
-The ending must not be a simple accumulation of good deeds. Implement a small set of authored narrative conditions:
-- Accountability is mandatory: owned_harm_to_salen must be true.
-- Repair is mandatory: opened_unredacted_archive or a specifically authored alternative repair action must be true.
-- At least three additional meaningful actions from the compassion, humility, agency and solidarity flags must be true.
-- The final scene then offers an additional player action: allow Gayatri to hold him / release the embrace.
-
-The exact threshold should be playtested. It must be achievable without exhausting every optional interaction, but difficult enough that careless, self-protective or purely performative play usually leads to the fall.
-
-Do not expose the conditions as points or call them sin score, karma or worthiness. The game should never tell the player that one action bought Heaven.
-
-## 14. Branching dialogue rules
-
-- Choices should be written as things Dev would plausibly say, not moral labels.
-- Do not include a clearly saintly option and an obviously villainous option in every conversation.
-- Include silence, leaving or refusing where appropriate.
-- Choices may change later dialogue without changing the main route.
-- Do not make every NPC forgive Dev.
-- Do not force the player to agree with every political opinion of a character to progress.
-- A clue may change the meaning of a conversation but should not make the earlier version feel dishonest.
-- Maintain the protagonist's voice: intelligent, defensive when cornered, capable of tenderness, and increasingly able to admit uncertainty.
-
-## 15. Dialogue implementation identifiers
-
-Use stable scene and node identifiers. Suggested prefixes:
-- PRO_ — Prologue.
-- INF_ — Inferno.
-- PUR_ — Purgatorio.
-- PAR_ — Paradiso.
-- END_ — Endings.
-
-Example node IDs:
-- PRO_GAYATRI_OFFER_01
-- INF_VIRGIL_GATE_01
-- INF_PIUBA_RATION_01
-- INF_GIRIDHAR_CONFRONT_01
-- INF_BRIJESHWAR_ASH_01
-- INF_REGISTRAR_ARCHIVE_01
-- PUR_MANISH_SMOKE_01
-- PUR_VIRGIL_FAREWELL_01
-- PAR_TWO_GARLANDS_01
-- PAR_FIXED_STARS_01
-- END_GAYATRI_REUNION_01
-- END_FALL_01
-- END_EMBRACE_01
-
-Store conditions and effects as structured data, not string searches inside dialogue text. Player-selected guide names must be injected as display variables and never used as stable character IDs.
-
----
-
-# PART V — SCREENPLAY AND PRODUCTION RULES
-
-## 16. Performance direction
-
-- Dev's performance should be restrained; his body often reveals what his dialogue avoids.
-- Gayatri speaks plainly and intimately. She does not deliver a sermon.
-- Virgil uses dry understatement, concise questions and intellectual humility.
-- Beatrice is precise and clear, but does not pretend that clarity resolves every mystery.
-- Brijeshwar speaks like a person who has made a career of explaining difficult compromises.
-- Giridhar is sharp but not omniscient. His grief is more important than winning an argument with Dev.
-- Piuba speaks practically and refuses to become a symbol.
-- Manish speaks gently but does not indulge fatalism.
-- The Registrar is calm, formulaic and unnervingly polite.
-
-## 17. Cinematic rules
-
-- Keep the prologue and final reunion intimate and deliberately paced.
-- Use gameplay camera for most conversations where possible.
-- Reserve fully scripted cinematic camera control for the prologue, guide transitions, Virgil's farewell and the final reunion.
-- Do not interrupt a serious line with unnecessary camera cuts.
-- Let silence and environmental sound carry some transitions.
-- The final kiss must be the longest uninterrupted emotional beat in the game.
-
-## 18. Music and sound cues
-
-- Prologue: intimate room tone, faint household ambience, no full theme.
-- Inferno: low mechanical drones, public-address fragments, wind and distant crowd rhythm.
-- Purgatorio: wind, water, stone, footsteps and sparse tonal motifs.
-- Paradiso: spacious, luminous textures, but avoid constant triumphal music.
-- Final reunion: return to a restrained motif from the prologue. In the fall ending, allow the sound to disappear before black. In the embrace ending, let the motif resolve only after the white fade begins.
-
-## 19. Continuity rules
-
-1. Gayatri knows Dev's sins before the journey. The final reunion must not reveal that she was unaware.
-2. Gayatri loves Dev. Her love does not erase his responsibility.
-3. Dev declines Gayatri's offer to accompany him at the beginning.
-4. Virgil and Beatrice are separate, player-customisable guides. Their player-selected portraits and display names do not change their authored narrative roles.
-5. Dev's political dogmas are dismantled before the final reunion.
-6. Dev's belief that he does not deserve Heaven persists to the final moment.
-7. The difficult fall is the intended and more likely ending.
-8. The optimistic continuation is rare and based on a coherent pattern of actions, not completionism.
-9. The Sunken Republic is fictional. It must not become a disguised set of real-person accusations.
-10. The game should not decide that every person in an institution or faction is evil, or that every opponent is righteous.
-11. The player should discover the political allegory through the world rather than receive a lecture.
-12. Do not imply that the protagonist's suffering automatically compensates for the harm he caused.
-
-## 20. Source and adaptation notes
-
-Use refs/Reinterpretation.md as the primary source for the Sunken Republic's nine circles, seven terraces and nine spheres. Use refs/summary-and-dialogs.md for the functional sequence of Dante's encounters, political exchanges, moral architecture, guide transitions and final vision.
-
-The game must create its own original dialogue. Avoid copying modern English translations of Dante, modern adaptations, game dialogue, lyrics or film scripts. Dante's original poem is public domain, but modern translations and adaptations may have separate rights.
-
----
-
-**End of Narrative Document, Version 2.1.**
+**End of Narrative Bible. Version 3.0.**
