@@ -2599,3 +2599,864 @@ If the player drinks from both:
 ---
 
 **End of Screenplay Chunk 3.**
+
+
+---
+
+# PART IV — PARADISO
+
+## PAR-01 — Taraval
+
+**Level Design:** [PAR-01 — Taraval](04-LEVEL-DESIGN.md#812-par-01-taraval)  
+**Location:** Taraval, Spheres 1 to 3: Moon, Mercury and Venus  
+**When:** First Paradiso chapter, after Vasantara  
+**Cast:** Dev, Beatrice, Moon Clerk, Teacher Poet, Small Administrator, Princess Singer, two former firebrands  
+**Historical literary references:** Savitribai Phule and Mirabai  
+**Mode:** Three connected encounters, optional reading and short environmental interactions  
+**State:** Record `heard_teacher_poet`, `heard_princess_singer`, and `saw_small_repairs`.
+
+### A. Sphere 1 — The Moon: Imperfect Courage
+
+[Taraval opens into a silver-lit courtyard. Translucent figures stand near a classroom and a row of filing desks. A Moon Clerk sits beside a form with two signatures. She is not hiding the paper.]
+
+**DEV:** You signed it.
+
+**MOON CLERK:** I did.
+
+**DEV:** You knew what it meant.
+
+**MOON CLERK:** I knew what the first page meant. I did not know what the second office would do with it.
+
+**DEV:** You could have refused.
+
+**MOON CLERK:** Yes.
+
+**DEV:** Then why didn't you?
+
+**MOON CLERK:** Because a child was behind the door. I chose the danger I could see. I have spent a long time asking whether I should have seen further.
+
+**DEV:** Do you regret it?
+
+**MOON CLERK:** I regret the harm. I do not regret keeping the child alive.
+
+**DEV:** Those two things can both be true?
+
+**MOON CLERK:** They were true before you arrived.
+
+**DEV:** Did you ever tell anyone what happened?
+
+**MOON CLERK:** I wrote it down. The office asked me to use the approved form. The approved form had no space for the second office.
+
+**DEV:** So you left it blank?
+
+**MOON CLERK:** I wrote in the margin.
+
+**DEV:** Did they read it?
+
+**MOON CLERK:** They read it well enough to ask me to submit a clean copy.
+
+**DEV:** And did you?
+
+**MOON CLERK:** I kept both.
+
+[The player may inspect the two versions of the form. The second has a margin note that changes the meaning of the first. No object is destroyed or hidden.]
+
+**BEATRICE:** You used to ask whether a person was innocent or guilty.
+
+**DEV:** I still need to know.
+
+**BEATRICE:** Sometimes you need to know what happened first.
+
+### B. The Teacher Poet
+
+[The classroom is simple. It contains low desks, chalk, a wall map, a water pot and books that have been repaired many times. A woman teacher is helping a girl sound out a word. She finishes the lesson before turning to Dev.]
+
+**TEACHER POET:** You have come to ask about the school.
+
+**DEV:** I thought I would ask about you.
+
+**TEACHER POET:** Then you will have to wait until the child has finished reading.
+
+[The girl completes the word. The teacher gives her the book, not praise.]
+
+**TEACHER POET:** Take it home. Bring it back with the page turned.
+
+**CHILD:** What if I cannot read the next one?
+
+**TEACHER POET:** Then bring that page too.
+
+[The child leaves.]
+
+**DEV:** You opened a school for girls.
+
+**TEACHER POET:** We opened a place where girls could learn.
+
+**DEV:** People opposed you.
+
+**TEACHER POET:** People opposed the idea. Some opposed the sight of us walking to the classroom. Some threw things. Some told the families that education would make their daughters disobedient.
+
+**DEV:** Did it?
+
+**TEACHER POET:** It made them able to read the rules they were expected to obey.
+
+**DEV:** Did you think education would change the whole society?
+
+**TEACHER POET:** I thought a child should not have to wait for society to become good before being taught.
+
+**DEV:** What did the books give them?
+
+**TEACHER POET:** A way to ask who had written the book.
+
+[She takes a folded page from the desk.]
+
+**TEACHER POET:** I wrote for people who were told that learning was not meant for them. The words should be plain enough to enter a home.
+
+[She recites.]
+
+**TEACHER POET — ORIGINAL GAME VERSE, NOT A HISTORICAL QUOTATION (MARATHI-INSPIRED PUBLIC POETRY):**
+
+> उघड दार हे ज्ञानाचे, वाट न पाहू कुणाची;  
+> अक्षर ज्याच्या हाती नाही, दुनिया त्याची कुणाची?
+
+**Plain Romanised reading:**
+
+> Ughad daar he dnyanache, vaat na pahu kunachi;  
+> akshar jyachya haati nahi, duniya tyachi kunachi?
+
+**English gloss:** Open the door of knowledge; do not wait for anyone. If a person is denied letters, whose world is it that they are expected to live in?
+
+[The verse is newly written for the game. It is not a Savitribai Phule quotation.]
+
+**DEV:** You make it sound like a door.
+
+**TEACHER POET:** It is a door. Someone has to open it. Someone has to keep it open. Someone has to make sure the next child can find it.
+
+**DEV:** What if the school is small?
+
+**TEACHER POET:** Then it is a small school. Do not ask the school to become a kingdom before you let a child enter.
+
+**DEV:** I have spent years writing about systems.
+
+**TEACHER POET:** Then write about the classroom too.
+
+**DEV:** A classroom is not a system.
+
+**TEACHER POET:** It is a room where a system decides who may sit.
+
+[The teacher returns the folded page to the desk.]
+
+**BEATRICE:** You were drawn to actions large enough to be remembered. Most lives are kept alive by smaller ones.
+
+**DEV:** A school can still be used to teach the wrong things.
+
+**TEACHER POET:** Of course. That is why the child must learn to read, not merely repeat.
+
+[The player may inspect the school register. The entries record attendance, books borrowed and names that were once missing from the roll.]
+
+### C. Sphere 2 — Mercury: Measured Ambition
+
+[A quiet civic repair site surrounds a working water line. A Small Administrator checks a pipe joint while two workers move tools. There are no banners or inauguration platform.]
+
+**ADMINISTRATOR:** We repaired the water line. We kept the school open. We stopped one eviction. None of it changed the Republic.
+
+**DEV:** Then what was it worth?
+
+**ADMINISTRATOR:** Ask the people who drank the water.
+
+**DEV:** You had no larger ambition?
+
+**ADMINISTRATOR:** I had several. They were all larger than the budget.
+
+**DEV:** Did you compromise?
+
+**ADMINISTRATOR:** Every day. The pipe needed a part we could not buy. The school needed a teacher we could not appoint. The family needed a week before the notice took effect. I decided which thing could wait and then had to see the people who waited.
+
+**DEV:** How do you know whether you chose correctly?
+
+**ADMINISTRATOR:** Sometimes I don't. Sometimes I go back and ask what happened.
+
+**DEV:** What if you cannot repair it?
+
+**ADMINISTRATOR:** Then I say what I tried, what failed and who has to decide next. A small repair is not a promise that nothing else is broken.
+
+[The player may inspect the water valve and help turn it. The pipe begins to flow. No triumphal music.]
+
+**DEV:** It does not look like much.
+
+**ADMINISTRATOR:** It is enough to fill a pot.
+
+### D. Sphere 3 — Venus: Transformed Passion
+
+[The light becomes warm and rose-coloured. A woman sings in a small courtyard. Her clothes suggest a courtly upbringing, but she stands without a court around her. Two former firebrands sit nearby, now sharing a task.]
+
+**PRINCESS SINGER:** You have come a long way to ask whether a person may choose what they love.
+
+**DEV:** I have met people who used love to excuse what they did.
+
+**PRINCESS SINGER:** Then you have met people who were afraid to name their hunger.
+
+**DEV:** Is devotion different?
+
+**PRINCESS SINGER:** It can be. It can also become another cage if someone else claims the right to define it.
+
+**DEV:** You left a life that had been chosen for you.
+
+**PRINCESS SINGER:** I left a place where every door had already been named mine.
+
+**DEV:** Did you not feel afraid?
+
+**PRINCESS SINGER:** Fear came with me. It did not get to choose my direction.
+
+[She begins a short original song. The meter is loose and devotional, drawing on Rajasthani and Braj registers. This is not an authentic Mirabai composition.]
+
+**PRINCESS SINGER — ORIGINAL GAME VERSE, NOT A HISTORICAL QUOTATION (RAJASTHANI/BRAJ-INSPIRED PADA):**
+
+> म्हारो मन श्याम संग लाग्यो, राज री रीत न भावे;  
+> पग पग रोकै जग सारा, प्रीत कहाँ रुक पावे?
+
+**Plain Romanised reading:**
+
+> Mhaaro man Shyam sang laagyo, raaj ri reet na bhaave;  
+> pag pag rokai jag saara, preet kahaan ruk paave?
+
+**English gloss:** My heart has joined itself to Shyam; the customs of the palace no longer please it. The world may block each step, but where can love be made to stop?
+
+[The Princess Singer lets the final note fall without ornament.]
+
+**DEV:** Did you ever wish you had stayed?
+
+**PRINCESS SINGER:** I have missed people. I have missed rooms. I have missed the sound of a place that no longer holds me. That is not the same as wishing I had surrendered my life.
+
+**DEV:** And the people who loved you?
+
+**PRINCESS SINGER:** Some loved the person. Some loved the role. Some could not tell the difference.
+
+[One of the former firebrands speaks while tying a bundle.]
+
+**FORMER FIREBRAND:** I thought intensity was proof of sincerity.
+
+**DEV:** Wasn't it?
+
+**FORMER FIREBRAND:** Sometimes. Sometimes it was only noise that made me feel alive.
+
+**SECOND FIREBRAND:** We used to think if the other person stopped being our enemy, we would have nothing left to say.
+
+**DEV:** And now?
+
+**SECOND FIREBRAND:** Now we have to learn how to talk about something else.
+
+**PRINCESS SINGER:** Passion is not made smaller when it becomes kind.
+
+[The player may remain and listen to the song's instrumental refrain. The path opens toward Sukhavan.]
+
+**Progression:** Set `heard_teacher_poet` and `heard_princess_singer` when the encounters are completed. Transition to Sphere 4.
+
+---
+
+## PAR-02 — Sukhavan
+
+**Level Design:** [PAR-02 — Sukhavan](04-LEVEL-DESIGN.md#813-par-02-sukhavan)  
+**Location:** Sukhavan, Spheres 4 to 8: Sun, Mars, Jupiter, Saturn and Fixed Stars  
+**When:** Second Paradiso chapter  
+**Cast:** Dev, Beatrice, Reforming Lexicographer, Inner Scholar, Outer Scholar, Ancestor, Manish Lodhi, Piuba, the Just, Three Quiet Voices  
+**Historical literary references:** Narmad and the Cacciaguida / Jayaprakash Narayan functions  
+**Mode:** Rotating-ring puzzle, archive notebook, regional inheritance conversation, character returns and three quiet questions  
+**State:** Record `aligned_two_garlands`, `heard_ancestor_history`, `rejected_false_certainty` and selected answers to the Three Quiet Tests.
+
+### A. Sphere 4 — The Sun: The Two Garlands
+
+[Two concentric garlands of light rotate slowly. One is made of old manuscripts, oral histories and inherited forms. The other is made of scientific instruments, public records and critical essays. Neither has a throne. The player must rotate each ring until both retain their own pattern while sharing a common centre.]
+
+**INNER SCHOLAR:** We preserved memory and sometimes mistook age for truth.
+
+**OUTER SCHOLAR:** We challenged superstition and sometimes mistook suspicion for intelligence.
+
+**INNER SCHOLAR:** We protected belonging and sometimes made belonging conditional.
+
+**OUTER SCHOLAR:** We defended independence and sometimes forgot that people need one another.
+
+**DEV:** Which of you is right?
+
+**BOTH:** Often, neither alone.
+
+**BEATRICE:** They have not stopped disagreeing. They have stopped treating disagreement as proof of corruption.
+
+**DEV:** You speak as though both traditions have equal claims.
+
+**INNER SCHOLAR:** They do not make equal claims about every question.
+
+**OUTER SCHOLAR:** Some claims are better supported than others. We are not asking you to pretend otherwise.
+
+**DEV:** Then what are you asking?
+
+**INNER SCHOLAR:** To know what your tradition has taught you.
+
+**OUTER SCHOLAR:** And to know when it has taught you something false.
+
+**DEV:** What if the truth embarrasses the people who gave me my language?
+
+**INNER SCHOLAR:** Then it is still the truth.
+
+**OUTER SCHOLAR:** And if your criticism becomes contempt, it is still contempt.
+
+[The player rotates the two rings. The mechanism opens only when each ring keeps its own alignment while sharing a central axis.]
+
+**DEV:** I used to think one side had to be defeated before anything could be built.
+
+**BEATRICE:** You were looking for a victory where a relationship was required.
+
+### B. The Reforming Lexicographer
+
+[An alcove contains word lists, a handwritten dictionary, pages of essays and a map of the western province. A man sits among the papers. His clothes and tools suggest a nineteenth-century writer and reformer. He is known in the creator's private reference as the Reforming Lexicographer.]
+
+**LEXICOGRAPHER:** You have been looking at the map.
+
+**DEV:** The names changed.
+
+**LEXICOGRAPHER:** Names always change. Sometimes the people notice. Sometimes the map notices first.
+
+**DEV:** You tried to give a language a dictionary.
+
+**LEXICOGRAPHER:** I tried to write down the words people were already using. A dictionary is not a fence. It is a record of what a language has carried.
+
+**DEV:** Did you want people to be proud of their language?
+
+**LEXICOGRAPHER:** I wanted them to know it could do more than repeat the words of a court.
+
+**DEV:** And the province?
+
+**LEXICOGRAPHER:** A people may love the place they come from. But pride becomes a prison when it demands that everyone speak with one mouth.
+
+[He opens a notebook.]
+
+**LEXICOGRAPHER:** A language needs words for its own failures too.
+
+[He recites a short original Gujarati verse. It is not taken from Narmad's published work.]
+
+**LEXICOGRAPHER — ORIGINAL GAME VERSE, NOT A HISTORICAL QUOTATION (NINETEENTH-CENTURY GUJARATI PUBLIC-POETRY PASTICHE):**
+
+> નામ લખું તો નગર જાગે, નામ મિટે તો કોણ?  
+> શબ્દ જો કામે ના આવે, શાને આ લેખન?
+
+**Plain Romanised reading:**
+
+> Naam lakhun to nagar jaage, naam mite to kon?  
+> Shabd jo kaame na aave, shaane aa lekhan?
+
+**English gloss:** When I write a name, the town wakes; when the name is erased, who remains? If a word cannot serve a life, why do I write at all?
+
+**DEV:** You wanted to define the people.
+
+**LEXICOGRAPHER:** I wanted to give them tools to describe themselves.
+
+**DEV:** Is there a difference?
+
+**LEXICOGRAPHER:** There must be. Otherwise the dictionary becomes another authority.
+
+**DEV:** What happens when a word becomes a slogan?
+
+**LEXICOGRAPHER:** It can gather people. It can also narrow what they are allowed to mean.
+
+**DEV:** I have done that with sentences.
+
+**LEXICOGRAPHER:** Then keep a record of the people who had to live beneath them.
+
+[Dev closes the notebook carefully.]
+
+### C. Sphere 5 — Mars: The Ancestor
+
+[A cross-shaped constellation appears against a deep blue field. An old man stands on a low stone platform. He is the Ancestor, a fictional composite. He does not wear a crown or insignia. Manish Lodhi stands nearby.]
+
+**MANISH:** You look smaller from here.
+
+**DEV:** So does everything.
+
+**MANISH:** That is not the same as meaning less.
+
+[The Ancestor approaches. He looks at Dev without ceremony.]
+
+**ANCESTOR:** You have come from the western province.
+
+**DEV:** Yes.
+
+**ANCESTOR:** Your speech carries it.
+
+**DEV:** So I have been told.
+
+**ANCESTOR:** You sound as though you are apologising for it.
+
+**DEV:** I have spent a long time hearing people use it as proof.
+
+**ANCESTOR:** Proof of what?
+
+**DEV:** That the province is the future. That it is the past. That it is a warning. That it is a model. That it is an answer.
+
+**ANCESTOR:** A place is a poor answer to a question asked by people who do not live there.
+
+**DEV:** You remember what it was like before the rupture?
+
+**ANCESTOR:** I remember a great many things. Do not mistake my memory for a complete history.
+
+**DEV:** People tell stories about a better past when they want the present to obey them.
+
+**ANCESTOR:** Yes. Nostalgia is a convenient historian. But a lie about the past does not make every good thing in it false.
+
+**DEV:** What was worth keeping?
+
+**ANCESTOR:** A guest could enter a house before his politics were known. A neighbour could disagree with you over a cup and still help carry water the next morning. A teacher could give a child a book without asking which family had sent her. People argued. People excluded. People were cruel. There were little kings in every lane. But there were also habits of care that no ruler invented.
+
+**DEV:** You make it sound like a story.
+
+**ANCESTOR:** It was a life. Stories came afterwards.
+
+**DEV:** What do you remember about 2002?
+
+[The Ancestor does not answer immediately. The constellation turns slowly.]
+
+**ANCESTOR:** I remember the names that stopped being spoken in public. I remember the houses that remained empty. I remember people who crossed a street because they did not know which neighbour would recognise them. I remember others who carried food, opened doors or tried to get a frightened family somewhere safe. I remember that the same date did not mean the same thing to every person who survived it.
+
+**DEV:** Did the province recover?
+
+**ANCESTOR:** A road can be repaired while a family is still waiting for an answer. A shop can open while a neighbour does not return. Recovery is not one thing.
+
+**DEV:** Then came the investment story. The factories. The summits. The infrastructure. The promise that the province could show the rest of the country what was possible.
+
+**ANCESTOR:** Some promises became roads and plants and work. Some became documents. Some became expectations that were never equally shared.
+
+**DEV:** Was it wrong to want those things?
+
+**ANCESTOR:** No. A child needs a school and a household needs a wage. A road can save a journey. An industry can give a village work. But a new building does not answer every old question.
+
+**DEV:** In 2014, the man who led the province became the leader of the country.
+
+**ANCESTOR:** A public office changed hands. The province became part of a national argument.
+
+**DEV:** And people began to speak as though every achievement and every failure belonged to one man.
+
+**ANCESTOR:** That is what happens when a whole place is made to wear one face.
+
+**DEV:** Then the young came into the streets in 2015. They asked for reservation, opportunity, a future. A year later, others marched after men were beaten because they were Dalit.
+
+**ANCESTOR:** Two different struggles. Do not make them identical because they happened near one another in time.
+
+**DEV:** They both asked whether the promise of the province reached everyone.
+
+**ANCESTOR:** Yes. But each group carried its own history, its own language and its own demand. If you turn them into one symbol, you will not have understood either.
+
+**DEV:** Then the elections. One result close. Another enormous. People tried to read the whole future from the numbers.
+
+**ANCESTOR:** A vote is an act. A tally is the record of acts. Neither is the private diary of a whole population.
+
+**DEV:** How do you know what people wanted?
+
+**ANCESTOR:** You ask them. And then you ask again when the circumstances change.
+
+**DEV:** The reports now speak of tens of lakh crores. Roads, ports, factories, power, new projects. The budget projects more growth.
+
+**ANCESTOR:** Those numbers matter. So do the assumptions beneath them. A projection is a promise made by arithmetic. A household lives in time.
+
+**DEV:** You keep returning to the household.
+
+**ANCESTOR:** Because that is where the country is eaten, washed, taught, argued over and repaired.
+
+**DEV:** What should I say about the province when I return?
+
+**ANCESTOR:** Say what you know. Say what you do not know. Keep the date beside the claim. Do not turn a person into a statistic because the statistic fits your sentence. Do not turn a tragedy into the whole identity of a place. Do not turn a new road into proof that every old wound has closed.
+
+**DEV:** What if people demand that I choose a side?
+
+**ANCESTOR:** You will have to choose what you stand against. You do not have to choose which people are allowed to matter.
+
+**DEV:** And if I speak against the throne and the crowd?
+
+**ANCESTOR:** You will be called a traitor by one and a coward by the other.
+
+**DEV:** You sound certain.
+
+**ANCESTOR:** I am warning you, not predicting the weather.
+
+**DEV:** Is that what happened to you?
+
+**ANCESTOR:** I was not always brave. I was not always right. I was sometimes welcomed, sometimes ignored and sometimes punished for the wrong reason. Do not use my life as proof that your own path is correct.
+
+**DEV:** Then what do I do?
+
+**ANCESTOR:** You will speak without a tribe. You will disappoint the throne and the crowd. You will be lonely.
+
+**DEV:** Is that a prophecy?
+
+**ANCESTOR:** It is a warning. Do not mistake loneliness for proof that you are right.
+
+[Manish steps closer.]
+
+**MANISH:** You look smaller from here.
+
+**DEV:** You said that already.
+
+**MANISH:** I know. I wanted to see whether you would answer differently.
+
+**DEV:** I don't think I have.
+
+**MANISH:** Then keep walking until you do.
+
+[The Ancestor steps back. He does not disappear; the constellation carries the scene onward.]
+
+### D. Sphere 6 — Jupiter: The Unlikely Just
+
+[Ordinary, unlabeled souls form a vast balance of light. There are no banners, categories or visible ranks. Piuba stands among them.]
+
+**DEV:** You are here.
+
+**PIUBA:** You sound surprised.
+
+**DEV:** I thought I understood your place.
+
+**PIUBA:** You understood the bag.
+
+**DEV:** I thought taking it meant accepting the story printed on it.
+
+**PIUBA:** I took the food. I did not give them my mind.
+
+**DEV:** I wrote about people like you.
+
+**PIUBA:** You wrote about a crowd. I was trying to get home before the rain.
+
+**DEV:** I made you into an argument.
+
+**PIUBA:** You made many people into arguments. That is what a page can do when the writer forgets it is full of people.
+
+**DEV:** I am sorry.
+
+**PIUBA:** I heard you the first time.
+
+**DEV:** I don't know what else to say.
+
+**PIUBA:** Then maybe listen for a while.
+
+[A wider voice gathers from the surrounding lights.]
+
+**THE JUST:** You have been measuring justice from a distance. You have mistaken the part you can see for the whole.
+
+**DEV:** Then how am I supposed to judge?
+
+**THE JUST:** With care. With evidence. With humility. And with the knowledge that your sight remains finite.
+
+**DEV:** What if I get it wrong?
+
+**THE JUST:** Then correct what you can. Do not make certainty the price of beginning.
+
+[Piuba turns back toward the other souls. She does not offer a private reconciliation.]
+
+### E. Sphere 7 — Saturn: The Contemplatives
+
+[A ladder of quiet glass rises into darkness. The player climbs slowly. Looking down, Avarta becomes a tiny blue-grey shape, then a point.]
+
+**DEV:** All of it.
+
+**BEATRICE:** Yes.
+
+**DEV:** The banners. The towers. The broadcasts. The borders. The whole fight.
+
+**BEATRICE:** It mattered to the people living in it.
+
+**DEV:** It looks so small.
+
+**BEATRICE:** Scale is not a verdict either.
+
+**DEV:** I thought if I could understand the whole thing, I could explain why people did what they did.
+
+**BEATRICE:** You wanted the whole thing to fit inside an argument.
+
+**DEV:** Doesn't it?
+
+**BEATRICE:** No.
+
+[The camera holds. Do not add explanatory music or another speech.]
+
+### F. Sphere 8 — The Fixed Stars: The Three Quiet Tests
+
+[Three points of light appear. Each voice speaks from a different direction. They are not judges and do not grade answers.]
+
+**FIRST VOICE:** What do you still believe, now that your heroes have fallen?
+
+[Player response options:]
+- "That people deserve dignity even when I disagree with them."
+- "That truth matters, even when it embarrasses my side."
+- "I don't know what I believe without someone to argue against."
+
+[The answer is recorded as a spoken belief, not a moral score.]
+
+**SECOND VOICE:** What do you still hope for, knowing no perfect republic waits below?
+
+[Player response options:]
+- "That people can make something kinder without making it pure."
+- "That I can repair one thing I once helped break."
+- "I don't know how to hope without expecting to be disappointed."
+
+[The answer is recorded.]
+
+**THIRD VOICE:** Who do you love, once the arguments end?
+
+[Player response options:]
+- "Gayatri."
+- "My answer has always been Gayatri."
+- "I never stopped."
+
+[The voices do not react. The lights remain where they are.]
+
+**Progression:** If Dev gives an answer that leaves room for uncertainty rather than claiming complete knowledge, set `rejected_false_certainty`. The route opens toward Antar Pol.
+
+---
+
+## PAR-03 — Antar Pol and Anant Aangan
+
+**Level Design:** [PAR-03 — Antar Pol and Anant Aangan](04-LEVEL-DESIGN.md#814-par-03-antar-pol-and-anant-aangan)  
+**Location:** Antar Pol, the Primum Mobile and Anant Aangan  
+**When:** Final chapter  
+**Cast:** Dev, Beatrice, Gayatri  
+**Mode:** Observational sequence followed by an uninterrupted reunion cinematic and ending branch  
+**State:** Ending state is evaluated from authored accountability, repair and other event flags. The player may accept Gayatri's hand only if the difficult embrace ending is available.
+
+### A. The Primum Mobile
+
+[The path narrows into Antar Pol. No seal, throne or gatekeeper is visible. Beyond it, nine rings of light turn around a tiny, blinding centre. The player can move slowly around the point. No conventional puzzle is required.]
+
+**DEV:** I want to understand it.
+
+**BEATRICE:** Of course.
+
+**DEV:** I want to know what makes it fair.
+
+**BEATRICE:** I know.
+
+**DEV:** I want to know why some people get more than others.
+
+**BEATRICE:** I know.
+
+**DEV:** And?
+
+**BEATRICE:** You do not have to turn every mystery into a case you can win.
+
+**DEV:** I have spent my whole life looking for the thing beneath the thing.
+
+**BEATRICE:** Sometimes there is another thing. Sometimes there is a person.
+
+**DEV:** I thought if I reached the centre, I would finally know where I stood.
+
+**BEATRICE:** You have been standing somewhere this entire time.
+
+**DEV:** That is not enough.
+
+**BEATRICE:** It may have to be.
+
+[The camera approaches the point. The rings become sound, then light, then silence. Beatrice remains behind. The architecture dissolves.]
+
+### B. Anant Aangan — The reunion
+
+[Anant Aangan resembles the prologue room but is not an exact copy. No throne, tribunal, scales or official verdict are visible. Gayatri stands in the room. Dev enters slowly. There are no UI prompts.]
+
+**GAYATRI:** You came.
+
+**DEV:** I did.
+
+**GAYATRI:** You look tired.
+
+**DEV:** I went a long way.
+
+**GAYATRI:** I know.
+
+**DEV:** I saw people I thought I understood.
+
+**GAYATRI:** And?
+
+**DEV:** I didn't.
+
+**GAYATRI:** That sounds like a start.
+
+**DEV:** I saw Brijeshwar.
+
+**GAYATRI:** I wondered if you would.
+
+**DEV:** He was still trying to explain himself.
+
+**GAYATRI:** And you?
+
+**DEV:** I kept waiting for someone to explain me.
+
+**GAYATRI:** Did they?
+
+**DEV:** No. They asked me what I had done.
+
+**GAYATRI:** Did you answer?
+
+**DEV:** Eventually.
+
+**GAYATRI:** That is not the same as answering honestly.
+
+**DEV:** I know.
+
+**GAYATRI:** Tell me what you want to tell me. Not what you think will make the story end properly.
+
+[Dev looks at her. He does not reach for her yet.]
+
+**DEV:** I hurt people. I made them carry sentences I wrote about them. I made you live beside a man who could dismantle an argument and still not hear the person speaking to him.
+
+**GAYATRI:** Yes.
+
+**DEV:** I am sorry.
+
+**GAYATRI:** I know.
+
+**DEV:** I wanted to say it properly. I wanted to say it without making it another argument.
+
+**GAYATRI:** You are doing that now.
+
+**DEV:** I used to think if I could make the world understand what was wrong, I would have done something useful.
+
+**GAYATRI:** Sometimes you did something useful.
+
+**DEV:** Sometimes I made things worse.
+
+**GAYATRI:** Yes.
+
+**DEV:** I kept thinking the cause would protect the people I hurt while I was serving it.
+
+**GAYATRI:** Causes do not hold people when they are frightened.
+
+**DEV:** I know that now.
+
+**GAYATRI:** Do you?
+
+**DEV:** I am trying to.
+
+**GAYATRI:** That is different.
+
+[Dev looks around the room.]
+
+**DEV:** I kept thinking about the things we did not finish. The books. The plans. The arguments about the kitchen. The reading room.
+
+**GAYATRI:** You never did fix that shelf.
+
+**DEV:** I know.
+
+**GAYATRI:** It was leaning for years.
+
+**DEV:** I was going to fix it.
+
+**GAYATRI:** You were going to do many things.
+
+[They share a small, familiar smile. It does not resolve the conversation.]
+
+**DEV:** I love you. I loved you when I was being difficult. I loved you when I made everything harder than it needed to be. I love you now. I wanted one more chance to tell you where you could hear it from me.
+
+**GAYATRI:** I heard it in the ordinary things too.
+
+**DEV:** I don't know if I can stay.
+
+**GAYATRI:** You have not asked me what I want.
+
+**DEV:** I know what you want.
+
+**GAYATRI:** You know what you fear I will ask.
+
+**DEV:** You offered to come with me.
+
+**GAYATRI:** I did.
+
+**DEV:** I thought I was sparing you.
+
+**GAYATRI:** You were deciding for me.
+
+**DEV:** I know.
+
+**GAYATRI:** You have said that several times.
+
+**DEV:** I don't know how to stop being that person.
+
+**GAYATRI:** You stopped being that person in some moments. You returned to it in others. That is what change looks like when it is not a story written after the fact.
+
+**DEV:** I wanted you to say I was better.
+
+**GAYATRI:** I am not a certificate.
+
+**DEV:** I know.
+
+**GAYATRI:** And I am not everyone you hurt.
+
+**DEV:** I know that too.
+
+**GAYATRI:** Then stop asking me to speak for them.
+
+**DEV:** I want to kiss you.
+
+**GAYATRI:** Then come here.
+
+[Dev approaches. Gayatri does not move first. He waits until she reaches for him. They kiss. Hold the shot. No score, no commentary, no additional character enters.]
+
+[The ending branches only after the kiss ends.]
+
+### C. END-FALL — The Fall
+
+**Level Design:** [END-FALL — The Fall](04-LEVEL-DESIGN.md#814-par-03-antar-pol-and-anant-aangan)  
+**Trigger:** Default and more likely ending, or rare-ending requirements not met  
+**State:** End the game after the fall and fade to black.
+
+[The kiss ends. Dev's hands loosen. Gayatri notices before he steps back.]
+
+**GAYATRI:** Dev?
+
+[He cannot answer. He releases the embrace first. The space behind him opens into the dark. Gayatri reaches for his hand.]
+
+**GAYATRI:** Dev—
+
+[He falls. Gayatri remains at the edge, arm extended. The sound disappears before the screen fades to black.]
+
+[Do not show a verdict, judge, gate, sin count or explanatory voice. Do not clarify whether the fall is cosmic judgement, self-rejection or something else.]
+
+### D. END-EMBRACE — The Embrace
+
+**Level Design:** [END-EMBRACE — The Embrace](04-LEVEL-DESIGN.md#814-par-03-antar-pol-and-anant-aangan)  
+**Trigger:** Difficult ending available only when accountability and repair conditions are met and Dev accepts Gayatri's hand  
+**State:** Set `accepted_gayatris_hand`. End after the white fade.
+
+[The kiss ends. Dev expects the fall. His body begins to pull away. Gayatri keeps holding him.]
+
+**DEV:** I can't stay.
+
+**GAYATRI:** You keep saying what you cannot do.
+
+**DEV:** I don't deserve—
+
+**GAYATRI:** I know what you are about to say.
+
+**DEV:** You know what I did.
+
+**GAYATRI:** I do.
+
+**DEV:** Then why are you holding me?
+
+**GAYATRI:** Because I love you. You were never the only person allowed to decide what that means.
+
+**DEV:** I don't know how to believe you.
+
+**GAYATRI:** Then don't make belief the price of being held.
+
+[Dev looks at her. There is no sudden understanding, no declaration of innocence. He has to decide whether to keep holding on.]
+
+**DEV:** I don't know how to stay.
+
+**GAYATRI:** You do not have to know everything before you choose.
+
+[Player action: accept Gayatri's hand. This is not a second dialogue tree. The player either allows the embrace to continue or pulls away.]
+
+[If the player accepts, Gayatri holds him. Dev does not look toward the void again. The camera remains with them as the room begins to brighten.]
+
+**DEV:** I love you.
+
+**GAYATRI:** I know.
+
+[The world fades to white. No narrator explains what has happened.]
+
+---
+
+**End of Screenplay. Version 1.0, complete story draft.**
