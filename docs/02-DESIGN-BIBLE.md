@@ -2,7 +2,7 @@
 ## Design Bible: Visual, Audio and Experiential Direction
 
 **Document:** WH-DB-001  
-**Version:** 1.1  
+**Version:** 1.2  
 **Status:** Art-direction baseline  
 **Companion documents:** [SRS](01-SRS.md) · [Narrative Bible](03-NARRATIVE.md) · [Level Design](04-LEVEL-DESIGN.md) · [Character Sketches](05-CHARACTER-SKETCHES.md) · [Screenplay](06-SCREENPLAY.md) · [Historical Reference Register](07-HISTORICAL-REFERENCE-REGISTER.md)
 
@@ -10,7 +10,7 @@
 
 ## 1. Creative identity
 
-The Weight of Heaven should look like a rediscovered PS2-era narrative adventure that has been art-directed with contemporary taste and technical care.
+The Weight of Heaven should look like a rediscovered PS1 / PSX-era narrative adventure that has been art-directed with contemporary taste and technical care.
 
 Its visual language is intentionally low-poly: simple geometry, readable silhouettes, restrained texture detail, stylised proportions and authored imperfections. Its atmosphere, however, should feel rich and deliberate through vibrant colour, expressive lighting, carefully composed environments, fog, material variation and fluid animation.
 
@@ -45,7 +45,7 @@ Not every scene needs particles, dramatic god rays or a musical swell. Quiet spa
 ## 3. Reference language
 
 The target is broadly associated with:
-- PS2-era low-poly 3D adventure and narrative games.
+- PS1 / PSX-era low-poly 3D adventure and narrative games.
 - Firewatch's confidence in colour composition and atmospheric environment design.
 - The emotional and narrative ambition of Disco Elysium, translated into a different third-person exploration format.
 - Dante's Divine Comedy as a public-domain literary and philosophical foundation.
@@ -123,6 +123,13 @@ Geometry should direct the eye and support navigation. Avoid visual clutter that
 ### 4.5 Polygon and texture philosophy
 
 Do not impose one universal polygon budget. Use as much geometry as needed to maintain a readable silhouette, but avoid invisible detail. Texture resolution should be chosen for screen-space importance. Hand-painted textures, vertex colours and simple material properties are preferred over highly realistic surface maps.
+
+
+### 4.6 PS1 / PSX execution
+
+The modelling target is now explicitly PS1 / PSX-inspired. Prefer low-resolution texture maps, compact atlases, simple diffuse materials, flat or deliberately faceted shading and strong silhouettes. Nearest-neighbour sampling, restrained dithering, colour quantisation, subtle vertex snapping and distance fog may support the look, but must be tested in the actual game camera.
+
+Do not pursue a rigid polygon count at the expense of silhouette or animation. The project should feel authored within the visual language of the original PlayStation era, not like modern realistic assets with a pixel filter applied. Keep interface text, subtitles and important archive evidence readable at all times. The CRT effect remains optional and separate from the core PSX art direction.
 
 ## 5. Materials and surface language
 
