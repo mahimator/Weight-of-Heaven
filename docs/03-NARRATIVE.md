@@ -389,6 +389,20 @@ Use structured event flags and choice records, not a visible moral meter. The fo
 - `rejected_false_certainty`: Dev acknowledges uncertainty in the Fixed Stars.
 - `accepted_gayatris_hand`: Dev accepts Gayatri's continued embrace when the rare ending is available.
 
+Additional scene-state flags record discoveries and optional encounter completion. They are not independent morality points:
+- `giridhar_confrontation_seen`: The Rakhkot ke Garbh conversation has occurred.
+- `brijeshwar_confrontation_seen`: The Rakhpaat confrontation has occurred.
+- `clerk_record_restored`: The player returned the removed record in Kantar Van.
+- `took_page_privately`: The player preserved the missing page privately rather than opening the archive.
+- `destroyed_archive`: The player destroyed the dossier copy.
+- `heard_western_province_lament`: The player completed the Khar Pat regional conversation.
+- `heard_teacher_poet`: The player completed the Moon classroom encounter.
+- `heard_princess_singer`: The player completed the Venus song encounter.
+- `aligned_two_garlands`: The player completed the Sun's rotating-garland mechanism.
+- `heard_ancestor_history`: The player completed the Mars inheritance conversation.
+- `chose_nirjari` and `chose_smarai`: The player drank from the corresponding stream at Vasantara.
+- `virgil_departed`: The lower guide completed the farewell at Sanjh Dari.
+
 The rare ending requires accountability and meaningful repair, plus a tested combination of additional actions demonstrating compassion, humility, solidarity and agency. It must be achievable without completing every optional activity. The exact threshold remains a playtesting decision.
 
 ## 14. Branching rules
