@@ -1,0 +1,79 @@
+{
+  "game": "The Weight of Heaven",
+  "branch": "2d-try",
+  "engine": "Godot 4.x",
+  "projection": "isometric-2:1",
+  "status": "starter-pack",
+  "sheets": [
+    {
+      "path": "sprites/characters/CH-001-004_principals.svg",
+      "format": "svg",
+      "source": "original vector placeholder artwork"
+    },
+    {
+      "path": "sprites/characters/CH-005-016_supporting-cast.svg",
+      "format": "svg",
+      "source": "original vector placeholder artwork"
+    },
+    {
+      "path": "sprites/props/PRP-001-016_shared-props.svg",
+      "format": "svg",
+      "source": "original vector placeholder artwork"
+    },
+    {
+      "path": "sprites/effects/VFX-001-016_atmosphere.svg",
+      "format": "svg",
+      "source": "original vector placeholder artwork"
+    },
+    {
+      "path": "tilesets/ENV-01_domestic-civic.svg",
+      "format": "svg",
+      "source": "original vector placeholder artwork"
+    },
+    {
+      "path": "tilesets/ENV-02_forest-ruin.svg",
+      "format": "svg",
+      "source": "original vector placeholder artwork"
+    },
+    {
+      "path": "tilesets/ENV-03_market-industrial.svg",
+      "format": "svg",
+      "source": "original vector placeholder artwork"
+    },
+    {
+      "path": "tilesets/ENV-04_fortress-canal.svg",
+      "format": "svg",
+      "source": "original vector placeholder artwork"
+    },
+    {
+      "path": "tilesets/ENV-05_coast-mountain.svg",
+      "format": "svg",
+      "source": "original vector placeholder artwork"
+    },
+    {
+      "path": "tilesets/ENV-06_celestial-ice.svg",
+      "format": "svg",
+      "source": "original vector placeholder artwork"
+    },
+    {
+      "path": "backgrounds/BG-01_inferno-parallax.svg",
+      "format": "svg",
+      "source": "original vector placeholder artwork"
+    },
+    {
+      "path": "backgrounds/BG-02_purgatorio-parallax.svg",
+      "format": "svg",
+      "source": "original vector placeholder artwork"
+    },
+    {
+      "path": "backgrounds/BG-03_paradiso-parallax.svg",
+      "format": "svg",
+      "source": "original vector placeholder artwork"
+    }
+  ],
+  "notes": [
+    "SVG sheets use transparent backgrounds and uniform cells.",
+    "Character and prop art is a visual prototype, not final production art.",
+    "See NEMOTRON_ASSET_GUIDE.md for import instructions and limitations."
+  ]
+}
