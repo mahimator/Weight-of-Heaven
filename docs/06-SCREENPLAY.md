@@ -709,3 +709,1006 @@ Allow dialogue to breathe. Do not cut away from the emotional centre of a scene 
 ---
 
 **End of Screenplay Chunk 1.**
+
+
+---
+
+## INF-04 — Rakhkot ke Garbh
+
+**Level Design:** [INF-04 — Rakhkot ke Garbh](04-LEVEL-DESIGN.md#85-inf-04-rakhkot-ke-garbh)  
+**Location:** Rakhkot, the Lower Citadel; Rakhkot ke Garbh, the Burning Vaults  
+**When:** Fourth Inferno chapter, after Kansar Nala  
+**Cast:** Dev, Virgil, Giridhar Lakshmipati, distant vault voices  
+**Mode:** Playable conversation in a contained chamber, optional questions and dossier inspection  
+**State:** Record `giridhar_confrontation_seen`; classify response as `acknowledged`, `deflected` or `defensive`. No response grants forgiveness or reveals the son's location.
+
+### A. Arrival at the Lower Citadel
+
+[The passage narrows. The sound of the canal disappears. A wall of iron gates opens into Rakhkot. Beyond it, the stone vaults glow from within. There are no flames on the floor. The fire sits inside the tombs, as though each chamber has swallowed a furnace.]
+
+**DEV:** Is this where they put everyone they couldn't persuade?
+
+**VIRGIL:** It is where the gate put them.
+
+**DEV:** You always make the place sound innocent.
+
+**VIRGIL:** A place can hold a consequence without having chosen it.
+
+**DEV:** And the people inside?
+
+**VIRGIL:** Some were wrong. Some were dangerous. Some were neither. You will have to look.
+
+[Dev sees a familiar profile through the heat shimmer.]
+
+**DEV:** Giridhar.
+
+### B. Main confrontation
+
+[Giridhar stands beside a stone shelf. A folded paper rests in his hand. He does not approach Dev.]
+
+**GIRIDHAR:** You still say my name like we're about to argue over a footnote.
+
+**DEV:** We used to argue over worse.
+
+**GIRIDHAR:** We used to trust each other with unfinished thoughts. That was before we started publishing them as weapons.
+
+**DEV:** I read what happened to your son.
+
+**GIRIDHAR:** No. You read the report. You helped write the sentence everyone used instead of his name.
+
+**DEV:** I didn't send him there.
+
+**GIRIDHAR:** You didn't need to. You made it easier for people to stop asking where he went.
+
+**DEV:** Your work was not beyond criticism.
+
+**GIRIDHAR:** It wasn't. I was vain. I was cruel in print. I liked humiliating men who deserved it, and sometimes I kept going after they stopped deserving it.
+
+**DEV:** Then you understand.
+
+**GIRIDHAR:** I understand that being wrong about one thing doesn't make the person who hurt you right.
+
+**DEV:** I used the dossier because I believed it.
+
+**GIRIDHAR:** You used the parts you believed. You saw the missing page. You decided it was inconvenient.
+
+[Dev looks at the paper in Giridhar's hand.]
+
+**DEV:** I was told the source was reliable.
+
+**GIRIDHAR:** By Brijeshwar?
+
+[Dev does not answer.]
+
+**GIRIDHAR:** Your article didn't arrest my son, Dev. It made the arrest sound deserved.
+
+**DEV:** I am sorry.
+
+**GIRIDHAR:** That is a beginning. It is not a receipt.
+
+[Silence. A piece of ash falls between them.]
+
+**DEV:** I thought if I could show what he was connected to, people would understand why the office acted.
+
+**GIRIDHAR:** You did show them something. You showed them a frightened family and told them to look at a diagram instead.
+
+**DEV:** There was evidence.
+
+**GIRIDHAR:** There was evidence. There were questions. There was a page missing. You had enough to ask for more. You had enough to wait.
+
+**DEV:** I thought waiting would give the other side time to bury it.
+
+**GIRIDHAR:** And publishing gave them a sentence they could use.
+
+**DEV:** I didn't know how far it would travel.
+
+**GIRIDHAR:** You knew how far your name travelled. You liked that part.
+
+[Dev looks away. Giridhar does not soften.]
+
+**DEV:** I thought I was protecting something.
+
+**GIRIDHAR:** So did I. That is how the two of us became useful to people who wanted us angry.
+
+**DEV:** I don't know what I can say.
+
+**GIRIDHAR:** Then don't make a sentence just to fill the room.
+
+[The player may choose a response.]
+
+### C. Optional questions
+
+**PLAYER OPTION — "Do you know where your son is?"**
+
+**GIRIDHAR:** I know where the last letter came from. I know which office stamped it. I do not know whether he is alive. Don't turn my uncertainty into a clue you can solve.
+
+**DEV:** I wasn't trying to—
+
+**GIRIDHAR:** You were. You heard a missing answer and immediately searched for a task.
+
+[Return to the main conversation.]
+
+**PLAYER OPTION — "Would you have done anything differently?"**
+
+**GIRIDHAR:** Yes. I would have listened before I wrote. I would have stopped calling contempt courage.
+
+**DEV:** You were not always kind to me.
+
+**GIRIDHAR:** No. I wanted to win. Sometimes I wanted you to feel small. I can answer for that. I cannot answer for what you chose.
+
+[Return to the main conversation.]
+
+**PLAYER OPTION — "Can you forgive me?"**
+
+**GIRIDHAR:** I am not a gate. You do not get through me by asking the right question.
+
+**DEV:** I know.
+
+**GIRIDHAR:** Do you? You have spent years believing that if you found the correct formulation, the person in front of you would have to accept it.
+
+[Return to the main conversation.]
+
+**PLAYER OPTION — "I was under pressure."**
+
+**GIRIDHAR:** So was I. So was my son. So were the people who had to decide whether to repeat what you wrote.
+
+**DEV:** That isn't fair.
+
+**GIRIDHAR:** No. It isn't. I am not asking you to call it fair.
+
+[Return to the main conversation.]
+
+### D. Exit
+
+[The player may inspect the folded page on the stone shelf. It is a fragment of the original correspondence between Dev and Giridhar, from before their public rivalry.]
+
+**DEV:** You kept this?
+
+**GIRIDHAR:** I kept a great many things. Keeping something is not the same as being able to use it.
+
+**DEV:** I remember writing that.
+
+**GIRIDHAR:** You wrote it before you knew every sentence could become a weapon.
+
+**DEV:** I knew.
+
+**GIRIDHAR:** Perhaps. You just didn't believe it applied to you.
+
+[Dev steps away.]
+
+**VIRGIL:** You did not ask him to forgive you.
+
+**DEV:** I wanted to.
+
+**VIRGIL:** Wanting is not the same as being owed.
+
+**DEV:** I know.
+
+**VIRGIL:** Do you?
+
+[No answer. The route opens toward Tridhar Ghati.]
+
+**Progression:** Set `giridhar_confrontation_seen`. Record the selected response branch. Do not alter Giridhar's independent state or grant an automatic forgiveness flag.
+
+---
+
+## INF-05 — Tridhar Ghati
+
+**Level Design:** [INF-05 — Tridhar Ghati](04-LEVEL-DESIGN.md#86-inf-05-tridhar-ghati)  
+**Location:** Lohit Ghat, Kantar Van and Rakhpaat  
+**When:** Fifth Inferno chapter, after Rakhkot  
+**Cast:** Dev, Virgil, Sash Captain, Wounded Clerk, Brijeshwar Lahiri  
+**Mode:** One short threat crossing, one physical evidence interaction and a long mentor confrontation  
+**State:** Record `clerk_record_restored`, `brijeshwar_confrontation_seen` and whether Dev acknowledged his own role.
+
+### A. Lohit Ghat
+
+[Lohit Ghat is a river of boiling red water. Rakhwal enforcers patrol the banks in matching sashes. Above them, magistrates watch from balconies. None moves to intervene.]
+
+**SASH CAPTAIN:** We kept the streets quiet.
+
+**DEV:** People were afraid to speak.
+
+**SASH CAPTAIN:** Quiet is quiet.
+
+**VIRGIL:** There are many ways to measure a street.
+
+**SASH CAPTAIN:** You weren't there.
+
+**DEV:** Neither were the people who signed your orders.
+
+**SASH CAPTAIN:** Orders? We had no orders. We had neighbours. We had lists. We had a street that needed keeping.
+
+**DEV:** Who made the list?
+
+**SASH CAPTAIN:** The people who knew the street.
+
+**DEV:** And who checked it?
+
+**SASH CAPTAIN:** We were the check.
+
+**DEV:** That is not an answer.
+
+**SASH CAPTAIN:** It kept the doors shut at night.
+
+**DEV:** Whose doors?
+
+**SASH CAPTAIN:** The ones that mattered.
+
+[The Sash Captain turns away. The player crosses using cover and a pressure mechanism. The Captain does not pursue beyond the patrol boundary.]
+
+**VIRGIL:** You heard him.
+
+**DEV:** He thinks he was protecting people.
+
+**VIRGIL:** He thinks the people he protected are the only ones who count.
+
+### B. Kantar Van
+
+[The forest is made of knotted, bleeding trunks. Papers have been pulled from the branches by flying shadows. A Wounded Clerk is caught against one tree, his hand still holding a broken seal.]
+
+**CLERK:** They told me the form was temporary.
+
+**DEV:** What did it do?
+
+**CLERK:** It made a person disappear from the list. Then the list was the only place anyone was allowed to look.
+
+**DEV:** Can I help?
+
+**CLERK:** You can put the paper back.
+
+[The player retrieves a paper fragment from the ground and returns it to the tree. A name appears. It is not the name of a main character.]
+
+**DEV:** Is that enough?
+
+**CLERK:** It is more than leaving it on the floor.
+
+**DEV:** What happens to the name now?
+
+**CLERK:** It can be read.
+
+**DEV:** That is all?
+
+**CLERK:** You keep asking what a thing changes after it has already changed something.
+
+[If the player restores the paper, set `clerk_record_restored`. The clerk does not praise Dev.]
+
+### C. Rakhpaat and Brijeshwar Lahiri
+
+[Rakhpaat opens into a broad plain under falling ash. Brijeshwar stands near a broken marker. His posture remains composed, although he seems physically tired. Dev recognises him before Virgil speaks.]
+
+**BRIJESHWAR:** You have become difficult to find.
+
+**DEV:** I thought you would be lower.
+
+**BRIJESHWAR:** You thought a great many things about where people belonged.
+
+**DEV:** You taught me how to write.
+
+**BRIJESHWAR:** I taught you how to make an argument survive contact with a hostile room.
+
+**DEV:** You taught me to leave out what weakened the point.
+
+**BRIJESHWAR:** I taught you to choose what mattered.
+
+**DEV:** You told me the dossier was clean.
+
+**BRIJESHWAR:** I told you it was credible.
+
+**DEV:** You knew the page was missing.
+
+**BRIJESHWAR:** I knew there were questions. I believed the larger danger was real.
+
+**DEV:** It was real.
+
+**BRIJESHWAR:** Yes.
+
+**DEV:** And you used that to make the rest acceptable.
+
+**BRIJESHWAR:** I watched the Republic nearly tear itself apart. I saw people killed in streets by men who did not care which flag was over the station. I thought order was the thing we had to save first.
+
+**DEV:** First became always.
+
+**BRIJESHWAR:** It did.
+
+**DEV:** You could have stopped.
+
+**BRIJESHWAR:** So could you.
+
+[The wind picks up. Dev turns toward the marker. Brijeshwar waits.]
+
+**DEV:** I trusted you.
+
+**BRIJESHWAR:** I know.
+
+**DEV:** You were the person who taught me to check a source twice.
+
+**BRIJESHWAR:** And you were the person who stopped checking when the source told you what you wanted to hear.
+
+**DEV:** You said the page would complicate the story.
+
+**BRIJESHWAR:** It would have.
+
+**DEV:** It would have changed it.
+
+**BRIJESHWAR:** Perhaps. I thought the danger was too immediate to let the story become uncertain.
+
+**DEV:** It was uncertain.
+
+**BRIJESHWAR:** Yes.
+
+**DEV:** You knew.
+
+**BRIJESHWAR:** I knew enough to be afraid. I knew enough to make the wrong calculation.
+
+**DEV:** You made it for everyone.
+
+**BRIJESHWAR:** No. I made it for myself. I told myself I was protecting a country. I was also protecting the place I had made for myself inside it.
+
+**DEV:** You had a platform. People listened to you.
+
+**BRIJESHWAR:** That was part of the danger. I began to believe that if I did not speak, the world would become worse. Then I began to believe that anything I said in the name of preventing that was necessary.
+
+**DEV:** And I repeated it.
+
+**BRIJESHWAR:** You improved it. You made the language cleaner. You gave the argument a younger face.
+
+**DEV:** Don't flatter me.
+
+**BRIJESHWAR:** I am not. I am telling you what happened.
+
+**DEV:** I thought the cause mattered more than the person.
+
+**BRIJESHWAR:** I thought that too.
+
+**DEV:** Did you ever wonder what happened to his son?
+
+**BRIJESHWAR:** Every day.
+
+**DEV:** Did you ask?
+
+**BRIJESHWAR:** Not soon enough.
+
+**DEV:** Why?
+
+**BRIJESHWAR:** Because then I would have had to look at the article again. I would have had to decide what I was willing to undo.
+
+**DEV:** And you were not willing.
+
+**BRIJESHWAR:** I was afraid.
+
+**DEV:** That is not an answer.
+
+**BRIJESHWAR:** No. It is the one I have.
+
+[The ash settles between them. The player may ask one final question.]
+
+**PLAYER OPTION — "Did you believe in the Republic?"**
+
+**BRIJESHWAR:** I did. I still believe a country is worth protecting. I no longer know how to separate that belief from the men who told me they were the only ones capable of protecting it.
+
+**PLAYER OPTION — "Would you do it again?"**
+
+**BRIJESHWAR:** I want to tell you no. I would like that answer to be true. I cannot prove it to you now.
+
+**PLAYER OPTION — "Did you use me?"**
+
+**BRIJESHWAR:** Yes. And you used me. I was older, I had more influence and I should have known better. That does not make your choice disappear.
+
+[Return to the main conversation.]
+
+**BRIJESHWAR:** I am not asking you to forgive me. I am asking you not to make me the only author of what you chose.
+
+**DEV:** I wanted you to be right.
+
+**BRIJESHWAR:** I wanted that too.
+
+[Brijeshwar looks toward the falling ash.]
+
+**BRIJESHWAR:** I loved the Republic. Then I loved the idea of being the man who could save it. There is a difference. It took me too long to notice.
+
+**DEV:** What do you do with that now?
+
+**BRIJESHWAR:** I stop pretending the distinction was invisible.
+
+[The player may leave immediately or wait. Brijeshwar cannot be rescued or defeated.]
+
+**Progression:** Set `brijeshwar_confrontation_seen`. If Dev accepts his own part without shifting all blame, set `owned_dev_harm`. Continue to Bhitar Kot.
+
+---
+
+## INF-06 — Bhitar Kot
+
+**Level Design:** [INF-06 — Bhitar Kot](04-LEVEL-DESIGN.md#87-inf-06-bhitar-kot)  
+**Location:** Bhitar Kot, including Rangrez Chowk, Bhadra Kothi, Ravayat Daptar, Kalbeli Kacheri, Manak Mahal, Dohra Bhandar, Vag Dalan, Janjal Gali, Sanad Kothi and Janmela Chowk  
+**When:** Sixth Inferno chapter  
+**Cast:** Dev, Virgil, Mahant Bhanudaas, Daftari, Woman with the Petition, Young Convenor, Lawyer from the Cattle Road, former records assistant  
+**Mode:** Connected exploration, investigation, record-routing puzzle and optional archive encounters  
+**State:** Set `opened_unredacted_archive`, `took_page_privately` or `destroyed_archive`; record optional encounters and discoveries.
+
+### A. Entering the machine
+
+[Bhitar Kot is a subterranean city of offices, studios, tribunals, studios and administrative corridors. Every space appears to lead to another office that claims not to control the previous one.]
+
+**DEV:** How many offices are there?
+
+**VIRGIL:** Enough to make the question expensive.
+
+**DEV:** Who runs them?
+
+**VIRGIL:** Each office will tell you another one does.
+
+**DEV:** And if I keep asking?
+
+**VIRGIL:** You will eventually become a file.
+
+[The Daftari voice comes through a ceiling speaker.]
+
+**DAFTARI:** Your concern has been received.
+
+**DEV:** By whom?
+
+**DAFTARI:** By the relevant office.
+
+**DEV:** Which office?
+
+**DAFTARI:** The office responsible for determining relevance.
+
+**DEV:** I want to see the evidence.
+
+**DAFTARI:** Evidence is available to authorised persons.
+
+**DEV:** Who authorises them?
+
+**DAFTARI:** The authorised authority.
+
+**VIRGIL:** We have arrived.
+
+### B. Rangrez Chowk
+
+[At Rangrez Chowk, pitchmen sell outrage and praise according to the current buyer. The player may inspect a series of rotating display boards. Praise and condemnation use the same phrases with different names inserted.]
+
+**PITCHMAN:** A good word is worth more when it is scarce.
+
+**DEV:** And a bad word?
+
+**PITCHMAN:** The same price, if the buyer is anxious enough.
+
+**VIRGIL:** You have heard this market before.
+
+**DEV:** I have written for it.
+
+**PITCHMAN:** Then you know the customer is never the person being described.
+
+[The player may collect one discarded sheet. It contains no mandatory clue.]
+
+### C. Bhadra Kothi and Mahant Bhanudaas
+
+[Bhadra Kothi is lined with inverted stone shafts. Ceremonial seals hang above appointment ledgers and contract registers. Mahant Bhanudaas stands beside a table, his robes immaculate and his books of account carefully closed.]
+
+**MAHANT BHANUDAAS:** You have mistaken the office for the bargain.
+
+**DEV:** Then explain the bargain.
+
+**MAHANT BHANUDAAS:** The institution needed protection. The Republic offered it.
+
+**DEV:** In exchange for appointments, contracts and your blessing.
+
+**MAHANT BHANUDAAS:** In exchange for the doors remaining open.
+
+**DEV:** Who was kept outside?
+
+**MAHANT BHANUDAAS:** Every institution has a threshold.
+
+**DEV:** You made the threshold a market.
+
+**MAHANT BHANUDAAS:** I kept the institution alive.
+
+**DEV:** And what did it become?
+
+**MAHANT BHANUDAAS:** Something that could still speak.
+
+**DEV:** That isn't the same as something that tells the truth.
+
+[Bhanudaas looks at the ceremonial seal. He does not raise his voice.]
+
+**MAHANT BHANUDAAS:** People wanted certainty. I gave them a ceremony.
+
+**DEV:** They wanted you to tell them what was right.
+
+**MAHANT BHANUDAAS:** They wanted someone to say it with authority.
+
+**DEV:** And you wanted them to keep listening.
+
+**MAHANT BHANUDAAS:** You speak as though an institution survives on purity.
+
+**DEV:** I speak as though a sacred office should not be sold.
+
+**MAHANT BHANUDAAS:** There were people at the door. There were threats against the institution. There were contracts that kept its schools and kitchens open. There were appointments that kept the doors from being sealed.
+
+**DEV:** And the price?
+
+**MAHANT BHANUDAAS:** Access. Influence. A blessing when it was needed.
+
+**DEV:** You could have refused.
+
+**MAHANT BHANUDAAS:** And closed the doors?
+
+**DEV:** Perhaps.
+
+**MAHANT BHANUDAAS:** You have never been responsible for keeping a door open.
+
+**DEV:** I have been responsible for what came through it.
+
+**MAHANT BHANUDAAS:** Then you understand the arithmetic.
+
+**DEV:** I understand why you wrote it down.
+
+[The player may inspect the appointment ledger, copy the contract register or leave both untouched. The ledger documents exchanges between fictional offices and fictional commercial houses. It does not implicate a real institution or religious community.]
+
+**PLAYER OPTION — Inspect the appointment ledger.**
+
+**DEV:** These appointments were made before the applications were opened.
+
+**MAHANT BHANUDAAS:** The public process was observed.
+
+**DEV:** The decision was already made.
+
+**MAHANT BHANUDAAS:** The decision was prepared.
+
+**DEV:** That is not the same thing.
+
+**MAHANT BHANUDAAS:** No. It is not.
+
+[Return to exploration.]
+
+### D. Ravayat Daptar and the backward record
+
+[The records in Ravayat Daptar are physically written from right to left, then reversed again in the archive machinery. The player rotates a reading frame to align dates and entries.]
+
+**DAFTARI:** The record is filed according to the approved sequence.
+
+**DEV:** The dates are reversed.
+
+**DAFTARI:** The sequence is approved.
+
+**DEV:** The sequence makes the decision look earlier than the evidence.
+
+**DAFTARI:** The record is internally consistent.
+
+**VIRGIL:** Consistency is not the same as accuracy.
+
+**DAFTARI:** The distinction has been noted.
+
+[The player aligns the records. A reference to the first public archive of Dev's dossier appears.]
+
+### E. Kalbeli Kacheri and Manak Mahal
+
+[Kalbeli Kacheri is a black-tar tribunal. Frozen account books and sealed hearing notices are embedded in the tar. Manak Mahal contains magistrates in gilded robes lined with lead. Each holds a sealed envelope.]
+
+**DEV:** Why can't they open the evidence?
+
+**VIRGIL:** Perhaps the envelope is not meant to be opened.
+
+**DEV:** Then why carry it?
+
+**VIRGIL:** Because an object can be used to prove that a procedure happened, even when the procedure revealed nothing.
+
+[A magistrate holds out an envelope.]
+
+**MAGISTRATE:** The material is confidential.
+
+**DEV:** To whom?
+
+**MAGISTRATE:** The person named in the file.
+
+**DEV:** And the person named cannot read it?
+
+**MAGISTRATE:** Correct.
+
+**DEV:** How can they answer it?
+
+**MAGISTRATE:** The response period has expired.
+
+[The player places a counterweight on the tribunal mechanism to release a sealed register. This is a physical interaction, not a dialogue riddle.]
+
+### F. Dohra Bhandar, Vag Dalan and Janjal Gali
+
+[At Dohra Bhandar, brokers exchange identities between shell-house ledgers. At Vag Dalan, strategists speak in persuasive flames. At Janjal Gali, rumour-makers carry their own severed slogans as lanterns.]
+
+**STRATEGIST:** The golden age is close.
+
+**DEV:** How close?
+
+**STRATEGIST:** Close enough that you must not stop now.
+
+**DEV:** What happens if it never arrives?
+
+**STRATEGIST:** Then you will know who failed to believe.
+
+**DEV:** And if the people asking for proof are right?
+
+**STRATEGIST:** Proof is what people ask for when they have lost the courage to imagine.
+
+[The flame flares. The player moves onward.]
+
+### G. The Woman with the Petition
+
+[A narrow archive chamber is lined with petitions, address changes, relief registers, hearing notices and copies of public statements. A woman sits beside a bundle of letters tied with cloth. Her identity is fictional and composite. She is not a puzzle-giver.]
+
+**WOMAN WITH THE PETITION:** You are reading the dates in order.
+
+**DEV:** Is that wrong?
+
+**WOMAN WITH THE PETITION:** It is how the office arranged them.
+
+**DEV:** What order would you use?
+
+**WOMAN WITH THE PETITION:** By the days I had to return. By the windows that were closed. By the people who told me to come back with a different paper.
+
+**DEV:** How long did it take?
+
+**WOMAN WITH THE PETITION:** Long enough that I learned which clerk changed shifts on which day.
+
+**DEV:** Did anyone help?
+
+**WOMAN WITH THE PETITION:** Some people did. Some signed a copy. Some carried a bundle. Some were afraid to put their name on anything.
+
+**DEV:** And the office?
+
+**WOMAN WITH THE PETITION:** It kept asking for the previous paper.
+
+**DEV:** Did you get an answer?
+
+**WOMAN WITH THE PETITION:** I got decisions. I got dates. I got a page that said the matter had been examined. Do not confuse a document with an answer.
+
+**DEV:** I am sorry.
+
+**WOMAN WITH THE PETITION:** You are not the person I came here to speak to.
+
+**DEV:** I know.
+
+**WOMAN WITH THE PETITION:** Then do not make my years into a lesson about your conscience.
+
+[The player may inspect a petition, but the game does not expose private details beyond what the fictional character has chosen to place in the public archive.]
+
+**PLAYER OPTION — "What should the record show?"**
+
+**WOMAN WITH THE PETITION:** Who came. Who left. Who asked for help. Which door was closed. Which office said it had no responsibility. Do not make the file cleaner than the day was.
+
+**PLAYER OPTION — "Did you ever stop?"**
+
+**WOMAN WITH THE PETITION:** I stopped for months. I had to earn money. I had to take care of people. A case does not feed a family.
+
+**PLAYER OPTION — "Was it worth it?"**
+
+**WOMAN WITH THE PETITION:** You are asking me to put a price on being heard. I have spent enough years doing that.
+
+[Return to exploration. Do not set a generic compassion point. The player has heard the testimony.]
+
+### H. The Young Convenor and the Lawyer from the Cattle Road
+
+[The next archive wall is made of protest notices, folded cloth banners, a reservation memorandum, photographs of a large youth gathering and a later protest march. Two fictional people appear as recorded witnesses. They are composites, not the real public figures who inspired the references.]
+
+**YOUNG CONVENOR:** They asked us to be patient.
+
+**DEV:** For what?
+
+**YOUNG CONVENOR:** For the next committee. The next report. The next announcement. We had already waited.
+
+**DEV:** You brought people into the streets.
+
+**YOUNG CONVENOR:** We brought people who were already there. They had been waiting in separate rooms.
+
+**DEV:** Did they all want the same thing?
+
+**YOUNG CONVENOR:** No. Some wanted reservation. Some wanted a job. Some wanted their parents to stop asking why their degree had not changed anything. Some wanted to be seen. A crowd can carry more than one demand.
+
+**DEV:** Did you know where it would lead?
+
+**YOUNG CONVENOR:** We knew what we were asking for. We did not know what everyone would do with it.
+
+[The Young Convenor's record ends. The second witness appears beside a march route and a court notice.]
+
+**LAWYER FROM THE CATTLE ROAD:** They called it an isolated incident.
+
+**DEV:** Was it?
+
+**LAWYER FROM THE CATTLE ROAD:** It was a particular assault on particular people. The response to it became much larger than the road where it happened.
+
+**DEV:** What did people ask for?
+
+**LAWYER FROM THE CATTLE ROAD:** Dignity. Safety. That their bodies should not become a message for somebody else's politics.
+
+**DEV:** Did the protest change anything?
+
+**LAWYER FROM THE CATTLE ROAD:** It changed what could be ignored in public. That is not the same as changing everything that happens in private.
+
+**DEV:** You sound tired.
+
+**LAWYER FROM THE CATTLE ROAD:** I am. The file is not.
+
+[The player may inspect both records. No dialogue is attributed to any real activist, organiser or survivor.]
+
+### I. Sanad Kothi and the missing page
+
+[Sanad Kothi is bright, sterile and almost silent. Every uncomfortable fact is stamped COUNTERFEIT and sent toward an incinerator. A copy of Dev's dossier sits on a table. The third page is missing.]
+
+**DAFTARI:** Your concern has been received.
+
+**DEV:** I want to see the complete dossier.
+
+**DAFTARI:** The dossier is complete.
+
+**DEV:** It is missing a page.
+
+**DAFTARI:** The page is not part of the record.
+
+**DEV:** It was part of the event.
+
+**DAFTARI:** The event is not the record.
+
+**DEV:** Then the record is a lie.
+
+**DAFTARI:** The record is complete.
+
+[Dev examines the binding. The player must trace the document's routing path through the archive mechanism. Three physical record trays must be rotated and aligned. The clue is a sequence of dates and stamps, not a hidden code.]
+
+[The missing page is recovered. It does not prove Giridhar's son was innocent of everything. It proves that the evidence was more uncertain than Dev represented.]
+
+**DEV:** I saw this.
+
+**VIRGIL:** Yes.
+
+**DEV:** I saw that the page was missing.
+
+**VIRGIL:** Yes.
+
+**DEV:** I told myself it did not change the larger story.
+
+**VIRGIL:** Did it change this person's life?
+
+**DEV:** I don't know.
+
+**VIRGIL:** Then do not pretend the answer was yours to decide.
+
+[Optional note on a nearby desk.]
+
+**FORMER RECORDS ASSISTANT — WRITTEN NOTE:** "The first copy was incomplete. The second was marked complete. The third was the only one anyone was allowed to see."
+
+### J. Janmela Chowk and the public tally wall
+
+[Janmela Chowk is an echoing ceremonial voting hall. The result is written on the wall before the doors open. A recorded blessing by Mahant Bhanudaas plays above the hall. The player may inspect dated election boards.]
+
+**DAFTARI:** The public tally will begin when all eligible entries have been received.
+
+**DEV:** The result is already on the wall.
+
+**DAFTARI:** The result is a projection of the completed process.
+
+**DEV:** The doors are still closed.
+
+**DAFTARI:** The doors are part of the process.
+
+[The player inspects the first tally board. It is dated 2017.]
+
+**DEV:** Ninety-nine. Seventy-seven.
+
+**VIRGIL:** A close result.
+
+**DEV:** People will say it proved the state was divided.
+
+**VIRGIL:** Some will. Others will say it proved the contest remained open. A number cannot tell you why every person voted.
+
+[The player inspects the later board. It is dated 2022.]
+
+**DEV:** One hundred and fifty-six. Seventeen. Five.
+
+**VIRGIL:** A very different distribution.
+
+**DEV:** People will say it proved the argument was settled.
+
+**VIRGIL:** People often confuse a result with an ending.
+
+[The player may inspect a public office banner dated 2014. It records the departure of a long-serving provincial chief executive for national office. The banner contains only dated public career information and no invented private statement.]
+
+**DEV:** A province became a national story.
+
+**VIRGIL:** It was already a story to the people living there.
+
+[The player inspects a fiscal report.]
+
+**DEV:** Twenty-six lakh crore.
+
+**VIRGIL:** Nominal state output in the report's accounting year.
+
+**DEV:** And the next sheet?
+
+**VIRGIL:** A projection. Not an achieved result.
+
+**DEV:** Eleven per cent.
+
+**VIRGIL:** A budget estimate. It tells you what the budget expects, not what every household has experienced.
+
+**DEV:** You have become very careful with numbers.
+
+**VIRGIL:** You taught me what happens when people stop being careful with them.
+
+[The recorded voice of Mahant Bhanudaas plays again.]
+
+**RECORDED BHANUDAAS:** May the chosen order preserve the harmony of the whole.
+
+[The recording cuts out. No additional speech is added.]
+
+### K. The archive choice
+
+[The player stands before three physical controls. One opens the complete archive to all waiting figures. One allows the page to be taken privately. One destroys the file.]
+
+**DEV:** If I open it, they will read the page.
+
+**VIRGIL:** Some will.
+
+**DEV:** If I take it, I can keep it safe.
+
+**VIRGIL:** You can.
+
+**DEV:** If I destroy it, no one can use it again.
+
+**VIRGIL:** No one can use this copy again.
+
+**DEV:** None of those choices repairs what happened.
+
+**VIRGIL:** No.
+
+**DEV:** Then what is the point?
+
+**VIRGIL:** You are not choosing what makes the past disappear. You are choosing what you do with the record now.
+
+[Player choice:]
+
+1. **Open the archive.** Dev places the complete record on the public reading table. Set `opened_unredacted_archive`.
+2. **Take the page.** Dev places it in his inventory. Set `took_page_privately`.
+3. **Destroy the file.** Dev feeds the dossier into the incinerator. Set `destroyed_archive`.
+
+[No option is praised. The archive room continues to exist after the choice.]
+
+**Progression:** The lift descends to Neel Sar.
+
+---
+
+## INF-07 — Neel Sar
+
+**Level Design:** [INF-07 — Neel Sar](04-LEVEL-DESIGN.md#88-inf-07-neel-sar)  
+**Location:** Neel Sar and Madh Kothar  
+**When:** Final Inferno chapter, immediately after Bhitar Kot  
+**Cast:** Dev, Virgil, Daftari  
+**Mode:** Quiet traversal and physical carry-object sequence  
+**State:** Set `carried_the_record` if the player carries the page across the lake. Preserve archive-choice flags.
+
+### A. The descent to the lake
+
+[The lift opens onto a vast white lake. The air is silent. There are no flames and no voices from the city above. At the centre, a frozen mirror-statue has three brass wings. Its faces distort the reflected sky.]
+
+**DEV:** Is this the end?
+
+**VIRGIL:** Of this descent.
+
+**DEV:** It looks empty.
+
+**VIRGIL:** You have spent the entire journey asking for less noise.
+
+**DEV:** I didn't ask for this.
+
+**VIRGIL:** No.
+
+[The player steps onto the ice. Movement is slow and deliberate. The three faces of the statue reflect distorted versions of the player character.]
+
+### B. The three reflections
+
+**DEV:** What are the faces?
+
+**VIRGIL:** What do you see?
+
+**DEV:** One changes every time I move.
+
+**VIRGIL:** Truth.
+
+**DEV:** The second does not look at me.
+
+**VIRGIL:** Mercy.
+
+**DEV:** The third has my face.
+
+**VIRGIL:** Agency.
+
+**DEV:** That's not a face.
+
+**VIRGIL:** It is the one you keep trying not to see.
+
+[The player approaches the central chamber. The Daftari voice comes from beneath the ice.]
+
+**DAFTARI:** Betrayal is an exception. Exceptions require no explanation.
+
+**DEV:** You have an explanation for everything else.
+
+**DAFTARI:** The applicable procedure has concluded.
+
+**DEV:** The person has not.
+
+**DAFTARI:** The person is not the record.
+
+**DEV:** You keep saying that.
+
+**DAFTARI:** Repetition confirms continuity.
+
+**DEV:** Repetition confirms nothing.
+
+[The voice stops. A copy of the missing dossier page lies embedded in the ice.]
+
+### C. Carrying the record
+
+[The player frees the page. It is now a physical inventory object. The route requires carrying it across the lake, placing it on a low stone ledge and retrieving it after the ice shifts. If the player drops the page, it remains recoverable. Do not use a fail state that permanently destroys the object.]
+
+**DEV:** I didn't know what would happen.
+
+**VIRGIL:** You knew enough to stop.
+
+**DEV:** I thought the cause mattered more.
+
+**VIRGIL:** It did matter.
+
+**DEV:** Then why—
+
+**VIRGIL:** Because a thing can matter and still not excuse what you do for it.
+
+**DEV:** I did not make the machine.
+
+**VIRGIL:** No.
+
+**DEV:** I did not arrest Giridhar's son.
+
+**VIRGIL:** No.
+
+**DEV:** I did not tell the offices to bury the page.
+
+**VIRGIL:** No.
+
+**DEV:** Then what is mine?
+
+**VIRGIL:** Your sentence. Your signature. Your silence afterward.
+
+[Dev looks down at the page.]
+
+**DEV:** I thought if I could name the people responsible, I would know what to do with myself.
+
+**VIRGIL:** Names are useful. They are not a cure.
+
+**DEV:** I wanted the machine to be the whole explanation.
+
+**VIRGIL:** It explains much.
+
+**DEV:** Not this.
+
+**VIRGIL:** Not this.
+
+[The player carries the page to the far ledge. The ice opens beneath the route.]
+
+**DEV:** What happens when we reach the other side?
+
+**VIRGIL:** We begin climbing.
+
+**DEV:** And will I be better?
+
+**VIRGIL:** You will be somewhere else.
+
+**DEV:** That is a very small promise.
+
+**VIRGIL:** It is the one I can keep.
+
+[The camera follows Dev toward the opening below the mountain.]
+
+**Progression:** Set `carried_the_record` if the page reaches the far ledge. Transition to Khar Pat.
+
+---
+
+**End of Screenplay Chunk 2.**
