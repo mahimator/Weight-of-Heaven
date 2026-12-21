@@ -2,7 +2,7 @@
 ## Narrative Bible and Story Architecture
 
 **Document:** WH-NAR-001  
-**Version:** 3.0  
+**Version:** 3.1  
 **Status:** Reconstructed narrative baseline for creator review  
 **Companion documents:** [SRS](01-SRS.md) · [Design Bible](02-DESIGN-BIBLE.md) · [Level Design](04-LEVEL-DESIGN.md) · [Character Sketches](05-CHARACTER-SKETCHES.md) · [Screenplay](06-SCREENPLAY.md) · [Historical Reference Register](07-HISTORICAL-REFERENCE-REGISTER.md)  
 **Primary creative references:** [Creator's reinterpretation map](../refs/Reinterpretation.md) · [Dante canto and dialogue notes](../refs/summary-and-dialogs.md)
@@ -227,17 +227,17 @@ The source's political function is retained through contemporary social memory, 
 
 ## 9. Intended runtime
 
-Target a typical first playthrough of **3.5 to 4.5 hours**, never exceeding five hours for the expected path.
+Target a first playthrough of approximately **5 hours 10 minutes (310 minutes)**. The normal expected range is **5 hours to 5 hours 25 minutes**, depending on exploration, puzzle-solving and conversation choices. Optional discoveries and fully explored dialogue branches may add approximately 20–35 minutes.
 
 | Segment | Target |
 |---|---:|
-| Prologue | 15–20 minutes |
-| Inferno | 75–90 minutes |
-| Purgatorio | 65–80 minutes |
-| Paradiso | 55–70 minutes |
-| Final reunion and ending | 10–15 minutes |
+| Prologue | 18 minutes |
+| Inferno | 135 minutes |
+| Purgatorio | 82 minutes |
+| Paradiso, including the final reunion | 75 minutes |
+| **Expected route total** | **310 minutes / 5 hours 10 minutes** |
 
-Optional dialogue and discoveries deepen the experience but should not be required to understand the central story. The game should feel complete without exhausting every conversation branch.
+Optional dialogue and discoveries deepen the experience but should not be required to understand the central story. The 14 parent sequence IDs in Level Design are level containers, not 14 scenes. The Screenplay contains 61 individually identified dramatic scene units, plus two mutually exclusive endings.
 
 ---
 
