@@ -140,7 +140,7 @@ A celebrated essayist, editor and former teacher to Dev. Once a genuine reformer
 
 ### 7.6 Giridhar Lakshmipati — former friend and intellectual rival (Guido Cavalcanti archetype)
 
-A historian and essayist whom Dev mocked publicly. Giridhar challenged the Mandate's official historical narrative and refused to endorse a state-approved account. His son was detained after the publication of a dossier that Dev helped make credible. Giridhar is proud, combative and sometimes unfair, but his fear for his son is immediate and genuine. He does not owe Dev forgiveness.
+A historian, essayist and former intellectual companion of Dev. They once exchanged drafts and argued about poetry and history, but their friendship fractured as their political positions hardened into public rivalry. Giridhar challenged the Mandate's official historical narrative and refused to endorse a state-approved account. His son was detained after the publication of a dossier that Dev helped make credible. Giridhar is proud, combative and sometimes unfair, but his fear for his son is immediate and genuine. He does not owe Dev forgiveness.
 
 ### 7.7 Piuba — ration-line mother (La Pia reinterpretation)
 
@@ -148,7 +148,7 @@ A mother from one of Sere's lower districts. During the Republic's ration progra
 
 ### 7.8 Manish Lodhi — the quiet elder (Marco Lombardo archetype)
 
-A former mediator and teacher who spent her life helping neighbours settle disputes outside official spectacle. He appears in the Blind Smoke of Purgatorio and later in the Sphere of Mars after completing her ascent. He challenges Dev's fatalism: systems shape choices, but they do not make every human choice inevitable.
+A former mediator and teacher who spent his life helping neighbours settle disputes outside official spectacle. He appears in the Blind Smoke of Purgatorio and later in the Sphere of Mars after completing his ascent. He challenges Dev's fatalism: systems shape choices, but they do not make every human choice inevitable.
 
 ### 7.9 Mahant Bhanudaas — the sacred broker (Pope Boniface VIII archetype)
 
@@ -528,7 +528,11 @@ Dev recognises Giridhar Lakshmipati, once his friend and intellectual sparring p
 
 **DEV:** Giridhar.
 
-**GIRIDHAR:** That's what they called me when they still wanted a lecture.
+**GIRIDHAR:** You still say my name like we're about to argue over a footnote.
+
+**DEV:** We used to argue over worse.
+
+**GIRIDHAR:** We used to trust each other with unfinished thoughts. That was before we started publishing them as weapons.
 
 **DEV:** I read what happened to your son.
 
@@ -838,7 +842,7 @@ The player exits the frozen lake through a narrow dark passage. The stars appear
 
 The player emerges at a quiet shore. Exhausted functionaries, editors, clerks and ordinary citizens sit among pieces of broken civic equipment. They are not monsters. Many waited too long to speak, often because they feared what might happen to their families.
 
-A former editor, **the former editor**, speaks to Dev:
+A former editor speaks to Dev:
 
 **VESSA:** You were quick to write about people who stayed silent.
 
@@ -1166,7 +1170,7 @@ The puzzle is an arrangement of two rotating rings. Each ring has a different se
 
 A silver-haired ancestor of the Republic appears within a cross-shaped constellation. He remembers hospitality, fierce debate, local generosity and resilience before these virtues were recruited as slogans.
 
-Manish Lodhi appears here after completing her ascent. Her presence confirms that the elder from the Blind Smoke has continued her journey.
+Manish Lodhi appears here after completing his ascent. His presence confirms that the elder from the Blind Smoke has continued his journey.
 
 **MANISH:** You look smaller from here.
 
@@ -1529,4 +1533,4 @@ The game must create its own original dialogue. Avoid copying modern English tra
 
 ---
 
-**End of Narrative Document, Version 2.0.**
+**End of Narrative Document, Version 2.1.**
