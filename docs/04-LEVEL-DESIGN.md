@@ -542,3 +542,52 @@ The following must be finalised during production:
 ---
 
 **End of Level Design Document.**
+
+## 16. Creator-approved character staging register
+
+This register makes the character names and placements consistent with the Narrative Document and Character Sketches. These names are creator-approved and supersede all earlier assistant-proposed names.
+
+| Character | Dantean/source mapping | Level and location | Staging purpose |
+|---|---|---|---|
+| Dev | Dante | P-00 through all levels | Player-controlled protagonist |
+| Gayatri | Gema, creator's mapping | P-00 The Last Room; H-03 Empyrean | Wife; opening offer and final reunion |
+| Virgil (customisable) | Virgil | I-01 Dark Wood; Inferno and Purgatorio | Lower-realm guide; player supplies portrait and display name |
+| Beatrice (customisable) | Beatrice | P-03 Earthly Paradise; Paradiso | Upper-realm guide; player supplies portrait and display name |
+| Brijeshwar Lahiri | Brunetto Latini | I-05 Three Belts, Belt 3 Burning Plain | Admired mentor and confrontation |
+| Giridhar Lakshmipati | Guido Cavalcanti | I-04 Flaming Vaults; related records in I-06 | Former friend and intellectual rival; accountability encounter |
+| Piuba | La Pia, reinterpreted as the ration-line mother | I-02 Feast of Crumbs; H-02 Sphere 6 Jupiter | Human life behind the ration-programme category; later return without the label |
+| Manish Lodhi | Marco Lombardo | Purgatorio Terrace 3 Blind Smoke; H-02 Sphere 5 Mars | Challenges fatalism and explains constrained but real human agency |
+| Mahant Bhanudaas | Pope Boniface VIII | I-06 Trench 2 Inverted Office; Trench 10 Grand Tally recording | Religious-political authority who trades sacred legitimacy |
+
+### 16.1 Character continuity rules for level authors
+
+- Piuba's Feast of Crumbs appearance is a remembered or realm-staged echo of a living-world moment. Her later Jupiter appearance is her soul. Do not imply that receiving food under economic pressure is itself a sin.
+- Giridhar's encounter is personal as well as political. He and Dev were once friends and intellectual sparring partners. Do not stage the scene as a generic debate with a stranger.
+- Brijeshwar's mentor relationship must be visible in blocking and performance. Their exchange is not a boss encounter.
+- Manish must distinguish structural pressure from the erasure of individual agency. Do not write him as saying everyone had equal freedom.
+- Mahant Bhanudaas is a fictional individual. The level critiques transactional use of authority, not an entire religion or community.
+- Virgil and Beatrice are role identifiers only. Their player-selected names and portraits must be persisted locally and substituted into dialogue UI without changing character IDs, conditions or narrative logic.
+- Gayatri knows Dev's failings and loves him. The final reunion must not reveal that she was unaware of his past.
+
+### 16.2 Required encounter placements
+
+**P-00 — The Last Room:** Dev and Gayatri's conversation establishes the offer to accompany him and his refusal. Personal objects are optional inspection items.
+
+**I-01 — The Dark Wood:** Virgil customisation occurs at first meeting, without breaking the emotional pace.
+
+**I-02 — The Feast of Crumbs:** Piuba appears in a ration queue. Place the spilled ration bag and neighbour's small parcel within the same interaction cluster so the player's optional act of help is physically legible.
+
+**I-04 — The Flaming Vaults:** Giridhar appears in a contained conversation space with a visible but non-interactive dossier fragment. The player can ask about his son, but must not be offered a resolution or location reveal that the story has not earned.
+
+**I-05 — The Burning Plain:** Brijeshwar stands in a broad ash field, with an optional pause point that lets the player end the conversation without a forced verdict or combat.
+
+**I-06 — The Inverted Office:** Mahant Bhanudaas stands beside the appointment ledger and contract register in Trench 2. Place the inspection objects within reach and avoid hiding the essential evidence behind obscure searching.
+
+**Purgatorio Terrace 3 — The Blind Smoke:** Manish Lodhi stands beside the low wall, with the route ahead partially obscured. Use his dialogue to introduce the player's understanding of constrained choice and personal agency.
+
+**Paradiso Sphere 5 — Mars:** Manish reappears in a changed visual context. His return should be calm and brief, showing that his journey has continued.
+
+**Paradiso Sphere 6 — Jupiter:** Piuba reappears among the Unlikely Just. Her interaction should recall the Feast of Crumbs without implying that she was a condemned soul there.
+
+**H-03 — The Empyrean:** Gayatri appears in the final reunion. No unrelated NPC, puzzle or collectible should interrupt the scene.
+
