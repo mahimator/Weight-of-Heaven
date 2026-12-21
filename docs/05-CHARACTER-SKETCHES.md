@@ -2,8 +2,8 @@
 ## Character Sketches and Performance Bible
 
 **Document:** WH-CHR-001  
-**Version:** 1.0  
-**Status:** Proposed character canon for creator review  
+**Version:** 1.1  
+**Status:** Creator-named cast baseline; character details remain proposed for review  
 **Companion:** [Narrative Document](03-NARRATIVE.md), [Design Bible](02-DESIGN-BIBLE.md)
 
 ---
@@ -309,7 +309,7 @@ Signature lines:
 # 7. Giridhar Lakshmipati
 ## The former friend and intellectual rival (Guido Cavalcanti archetype)
 
-**Age:** Early 50s  
+**Age:** Late 30s to early 40s  
 **Occupation:** Historian and essayist  
 **Narrative appearance:** Circle 6, The Flaming Vaults; referenced by records in the Ten Trenches  
 **Narrative function:** The person Dev turned into a public symbol and the first person who refuses to become a convenient redemption device.
