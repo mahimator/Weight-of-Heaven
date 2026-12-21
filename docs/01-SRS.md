@@ -2,7 +2,7 @@
 ## Software Requirements Specification (SRS)
 
 **Document:** WH-SRS-001  
-**Version:** 1.1  
+**Version:** 1.2  
 **Status:** Baseline specification for pre-production  
 **Project:** Weight-of-Heaven
 **Narrative sources:** [Narrative Bible](03-NARRATIVE.md) · [Character Sketches](05-CHARACTER-SKETCHES.md) · [Level Design](04-LEVEL-DESIGN.md) · [Screenplay](06-SCREENPLAY.md) · [Historical Reference Register](07-HISTORICAL-REFERENCE-REGISTER.md)  
@@ -30,7 +30,7 @@ The game is not an action RPG and must not acquire unnecessary RPG systems. Expl
 3. Make the environment a source of information, puzzle clues and narrative meaning.
 4. Support meaningful choices without reducing morality to a simplistic good/evil score.
 5. Preserve player decisions, discoveries, puzzle states and important physical object states.
-6. Establish a recognisable PS2-era low-poly visual identity with vibrant contemporary lighting, fluid animation and an optional CRT presentation mode.
+6. Establish a recognisable PS1 / PSX-inspired low-poly visual identity with vibrant contemporary lighting, fluid animation and an optional CRT presentation mode.
 7. Ship playable builds for Windows, macOS and Linux from a macOS Apple Silicon development environment.
 8. Keep the codebase modular and approachable for code-first AI-assisted development without autonomous computer-control agents.
 
@@ -68,7 +68,7 @@ The following decisions are approved project direction:
 - Minimal combat.
 - Physical object interaction and a physical-feeling inventory.
 - Diegetic puzzle assistance: clues are delivered through the world, documents, inscriptions and characters rather than intrusive solution markers.
-- Low-poly, PS2-era-inspired geometry and character proportions.
+- Low-poly, PS1 / PSX-inspired geometry and character proportions.
 - Vibrant materials, expressive lighting, strong colour composition and atmospheric effects.
 - Fluid character animation despite intentionally simple models.
 - Optional CRT post-processing filter, with a clean presentation option.
@@ -387,9 +387,9 @@ The guide's authored personality and narrative role remain fixed. Player customi
 
 ### 14.1 Low-poly art direction
 
-Use intentionally low-poly models, simple stylised silhouettes, restrained geometry, readable proportions and hand-authored material palettes. The goal is an authored PS2-era visual language, not accidental technical degradation.
+Use intentionally low-poly models, simple stylised silhouettes, restrained geometry, readable proportions and hand-authored material palettes. The goal is an authored PS1 / PSX-inspired visual language, not accidental technical degradation.
 
-Use hand-painted or deliberately low-resolution textures, vertex colours and simple materials where suitable. Geometry should be economical but not mechanically constrained to a specific polygon count.
+Use hand-painted or deliberately low-resolution textures, vertex colours and simple materials where suitable. Prefer compact texture atlases, nearest-neighbour sampling where appropriate and simple diffuse materials. Controlled dithering, colour quantisation, subtle vertex snapping and distance fog may support the PSX presentation, but must be tested in the actual camera. Geometry should be economical but not mechanically constrained to a specific polygon count. Keep subtitles, interface text and important archive evidence readable.
 
 ### 14.2 Lighting
 
