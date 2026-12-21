@@ -10,7 +10,21 @@
 
 # Naming direction
 
-The recurring cast has been given Indian-sounding names to fit the fictional ancient-modern Republic. The naming palette is intentionally varied and should feel like a plausible society rather than a single-region caricature. The humour comes from the tonal contrast between an intimate cosmic epic, familiar names and the player's ability to upload absurd guide portraits. Characters themselves must still be written sincerely.
+The recurring cast uses the names selected by the creator. Do not invent replacements or standardise the names. Virgil and Beatrice remain player-customisable development labels; the player supplies their displayed names and portrait images. The authored characters themselves must still be written sincerely.
+
+## Creator-approved name and archetype map
+
+| Source archetype | Game character | Function |
+|---|---|---|
+| Dante | Dev | Protagonist |
+| Gema | Gayatri | Wife |
+| Virgil | Virgil, player-customisable | Lower-realm guide |
+| Beatrice | Beatrice, player-customisable | Upper-realm guide |
+| Brunetto Latini | Brijeshwar Lahiri | Admired mentor |
+| Guido Cavalcanti | Giridhar Lakshmipati | Former friend and intellectual rival |
+| La Pia | Piuba | Ration-line mother |
+| Marco Lombardo | Manish Lodhi | Elder and free-will interlocutor |
+| Pope Boniface VIII | Mahant Bhanudaas | Religious-political authority |
 
 # 1. Character philosophy
 
@@ -20,10 +34,10 @@ They may embody a social position, political mechanism, historical contradiction
 
 The protagonist's journey is built by discovering that people cannot be reliably understood through a single label. Character writing must therefore resist one-dimensional moral categories.
 
-**Recurring characters covered here:** Ishaan Iyer, Mira Iyer, Viren, Beena, Omprakash Vashisht, Professor Samar Raza, Esha Sen, Tara Oza and the Registrar. One-scene roles are defined in the Narrative Document and do not require full recurring-character dossiers at this stage.
+**Recurring characters covered here:** Dev, Gayatri, Virgil, Beatrice, Brijeshwar Lahiri, Professor Giridhar Lakshmipati, Piuba, Manish Lodhi and the Registrar. One-scene roles are defined in the Narrative Document and do not require full recurring-character dossiers at this stage.
 
-# 2. Ishaan Iyer
-## The protagonist
+# 2. Dev
+## The protagonist (Dante archetype)
 
 **Age:** 36  
 **Occupation in life:** Civic essayist, columnist and former editor  
@@ -33,7 +47,7 @@ The protagonist's journey is built by discovering that people cannot be reliably
 
 ### 2.1 Appearance and silhouette
 
-Ishaan should look like an ordinary adult man rather than a fantasy hero. His silhouette is practical and slightly unremarkable: a simple coat or layered everyday clothing, worn shoes, a modest bag or satchel and no heroic armour. His proportions should fit the low-poly PS2-inspired character language.
+Dev should look like an ordinary adult man rather than a fantasy hero. His silhouette is practical and slightly unremarkable: a simple coat or layered everyday clothing, worn shoes, a modest bag or satchel and no heroic armour. His proportions should fit the low-poly PS2-inspired character language.
 
 His posture matters more than ornament:
 - At the beginning, his shoulders are held tight and slightly forward.
@@ -46,7 +60,7 @@ Do not make his appearance visibly transform into a saintly or corrupted form ac
 
 ### 2.2 Personality
 
-Ishaan is intelligent, curious, verbally quick and capable of genuine tenderness. He is also defensive, proud of his ability to identify patterns, prone to treating a persuasive explanation as a moral conclusion, and uncomfortable when someone refuses his framing.
+Dev is intelligent, curious, verbally quick and capable of genuine tenderness. He is also defensive, proud of his ability to identify patterns, prone to treating a persuasive explanation as a moral conclusion, and uncomfortable when someone refuses his framing.
 
 He is not a fool who simply learns facts. He is a person whose intelligence has often helped him avoid the emotional cost of what he already knows.
 
@@ -61,19 +75,19 @@ Traits:
 
 ### 2.3 History and central harm
 
-Ishaan rose to prominence as a writer criticising the Mandate's concentration of power. His early work exposed real abuses and gave language to people who felt unheard. He admired Omprakash Vashisht, who helped him secure his first major editorial position.
+Dev rose to prominence as a writer criticising the Mandate's concentration of power. His early work exposed real abuses and gave language to people who felt unheard. He admired Brijeshwar Lahiri, who helped him secure his first major editorial position.
 
-During a politically charged investigation, Ishaan obtained a dossier concerning Professor Samar Raza and Samar's son, Neri. The dossier was incomplete. Ishaan saw that a page was missing and knew that some claims were not independently established. Omprakash urged him to publish the parts that demonstrated the broader pattern. Ishaan did so, presenting uncertain connections as stronger than they were.
+During a politically charged investigation, Dev obtained a dossier concerning Professor Giridhar Lakshmipati and Giridhar's son, his son. The dossier was incomplete. Dev saw that a page was missing and knew that some claims were not independently established. Brijeshwar urged him to publish the parts that demonstrated the broader pattern. Dev did so, presenting uncertain connections as stronger than they were.
 
-The article helped turn public suspicion into public certainty. Neri was detained. Ishaan did not order the detention and did not control the machinery that carried it out, but his words helped make the detention appear deserved. When later evidence complicated the article, Ishaan did not issue a full correction. He feared that admitting the error would discredit work that had also exposed genuine abuses.
+The article helped turn public suspicion into public certainty. his son was detained. Dev did not order the detention and did not control the machinery that carried it out, but his words helped make the detention appear deserved. When later evidence complicated the article, Dev did not issue a full correction. He feared that admitting the error would discredit work that had also exposed genuine abuses.
 
-In private, Mira challenged him. He repeatedly treated her objections as failures to understand the political stakes. He made their home another room in which he had to win.
+In private, Gayatri challenged him. He repeatedly treated her objections as failures to understand the political stakes. He made their home another room in which he had to win.
 
 These are the principal harms that give his guilt substance. Do not add murder, secret villainy or a hidden conspiracy to make him seem more sinful. His actual actions are enough.
 
 ### 2.4 Internal contradiction
 
-Ishaan believes that moral judgement must be rigorous when directed at powerful people, but he has used selective evidence when it served his own cause. He can recognise systemic pressure but initially uses it to explain away individual agency. He accepts that other people are more complex than their worst actions, but cannot apply that principle to himself.
+Dev believes that moral judgement must be rigorous when directed at powerful people, but he has used selective evidence when it served his own cause. He can recognise systemic pressure but initially uses it to explain away individual agency. He accepts that other people are more complex than their worst actions, but cannot apply that principle to himself.
 
 ### 2.5 Character arc
 
@@ -81,11 +95,11 @@ Ishaan believes that moral judgement must be rigorous when directed at powerful 
 - **Inferno:** "The people and institutions I trusted are not what I thought."
 - **Purgatorio:** "Systems matter, but I still chose. I must change what I do."
 - **Paradiso:** "I can see humanity beyond labels, but I still believe I am excluded."
-- **Final scene:** He confesses love without asking Mira to erase his wrongdoing. His final response determines whether he can remain held or falls away.
+- **Final scene:** He confesses love without asking Gayatri to erase his wrongdoing. His final response determines whether he can remain held or falls away.
 
 ### 2.6 Voice and dialogue rules
 
-Ishaan should sound articulate without sounding like a lecturer. His first response to criticism is often a distinction, correction or qualification. Over time, he uses fewer defensive clauses.
+Dev should sound articulate without sounding like a lecturer. His first response to criticism is often a distinction, correction or qualification. Over time, he uses fewer defensive clauses.
 
 Early voice:
 - "That is not what I said."
@@ -108,45 +122,45 @@ Avoid constant poetic monologues. He is a writer, not a walking thesis.
 - Emotional scenes: small changes in gaze, jaw and hand position.
 - Ending: no exaggerated crying animation. Let the stillness carry the scene.
 
-# 3. Mira Iyer
-## The wife
+# 3. Gayatri
+## The wife (Gema in the creator's reference mapping)
 
 **Age at death:** 34  
 **Occupation:** Public-school teacher; volunteer keeper of a neighbourhood reading room  
-**Marital status:** Married to Ishaan  
-**Narrative function:** The emotional centre of the journey; a person who knows Ishaan fully and loves him without declaring his actions harmless.
+**Marital status:** Married to Dev  
+**Narrative function:** The emotional centre of the journey; a person who knows Dev fully and loves him without declaring his actions harmless.
 
 ### 3.1 Appearance and silhouette
 
-Mira's design should feel warm, grounded and recognisable in the low-poly style. Her clothing is simple and lived-in: practical layers, comfortable shoes, a cardigan or modest outer garment, and small personal details associated with teaching and repairing books. Her silhouette should be distinct through posture and movement rather than elaborate costume.
+Gayatri's design should feel warm, grounded and recognisable in the low-poly style. Her clothing is simple and lived-in: practical layers, comfortable shoes, a cardigan or modest outer garment, and small personal details associated with teaching and repairing books. Her silhouette should be distinct through posture and movement rather than elaborate costume.
 
 She is not an ethereal reward object. In the final room she should feel physically present and familiar.
 
 ### 3.2 Personality
 
-Mira is perceptive, practical, warm, direct and quietly funny. She has patience, but not infinite patience. She is capable of anger and disappointment without withdrawing love.
+Gayatri is perceptive, practical, warm, direct and quietly funny. She has patience, but not infinite patience. She is capable of anger and disappointment without withdrawing love.
 
 She notices what people need before they know how to ask. She is not politically naive; she understands the Republic's abuses but distrusts the way ideological certainty can make a person careless with other people's lives.
 
-She does not agree with Ishaan merely because she loves him. She can challenge him without turning every disagreement into a debate.
+She does not agree with Dev merely because she loves him. She can challenge him without turning every disagreement into a debate.
 
-### 3.3 Relationship with Ishaan
+### 3.3 Relationship with Dev
 
-They loved one another in ordinary, sustained ways. Their relationship was not perfect. Ishaan often brought the outside argument home. Mira could identify when his principles were becoming an excuse not to listen. She asked him to correct the incomplete article about Samar and Neri. He refused to do so in the way she believed necessary.
+They loved one another in ordinary, sustained ways. Their relationship was not perfect. Dev often brought the outside argument home. Gayatri could identify when his principles were becoming an excuse not to listen. She asked him to correct the incomplete article about Giridhar and his son. He refused to do so in the way she believed necessary.
 
-She died before the journey begins. The cause of death should not be used as a cheap consequence of Ishaan's political work or as a puzzle to solve. Her death is a loss, not a hidden punishment for him.
+She died before the journey begins. The cause of death should not be used as a cheap consequence of Dev's political work or as a puzzle to solve. Her death is a loss, not a hidden punishment for him.
 
 She knows his sins and his failures. She also knows his kindness, his humour, the books he repaired badly and the ways he tried. She loves the whole person, not a sanitised version.
 
 ### 3.4 Agency and boundaries
 
-Mira offers to accompany Ishaan wherever his fate leads. He refuses, partly because he thinks he is sparing her and partly because he believes he must face his sentence alone. The narrative should let the player see that his refusal is also another way of deciding for her.
+Gayatri offers to accompany Dev wherever his fate leads. He refuses, partly because he thinks he is sparing her and partly because he believes he must face his sentence alone. The narrative should let the player see that his refusal is also another way of deciding for her.
 
-Mira does not exist to absolve him. She does not promise that love makes consequences disappear. In the final scene, she does not tell him that everything he did was fine. She tells him that she knows him and still loves him.
+Gayatri does not exist to absolve him. She does not promise that love makes consequences disappear. In the final scene, she does not tell him that everything he did was fine. She tells him that she knows him and still loves him.
 
 ### 3.5 Voice
 
-Mira speaks plainly, often with warm bluntness. She uses everyday images rather than abstract theological language. Her dialogue should contain affectionate familiarity and the history of a shared home.
+Gayatri speaks plainly, often with warm bluntness. She uses everyday images rather than abstract theological language. Her dialogue should contain affectionate familiarity and the history of a shared home.
 
 She does not over-explain.  
 She does not call him a monster.  
@@ -165,12 +179,12 @@ These are motifs, not lines to repeat verbatim in every scene.
 
 ### 3.7 Performance
 
-The prologue Mira is warm but firm. The Earthly Paradise echo is brief and memory-like. The Empyrean Mira is fully present, with natural pauses, familiar posture and no saintly spectacle. Her final embrace must feel chosen, not automatic.
+The prologue Gayatri is warm but firm. The Earthly Paradise echo is brief and memory-like. The Empyrean Gayatri is fully present, with natural pauses, familiar posture and no saintly spectacle. Her final embrace must feel chosen, not automatic.
 
-# 4. Viren
-## Guide of the Lower Road
+# 4. Virgil
+## Guide of the Lower Road — player-customisable
 
-**Development label:** Viren  
+**Development label:** Virgil  
 **Player-facing name:** Chosen by the player  
 **Player-facing portrait:** Chosen by the player and cropped to the male guide portrait surface  
 **Narrative range:** Inferno through Purgatorio; departs at the summit  
@@ -178,15 +192,15 @@ The prologue Mira is warm but firm. The Earthly Paradise echo is brief and memor
 
 ### 4.1 Presentation
 
-The guide is a stylised low-poly male character. The uploaded photograph is used as a cropped portrait surface, not as a generated 3D face. The player can preview, position and crop the photo. The selected display name replaces "Viren" in dialogue UI and subtitles.
+The guide is a stylised low-poly male character. The uploaded photograph is used as a cropped portrait surface, not as a generated 3D face. The player can preview, position and crop the photo. The selected display name replaces "Virgil" in dialogue UI and subtitles.
 
 The guide's clothing and silhouette are authored: a travel-worn robe or coat, simple belt, practical shoes and an understated staff or book if required by the final model design.
 
 ### 4.2 Personality
 
-Viren is measured, dry, observant and occasionally sardonic. He values reason but knows its limits. He can explain a mechanism, identify a contradiction and help the protagonist see a pattern. He cannot guarantee the meaning of the entire journey.
+Virgil is measured, dry, observant and occasionally sardonic. He values reason but knows its limits. He can explain a mechanism, identify a contradiction and help the protagonist see a pattern. He cannot guarantee the meaning of the entire journey.
 
-He is not a quest marker with a human body. He can be mistaken about a local detail. He sometimes admits that he does not know the route. He does not make every decision for Ishaan.
+He is not a quest marker with a human body. He can be mistaken about a local detail. He sometimes admits that he does not know the route. He does not make every decision for Dev.
 
 ### 4.3 Voice
 
@@ -194,7 +208,7 @@ He is not a quest marker with a human body. He can be mistaken about a local det
 - Dry understatement.
 - Questions that expose a contradiction.
 - No constant grand poetic phrasing.
-- Never humiliates Ishaan for being afraid.
+- Never humiliates Dev for being afraid.
 - Does not give a complete moral explanation before the player has encountered the relevant situation.
 
 Examples:
@@ -205,16 +219,16 @@ Examples:
 
 ### 4.4 Limits
 
-Viren can guide Ishaan through Inferno and Purgatorio. He cannot enter the final realm as the protagonist's guide. His reason is valuable but incomplete. His departure is not abandonment or failure.
+Virgil can guide Dev through Inferno and Purgatorio. He cannot enter the final realm as the protagonist's guide. His reason is valuable but incomplete. His departure is not abandonment or failure.
 
 ### 4.5 Player customisation rule
 
 The portrait and name are cosmetic/presentation choices. They do not alter the authored personality, pronouns, dialogue conditions, animation or plot. The game should not assume the photograph is a real person or make jokes about it.
 
-# 5. Beena
-## Guide of the Upper Light
+# 5. Beatrice
+## Guide of the Upper Light — player-customisable
 
-**Development label:** Beena  
+**Development label:** Beatrice  
 **Player-facing name:** Chosen by the player  
 **Player-facing portrait:** Chosen by the player and cropped to the female guide portrait surface  
 **Narrative range:** Earthly Paradise through Paradiso  
@@ -224,19 +238,19 @@ The portrait and name are cosmetic/presentation choices. They do not alter the a
 
 The guide is a stylised low-poly female character. The player's photograph is applied to a portrait surface. Her model, costume, animation and authored performance are fixed.
 
-The visual design should distinguish her from Mira. Mira is a remembered and beloved person from Ishaan's life. Beena is a guide with a separate narrative role.
+The visual design should distinguish her from Gayatri. Gayatri is a remembered and beloved person from Dev's life. Beatrice is a guide with a separate narrative role.
 
 ### 5.2 Personality
 
-Beena is precise, perceptive, patient and frank. She is less dry than Viren and less concerned with proving an argument. She notices questions before Ishaan speaks them, but does not pretend to know every answer.
+Beatrice is precise, perceptive, patient and frank. She is less dry than Virgil and less concerned with proving an argument. She notices questions before Dev speaks them, but does not pretend to know every answer.
 
-She is not an angelic judge, romantic substitute or exposition machine. Her function is to help Ishaan interpret what he has seen without replacing his own judgement.
+She is not an angelic judge, romantic substitute or exposition machine. Her function is to help Dev interpret what he has seen without replacing his own judgement.
 
 ### 5.3 Voice
 
 - Clear, calm and exact.
 - Uses questions more than declarations.
-- Can be gently amused by Ishaan's habit of turning experience into an audit.
+- Can be gently amused by Dev's habit of turning experience into an audit.
 - Does not speak in constant riddles.
 - Does not claim that mystery makes all explanations equally valid.
 
@@ -248,10 +262,10 @@ Examples:
 
 ### 5.4 Guide distinction
 
-Viren helps Ishaan reason through the world. Beena helps him recognise where reason has become another instrument of control. Neither guide should simply be "the smart one" or "the spiritual one". Both must remain humanly readable, despite their otherworldly function.
+Virgil helps Dev reason through the world. Beatrice helps him recognise where reason has become another instrument of control. Neither guide should simply be "the smart one" or "the spiritual one". Both must remain humanly readable, despite their otherworldly function.
 
-# 6. Omprakash Vashisht
-## The admired mentor
+# 6. Brijeshwar Lahiri
+## The admired mentor (Brunetto Latini archetype)
 
 **Age at death:** Late 50s  
 **Occupation:** Essayist, editor, public intellectual  
@@ -260,23 +274,23 @@ Viren helps Ishaan reason through the world. Beena helps him recognise where rea
 
 ### 6.1 Appearance
 
-Omprakash is an older, composed man with a deliberate silhouette. His clothing once communicated public respectability: well-kept coat, formal layers, good shoes. In the Burning Plain, ash has settled into the seams. He should still look dignified; the point is not that corruption makes a person physically monstrous.
+Brijeshwar is an older, composed man with a deliberate silhouette. His clothing once communicated public respectability: well-kept coat, formal layers, good shoes. In the Burning Plain, ash has settled into the seams. He should still look dignified; the point is not that corruption makes a person physically monstrous.
 
 ### 6.2 Personality
 
-Omprakash is articulate, strategic, patient and capable of genuine affection. He remembers the young writers he encouraged. He believes he protected people from a worse collapse. He has difficulty seeing when the emergency became a permanent excuse.
+Brijeshwar is articulate, strategic, patient and capable of genuine affection. He remembers the young writers he encouraged. He believes he protected people from a worse collapse. He has difficulty seeing when the emergency became a permanent excuse.
 
 He is not secretly delighted by cruelty. He is more dangerous than that: he became able to accept it while believing himself decent.
 
-### 6.3 Relationship with Ishaan
+### 6.3 Relationship with Dev
 
-Omprakash gave Ishaan his first serious editorial platform and taught him how to construct an argument. He also urged him to publish the incomplete dossier concerning Samar Raza and Neri. Omprakash understood that the missing page created uncertainty but believed the larger political threat justified publication.
+Brijeshwar gave Dev his first serious editorial platform and taught him how to construct an argument. He also urged him to publish the incomplete dossier concerning Giridhar Lakshmipati and his son. Brijeshwar understood that the missing page created uncertainty but believed the larger political threat justified publication.
 
-Ishaan once treated Omprakash's approval as proof that his own work was righteous. The encounter in Inferno destroys that shortcut.
+Dev once treated Brijeshwar's approval as proof that his own work was righteous. The encounter in Inferno destroys that shortcut.
 
 ### 6.4 Dialogue rules
 
-Omprakash should never say "I am evil" or confess everything in one tidy monologue. He speaks in the language of responsibility, order and risk. His tragedy is that each compromise was presented as temporary and then became his normal operating principle.
+Brijeshwar should never say "I am evil" or confess everything in one tidy monologue. He speaks in the language of responsibility, order and risk. His tragedy is that each compromise was presented as temporary and then became his normal operating principle.
 
 Signature lines:
 - "I watched the Republic nearly tear itself apart."
@@ -286,39 +300,39 @@ Signature lines:
 
 ### 6.5 What he must not do
 
-- He must not take all blame away from Ishaan.
+- He must not take all blame away from Dev.
 - He must not be a caricature of a current political leader.
 - He must not be defeated in combat.
 - He must not receive an easy forgiveness scene.
 - He must not explain the entire political allegory to the player.
 
-# 7. Professor Samar Raza
-## The rival thinker
+# 7. Giridhar Lakshmipati
+## The former friend and intellectual rival (Guido Cavalcanti archetype)
 
 **Age:** Early 50s  
 **Occupation:** Historian and essayist  
 **Narrative appearance:** Circle 6, The Flaming Vaults; referenced by records in the Ten Trenches  
-**Narrative function:** The person Ishaan turned into a public symbol and the first person who refuses to become a convenient redemption device.
+**Narrative function:** The person Dev turned into a public symbol and the first person who refuses to become a convenient redemption device.
 
 ### 7.1 Appearance
 
-Samar is lean, angular and visibly tired. His clothing is scholarly rather than aristocratic: a worn jacket, simple shirt, old shoes and a pocket full of folded notes. His face should be low-poly and expressive through silhouette, posture and eye direction.
+Giridhar is lean, angular and visibly tired. His clothing is scholarly rather than aristocratic: a worn jacket, simple shirt, old shoes and a pocket full of folded notes. His face should be low-poly and expressive through silhouette, posture and eye direction.
 
 ### 7.2 Personality
 
-Samar is intelligent, combative, proud and sometimes unfair. He has a long history of public argument. He is frightened for his son Neri and angry that strangers have learned to discuss his family as an abstract case.
+Giridhar is intelligent, combative, proud and sometimes unfair. He has a long history of public argument. He is frightened for his son his son and angry that strangers have learned to discuss his family as an abstract case.
 
-He is not a flawless dissident. He has mocked people, overestimated his own judgement and sometimes valued winning a public argument too much. This does not make Ishaan's treatment of him acceptable.
+He is not a flawless dissident. He has mocked people, overestimated his own judgement and sometimes valued winning a public argument too much. This does not make Dev's treatment of him acceptable.
 
-### 7.3 Relationship with Ishaan
+### 7.3 Relationship with Dev
 
-They were intellectual rivals. Ishaan considered Samar a stubborn defender of a compromised historical tradition. Samar considered Ishaan a gifted writer who had become intoxicated with the certainty of his own side.
+They were intellectual rivals. Dev considered Giridhar a stubborn defender of a compromised historical tradition. Giridhar considered Dev a gifted writer who had become intoxicated with the certainty of his own side.
 
-Ishaan's article helped make the detention of Samar's son seem justified. Samar does not know whether Neri is alive. He does not promise forgiveness.
+Dev's article helped make the detention of Giridhar's son seem justified. Giridhar does not know whether his son is alive. He does not promise forgiveness.
 
 ### 7.4 Voice
 
-Samar uses short, incisive sentences. His anger is controlled until the subject of his son. He does not debate for the pleasure of debate in this scene.
+Giridhar uses short, incisive sentences. His anger is controlled until the subject of his son. He does not debate for the pleasure of debate in this scene.
 
 Signature lines:
 - "You called me worse. Traitor has the decency to describe an act."
@@ -328,10 +342,10 @@ Signature lines:
 
 ### 7.5 Narrative boundary
 
-Do not make Samar forgive Ishaan to make the player feel better. Do not resolve Neri's fate solely to give Ishaan closure. The uncertainty is part of the harm Ishaan helped create.
+Do not make Giridhar forgive Dev to make the player feel better. Do not resolve his son's fate solely to give Dev closure. The uncertainty is part of the harm Dev helped create.
 
-# 8. Esha Sen
-## The ration-line mother
+# 8. Piuba
+## The ration-line mother (La Pia reinterpretation)
 
 **Age:** Late 30s to early 40s  
 **Occupation:** Casual labour and household work; exact employment may be left unstated  
@@ -341,17 +355,17 @@ Do not make Samar forgive Ishaan to make the player feel better. Do not resolve 
 
 ### 8.1 Appearance
 
-Esha is practical and weather-worn. She wears layered everyday clothing suitable for rain and work. Her ration bag should be a simple, recognisable prop. Do not make her a picturesque symbol of poverty. Her silhouette should communicate somebody carrying things because daily life requires it.
+Piuba is practical and weather-worn. She wears layered everyday clothing suitable for rain and work. Her ration bag should be a simple, recognisable prop. Do not make her a picturesque symbol of poverty. Her silhouette should communicate somebody carrying things because daily life requires it.
 
 ### 8.2 Personality
 
-Esha is observant, direct, economical with words and impatient with people who mistake commentary for knowledge. She is neither politically innocent nor secretly a revolutionary mastermind. She knows what the Mandate's insignia means. She also knows what food means when a child is hungry.
+Piuba is observant, direct, economical with words and impatient with people who mistake commentary for knowledge. She is neither politically innocent nor secretly a revolutionary mastermind. She knows what the Mandate's insignia means. She also knows what food means when a child is hungry.
 
 ### 8.3 History
 
-Esha received ration bags distributed under the Republic's targeted welfare programme. She also shared food with a neighbour whose name had been removed from the register. Ishaan once wrote about people like her as though accepting the bag proved that the Republic had purchased their gratitude.
+Piuba received ration bags distributed under the Republic's targeted welfare programme. She also shared food with a neighbour whose name had been removed from the register. Dev once wrote about people like her as though accepting the bag proved that the Republic had purchased their gratitude.
 
-Esha does not deny that the programme was used for political loyalty. She refuses to let Ishaan pretend that her need was a political endorsement.
+Piuba does not deny that the programme was used for political loyalty. She refuses to let Dev pretend that her need was a political endorsement.
 
 **Continuity:** Her appearance in the Feast of Crumbs is an echo of a living-world moment, not her literal placement among the condemned. Her later appearance in Sphere 6 is her soul. This distinction is essential: the game must not imply that accepting food under economic pressure is itself a sin.
 
@@ -367,29 +381,29 @@ Signature lines:
 
 ### 8.5 Sphere 6 return
 
-When Ishaan sees Esha among the Unlikely Just, she should not celebrate being proven right. She simply recognises him. The player's earlier assumptions are exposed by the return, not explained in a long speech.
+When Dev sees Piuba among the Unlikely Just, she should not celebrate being proven right. She simply recognises him. The player's earlier assumptions are exposed by the return, not explained in a long speech.
 
-# 9. Tara Oza
-## The quiet elder
+# 9. Manish Lodhi
+## The quiet elder (Marco Lombardo archetype)
 
 **Age:** Late 60s  
 **Former occupation:** Teacher, neighbourhood mediator and local organiser  
 **Narrative appearances:** Purgatorio Terrace 3, Blind Smoke; Paradiso Sphere 5, Mars  
-**Narrative function:** The correction to Ishaan's systemic fatalism and the continuity of moral agency.
+**Narrative function:** The correction to Dev's systemic fatalism and the continuity of moral agency.
 
 ### 9.1 Appearance
 
-Tara has a small, steady silhouette. She wears a plain coat and practical shoes. Her hair is silver and tied back. Her design should feel modest and clear, not mystical. In Mars her appearance is brighter but recognisably the same person.
+Manish has a small, steady silhouette. She wears a plain coat and practical shoes. Her hair is silver and tied back. Her design should feel modest and clear, not mystical. In Mars her appearance is brighter but recognisably the same person.
 
 ### 9.2 Personality
 
-Tara is gentle without being indulgent. She listens before speaking. She understands institutional pressure and has no patience for simplistic claims that everyone could have done the same thing.
+Manish is gentle without being indulgent. She listens before speaking. She understands institutional pressure and has no patience for simplistic claims that everyone could have done the same thing.
 
 Her most important distinction is that unequal circumstances do not erase individual agency. People have different choices, different risks and different responsibilities.
 
 ### 9.3 History
 
-Tara spent decades helping neighbours settle disputes and organise practical support without seeking public recognition. She witnessed political intimidation, but also witnessed people helping one another in small ways that were not reported. She refused the temptation to treat the existence of a system as proof that every person inside it had no choice.
+Manish spent decades helping neighbours settle disputes and organise practical support without seeking public recognition. She witnessed political intimidation, but also witnessed people helping one another in small ways that were not reported. She refused the temptation to treat the existence of a system as proof that every person inside it had no choice.
 
 ### 9.4 Voice
 
@@ -403,9 +417,62 @@ Signature lines:
 
 ### 9.5 Return in Mars
 
-Tara's return should be understated. She has completed her ascent, not become a different being. The continuity tells the player that effort and change can proceed beyond the protagonist's field of view.
+Manish's return should be understated. She has completed her ascent, not become a different being. The continuity tells the player that effort and change can proceed beyond the protagonist's field of view.
 
-# 10. The Registrar
+# 10. Mahant Bhanudaas
+## The sacred broker
+
+**Dantean archetype:** Pope Boniface VIII  
+**Narrative appearance:** Inferno, Circle 8, Trench 2 — The Inverted Office; a recorded voice in Trench 10 — The Grand Tally  
+**Narrative function:** The conversion of spiritual authority into political and commercial leverage.
+
+### 10.1 Appearance
+
+Mahant Bhanudaas is a powerful, carefully presented religious authority in the fictional Sunken Republic. His silhouette is dignified and recognisable: layered ceremonial clothing, a distinctive head covering and a deliberate, controlled posture. His design must not imitate a real religious leader or a recognisable contemporary public figure. His visual authority comes from costume, staging, ritual objects and the way others make room for him.
+
+### 10.2 Personality
+
+Bhanudaas is calm, courteous, politically fluent and used to being obeyed. He is capable of sincere attachment to the institution he leads. He believes that spiritual institutions must survive within the world as it exists, and he has persuaded himself that trading appointments, blessings and ceremonial legitimacy for protection is a regrettable necessity.
+
+He does not think of himself as a simple profiteer. He regards himself as a custodian who made compromises to keep the doors open. His failure is that he made the institution's survival more important than the truth it was supposed to serve.
+
+### 10.3 Function in the story
+
+Bhanudaas appears in the Inverted Office, where public trust and sacred appointments are traded for monopolies, contracts and political protection. The player discovers ledgers that connect ceremonial appointments to material benefits. Bhanudaas is confronted, but he is not defeated in combat and does not deliver a full confession.
+
+A recording of his blessing is heard again in the Grand Tally. The same ceremonial language that once reassured citizens now sits above a voting ritual whose result has already been written.
+
+### 10.4 Voice and dialogue rules
+
+- Courteous and measured.
+- Never shouts.
+- Uses language of stewardship, continuity, duty and institutional survival.
+- Describes bargains as protection or necessary accommodation.
+- Does not openly admit that he desired personal enrichment.
+- Does not claim to represent every religious person or institution.
+- His scene criticises his own choices, not an entire faith or community.
+
+**Signature exchange:**
+
+**MAHANT BHANUDAAS:** I kept the doors open.
+
+**DEV:** Who was kept outside?
+
+**MAHANT BHANUDAAS:** Every institution has a threshold.
+
+**DEV:** You made the threshold a market.
+
+**MAHANT BHANUDAAS:** I kept the institution alive.
+
+**DEV:** And what did it become?
+
+**MAHANT BHANUDAAS:** Something that could still speak.
+
+### 10.5 Narrative boundary
+
+Bhanudaas must remain a fictional individual, not a one-to-one portrait of a living religious figure. Do not use real institutional logos, actual sacred insignia or identifiable contemporary likenesses. The critique concerns the conversion of moral authority into transactional power.
+
+# 11. The Registrar
 ## The Office of Verification's voice
 
 **Form:** Disembodied institutional voice; may be attached to terminals, speakers and the frozen mirror  
@@ -442,7 +509,7 @@ It never says "I want power". It says:
 
 At the centre of the Frozen Lake, the Registrar's voice seems to come from beneath the ice. Its language is reduced to short statements. The mirror-statue does not need a face or a personal name. The Registrar is the voice of the procedure that keeps the lake frozen.
 
-# 11. One-scene supporting roles
+# 12. One-scene supporting roles
 
 These characters may receive shorter production notes in their encounter files rather than full dossiers.
 
@@ -456,7 +523,7 @@ A frightened opportunist from the Vestibule. He is not a cartoon coward. He repr
 Two anonymous corporate magnates. They speak in mirrored phrases and finish one another's claims. Do not give them recognisable real-world likenesses or names.
 
 ### The Canal Voices
-A chorus of angry and sullen figures. One voice echoes Ishaan's former rhetorical cadence. They should sound like people trapped in a loop, not like a literal recording of Ishaan.
+A chorus of angry and sullen figures. One voice echoes Dev's former rhetorical cadence. They should sound like people trapped in a loop, not like a literal recording of Dev.
 
 ### The Sash Captain
 An informal enforcer who believes public quiet is proof of public order. He is not given a grand biography; his role is to show how informal street power works alongside formal denial.
@@ -464,13 +531,13 @@ An informal enforcer who believes public quiet is proof of public order. He is n
 ### The Bent-Boulder Essayist
 A public commentator who mistook the size of his own name for the value of his work.
 
-### Nikhil and Soham
+### the two former rivals
 Former rivals from opposing intellectual salons. Their short exchange on the Sewn-Eye terrace demonstrates how mutual hatred can become a source of identity.
 
-### Vasudha
+### the former editor
 A former editor in Ante-Purgatory who delayed publishing material because she feared for her family. Her dialogue must preserve the difference between cowardice and constrained survival.
 
-### Ira
+### the unnamed clerk
 A clerk in the Sphere of the Moon who signed a compromising form to protect a family. Her scene complicates the distinction between coerced compromise and malice.
 
 ### The Two Scholars
@@ -479,23 +546,23 @@ The two garlands in the Sphere of the Sun. They represent traditions that can cr
 ### The Three Quiet Voices
 Abstract voices in the Fixed Stars. They ask about belief, hope and love. They are not a jury and do not determine the ending directly.
 
-# 12. Character relationship map
+# 13. Character relationship map
 
-- **Ishaan ↔ Mira:** Intimate love, real harm, honesty, unresolved grief. Mira knows the whole man and still loves him.
-- **Ishaan ↔ Viren:** Guide and traveller; reason, dry humour, limits of explanation.
-- **Ishaan ↔ Beena:** Guide and traveller; perception, interpretation, intellectual humility.
-- **Ishaan ↔ Omprakash:** Former mentor and student; admiration becomes disillusionment; responsibility remains shared but not equal.
-- **Ishaan ↔ Samar:** Public rivals; Ishaan's words helped harm Samar's family; no automatic forgiveness.
-- **Ishaan ↔ Esha:** Writer and person he reduced to a category; the relationship changes from judgement to recognition.
-- **Ishaan ↔ Tara:** A man tempted by fatalism meets someone who insists on agency without ignoring unequal risk.
-- **Ishaan ↔ Registrar:** Individual memory and responsibility confront procedural erasure.
+- **Dev ↔ Gayatri:** Intimate love, real harm, honesty, unresolved grief. Gayatri knows the whole man and still loves him.
+- **Dev ↔ Virgil:** Guide and traveller; reason, dry humour, limits of explanation.
+- **Dev ↔ Beatrice:** Guide and traveller; perception, interpretation, intellectual humility.
+- **Dev ↔ Brijeshwar:** Former mentor and student; admiration becomes disillusionment; responsibility remains shared but not equal.
+- **Dev ↔ Giridhar:** Public rivals; Dev's words helped harm Giridhar's family; no automatic forgiveness.
+- **Dev ↔ Piuba:** Writer and person he reduced to a category; the relationship changes from judgement to recognition.
+- **Dev ↔ Manish:** A man tempted by fatalism meets someone who insists on agency without ignoring unequal risk.
+- **Dev ↔ Registrar:** Individual memory and responsibility confront procedural erasure.
 
-# 13. Casting and dialogue performance checklist
+# 14. Casting and dialogue performance checklist
 
 For every recurring character:
 - Give the voice a distinct sentence rhythm.
 - Avoid making all characters equally articulate.
-- Avoid giving supporting characters the same philosophical vocabulary as Ishaan.
+- Avoid giving supporting characters the same philosophical vocabulary as Dev.
 - Let some people refuse to answer.
 - Let some people be funny without becoming comic relief.
 - Let some people be wrong about things outside their expertise.
@@ -504,18 +571,18 @@ For every recurring character:
 - Do not make forgiveness automatic.
 - Do not use the protagonist's development to erase other characters' independent lives.
 
-# 14. Visual and animation checklist
+# 15. Visual and animation checklist
 
 | Character | Key performance trait |
 |---|---|
-| Ishaan | Defensive posture gradually becomes less rigid |
-| Mira | Familiar domestic gestures, warm direct eye contact |
-| Viren | Calm stance, observant head turns, minimal gestures |
-| Beena | Stillness, precise gestures, attentive framing |
-| Omprakash | Controlled public posture, fatigue visible in pauses |
-| Samar | Tight movements, guarded attention, grief breaking composure |
-| Esha | Practical movement, hands occupied, direct gaze |
-| Tara | Slow deliberate movement, steady posture, no theatrical authority |
+| Dev | Defensive posture gradually becomes less rigid |
+| Gayatri | Familiar domestic gestures, warm direct eye contact |
+| Virgil | Calm stance, observant head turns, minimal gestures |
+| Beatrice | Stillness, precise gestures, attentive framing |
+| Brijeshwar | Controlled public posture, fatigue visible in pauses |
+| Giridhar | Tight movements, guarded attention, grief breaking composure |
+| Piuba | Practical movement, hands occupied, direct gaze |
+| Manish | Slow deliberate movement, steady posture, no theatrical authority |
 | Registrar | No body required; voice and interface language carry presence |
 
 The low-poly style should not prevent nuanced performance. Use pose, timing, gaze, hands and movement more than detailed facial rigging.
