@@ -541,8 +541,6 @@ The following must be finalised during production:
 
 ---
 
-**End of Level Design Document.**
-
 ## 16. Creator-approved character staging register
 
 This register makes the character names and placements consistent with the Narrative Document and Character Sketches. These names are creator-approved and supersede all earlier assistant-proposed names.
@@ -591,3 +589,4 @@ This register makes the character names and placements consistent with the Narra
 
 **H-03 — The Empyrean:** Gayatri appears in the final reunion. No unrelated NPC, puzzle or collectible should interrupt the scene.
 
+**End of Level Design Document.**
