@@ -140,7 +140,7 @@ A celebrated essayist, editor and former teacher to Dev. Once a genuine reformer
 
 ### 7.6 Giridhar Lakshmipati — former friend and intellectual rival (Guido Cavalcanti archetype)
 
-A historian and essayist whom Dev mocked publicly. Giridhar challenged the Mandate's official historical narrative and refused to endorse a state-approved account. His son his son was detained after the publication of a dossier that Dev helped make credible. Giridhar is proud, combative and sometimes unfair, but his fear for his son is immediate and genuine. He does not owe Dev forgiveness.
+A historian and essayist whom Dev mocked publicly. Giridhar challenged the Mandate's official historical narrative and refused to endorse a state-approved account. His son was detained after the publication of a dossier that Dev helped make credible. Giridhar is proud, combative and sometimes unfair, but his fear for his son is immediate and genuine. He does not owe Dev forgiveness.
 
 ### 7.7 Piuba — ration-line mother (La Pia reinterpretation)
 
@@ -148,7 +148,7 @@ A mother from one of Sere's lower districts. During the Republic's ration progra
 
 ### 7.8 Manish Lodhi — the quiet elder (Marco Lombardo archetype)
 
-A former mediator and teacher who spent her life helping neighbours settle disputes outside official spectacle. She appears in the Blind Smoke of Purgatorio and later in the Sphere of Mars after completing her ascent. She challenges Dev's fatalism: systems shape choices, but they do not make every human choice inevitable.
+A former mediator and teacher who spent her life helping neighbours settle disputes outside official spectacle. He appears in the Blind Smoke of Purgatorio and later in the Sphere of Mars after completing her ascent. He challenges Dev's fatalism: systems shape choices, but they do not make every human choice inevitable.
 
 ### 7.9 Mahant Bhanudaas — the sacred broker (Pope Boniface VIII archetype)
 
@@ -566,7 +566,7 @@ Dev does not answer.
 
 The player can ask:
 
-**"Do you know where his son is?"**
+**"Do you know where your son is?"**
 
 **GIRIDHAR:** "I know where the last letter came from. I know which office stamped it. I do not know whether he is alive. Don't turn my uncertainty into a clue you can solve."
 
