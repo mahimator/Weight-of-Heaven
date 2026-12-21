@@ -2,8 +2,8 @@
 ## Narrative Bible, Story Treatment and Dialogue Script
 
 **Document:** WH-NAR-001  
-**Version:** 2.0  
-**Status:** Full story draft for creator review  
+**Version:** 2.1  
+**Status:** Creator-named cast baseline; full story draft for creator review  
 **Companion documents:** [SRS](01-SRS.md), [Design Bible](02-DESIGN-BIBLE.md), [Level Design](04-LEVEL-DESIGN.md), [Character Sketches](05-CHARACTER-SKETCHES.md)  
 **Source references:** [Reinterpretation](../refs/Reinterpretation.md), [Dante dialogue and canto notes](../refs/summary-and-dialogs.md)
 
