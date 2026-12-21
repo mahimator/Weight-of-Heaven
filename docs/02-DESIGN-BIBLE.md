@@ -2,9 +2,9 @@
 ## Design Bible: Visual, Audio and Experiential Direction
 
 **Document:** WH-DB-001  
-**Version:** 1.0  
+**Version:** 1.1  
 **Status:** Art-direction baseline  
-**Companion:** SRS WH-SRS-001 and Level Design WH-LD-001
+**Companion documents:** [SRS](01-SRS.md) · [Narrative Bible](03-NARRATIVE.md) · [Level Design](04-LEVEL-DESIGN.md) · [Character Sketches](05-CHARACTER-SKETCHES.md) · [Screenplay](06-SCREENPLAY.md) · [Historical Reference Register](07-HISTORICAL-REFERENCE-REGISTER.md)
 
 ---
 
@@ -51,6 +51,35 @@ The target is broadly associated with:
 - Dante's Divine Comedy as a public-domain literary and philosophical foundation.
 
 These are directional references, not instructions to copy specific protected character designs, maps, artwork, dialogue, music or distinctive assets from other games.
+
+## 3.1 Cultural and linguistic identity
+
+The fictional world is Avarta, with Dharaval as its capital. Its visual and linguistic identity should feel like a lived civilisation with overlapping histories, not a generic fantasy kingdom with Indian decoration.
+
+Avarta's cultural texture uses:
+- Old Sanskritic and ceremonial forms in inherited cosmology, formal inscriptions and old institutions.
+- Evolved regional and vernacular forms in settlements, markets, domestic speech and place names.
+- Persianate court and administrative registers where the history of the fictional civilisation supports them.
+- Distinct contemporary speech patterns across class, age, region, education and occupation.
+
+Do not make every Avartan character speak the same form of Hindi. A teacher, clerk, court poet, street organiser, village singer, bureaucrat and industrial worker must not sound interchangeable. The fictional setting is not a one-to-one map of Gujarat or any other real state.
+
+All canonical in-game names use plain Romanised spelling in production documents, such as Avarta, Dharaval, Savan Dungar and Vasantara. Do not add scholarly diacritics to these names. Original poems may use their relevant natural script alongside plain Romanised performance support and an English gloss.
+
+## 3.2 Historical poetry and voice
+
+Historical poets appear through biographical and literary clues rather than explanatory name cards. Their speech must reflect the period, language and literary function that inspired the cameo.
+
+- The Court Poet is informed by Amir Khusrau's Persian court poetry and multilingual literary practice. Persian is the principal poetic register; any Hindavi-inspired line must be clearly treated as original pastiche.
+- The Singer of the Western Province is informed by Narsinh Mehta's Gujarati bhakti tradition. Use Gujarati, not Sanskritised Hindi.
+- The Weaver is informed by Kabir's mixed vernacular/Sadhukkari tradition. Avoid treating it as one standardised modern Hindi dialect.
+- The Princess Singer is informed by Mirabai's Rajasthani and Braj-associated padas.
+- The Reforming Lexicographer is informed by Narmad's nineteenth-century Gujarati public writing and language work.
+- The Teacher Poet is informed by Savitribai Phule's Marathi poetry and educational work.
+
+Every newly written verse must be labelled in the Screenplay as original game verse, not a historical quotation. Do not reproduce popular online lines with uncertain attribution. A native speaker or appropriate literary specialist must review every original-language passage before recording.
+
+These characters must not become costume pieces. Their poems arise from the immediate place, action and concern of the scene. A line should sound as though the poet might have written it for the person in front of them, not for a modern audience waiting to recognise a reference.
 
 ## 4. Geometry and modelling
 
@@ -316,7 +345,7 @@ Reduced internal 3D resolution may be offered as a separate visual option. It mu
 
 ## 11. UI and typography
 
-The interface should feel like part of the world without becoming an imitation of a specific existing game.
+The interface should feel like part of the world without becoming an imitation of a specific existing game. It must also respect the game's multiple written languages.
 
 Principles:
 - Minimal on-screen clutter.
@@ -324,11 +353,14 @@ Principles:
 - Readable journal and document layouts.
 - Clear dialogue choices.
 - Consistent typography hierarchy.
-- Subtitles with adjustable size.
+- Subtitles with adjustable size and enough time for original-language delivery.
+- Font coverage and fallback for Latin, Devanagari, Gujarati, Marathi and Persian/Arabic-script passages where used.
+- Correct right-to-left shaping and punctuation behaviour for Persian.
+- Separate presentation of original script, optional Romanised performance aid and English gloss.
 - No permanent quest compass or morality meter.
 - Use colour sparingly and never as the sole carrier of important information.
 
-Journal pages may use a tactile paper or notebook treatment, but navigation must remain quick and accessible.
+Journal pages may use a tactile paper or notebook treatment, but navigation must remain quick and accessible. Do not stylise scripts so heavily that native readers cannot recognise letters. Poetry should not be forced into a narrow decorative text box or broken at arbitrary syllable boundaries.
 
 ## 12. Audio bible
 
