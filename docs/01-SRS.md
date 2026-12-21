@@ -10,7 +10,7 @@
 **Primary language:** GDScript  
 **Target platforms:** Windows, macOS, Linux  
 **Perspective:** Third-person, dynamically framed  
-**Target playtime:** Under five hours  
+**Target playtime:** Approximately 5 hours 10 minutes; expected first-playthrough range 5–5 hours 25 minutes  
 **Primary audience:** Players who enjoy atmospheric narrative adventures, exploration, environmental storytelling and morally complex choices.
 
 ---
@@ -25,7 +25,7 @@ The game is not an action RPG and must not acquire unnecessary RPG systems. Expl
 
 ### 1.1 Product goals
 
-1. Deliver a complete, coherent first playthrough of approximately 3.5 to 4.5 hours, with the total experience remaining under five hours for a typical player.
+1. Deliver a complete, coherent first playthrough of approximately 5 hours 10 minutes, with a normal expected range of 5 to 5 hours 25 minutes before optional discoveries.
 2. Make exploration mechanically engaging rather than relying on continuous dialogue or walking.
 3. Make the environment a source of information, puzzle clues and narrative meaning.
 4. Support meaningful choices without reducing morality to a simplistic good/evil score.
