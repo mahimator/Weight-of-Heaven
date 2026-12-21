@@ -1712,3 +1712,890 @@ Allow dialogue to breathe. Do not cut away from the emotional centre of a scene 
 ---
 
 **End of Screenplay Chunk 2.**
+
+
+---
+
+# PART III — PURGATORIO
+
+## PUR-01 — Khar Pat
+
+**Level Design:** [PUR-01 — Khar Pat](04-LEVEL-DESIGN.md#89-pur-01-khar-pat)  
+**Location:** Khar Pat, salt shore and the broken landing  
+**When:** First chapter after Neel Sar  
+**Cast:** Dev, Virgil, Former Editor, Court Poet, Singer of the Western Province  
+**Historical literary references:** Amir Khusrau and Narsinh Mehta  
+**Mode:** Walk-and-talk, physical letter-carrying, two poetic encounters and the western-province lament  
+**State:** Record `carried_khar_pat_letters`, `heard_western_province_lament`, and discoveries from the regional memory installation.
+
+### A. The shore and the Former Editor
+
+[Dev and Virgil emerge from a narrow passage beneath the mountain. Khar Pat is a long salt shore with tide pools, broken landing stones and wind-worn buildings. A woman sits beside several bundles of letters wrapped in oilcloth. She is the Former Editor. A narrow footbridge has collapsed. The letters must be carried across in two trips.]
+
+**FORMER EDITOR:** You are late.
+
+**DEV:** I didn't know there was a meeting.
+
+**FORMER EDITOR:** There wasn't. I have been waiting for the tide to turn.
+
+**DEV:** What are the letters?
+
+**FORMER EDITOR:** Things people wanted someone to read.
+
+**DEV:** Appeals?
+
+**FORMER EDITOR:** Some. Statements. Corrections. A few apologies. One man wrote to say his name had been spelt incorrectly on a notice that had already ruined his life.
+
+**DEV:** Did anyone answer?
+
+**FORMER EDITOR:** Sometimes. Sometimes the answer was a new form.
+
+**DEV:** Why keep them?
+
+**FORMER EDITOR:** Because the office kept the file number and lost the person.
+
+**DEV:** You could have published them.
+
+**FORMER EDITOR:** I could have. I waited.
+
+**DEV:** Why?
+
+**FORMER EDITOR:** My children were in the house. My husband was away. Someone had left a note under the door. I had two copies and one working lock. You can call that cowardice if you like. You had a column and a name people recognised.
+
+**DEV:** I thought silence protected the powerful.
+
+**FORMER EDITOR:** Sometimes it does.
+
+**DEV:** And sometimes?
+
+**FORMER EDITOR:** Sometimes a woman has two children and a door that can be kicked in. I did not become brave because you named cowardice in a column.
+
+**DEV:** I didn't know what you were afraid of.
+
+**FORMER EDITOR:** You didn't ask.
+
+[The player lifts the first oilcloth bundle. It is heavy but manageable. The Former Editor takes the second. They move across the shore.]
+
+**DEV:** Did you ever publish them?
+
+**FORMER EDITOR:** Some. Not all. Some people changed their minds. Some were dead before I could find them. Some asked me not to use their names.
+
+**DEV:** Do you regret waiting?
+
+**FORMER EDITOR:** Every time I read the dates. Not every time I remember the night.
+
+**DEV:** I don't know what I would have done.
+
+**FORMER EDITOR:** You keep asking what you would have done in someone else's room. You have enough to answer for in your own.
+
+[They reach the far side. The player places the letters on a low stone table.]
+
+**DEV:** There.
+
+**FORMER EDITOR:** Keep the oilcloth dry. It is the only thing in this bundle that still works.
+
+**DEV:** Are you coming?
+
+**FORMER EDITOR:** I have carried them this far. The rest is not yours to finish.
+
+[The Former Editor remains by the table. If the player helped carry both bundles, set `carried_khar_pat_letters`. There is no applause or reward animation.]
+
+### B. The Court Poet
+
+[Near the old landing, a man sits with a narrow manuscript and a small stringed instrument. His clothing suggests a courtly world, but his posture is relaxed. He watches Dev speak to Virgil before greeting them.]
+
+**COURT POET:** Your companion walks as though the road has offended him.
+
+**DEV:** It usually has.
+
+**VIRGIL:** I have been told this is a shore for poetry.
+
+**COURT POET:** Every shore is a shore for poetry. Some simply have better listeners.
+
+**DEV:** Are you a court poet?
+
+**COURT POET:** I have eaten at courts. I have also eaten outside them. The food differs. The hunger does not.
+
+**DEV:** You served rulers?
+
+**COURT POET:** More than one. A court changes its banners. A poet must learn which words survive the change.
+
+**DEV:** Does that make the poet a servant?
+
+**COURT POET:** Sometimes. Sometimes a witness. Sometimes a man who has mistaken the sound of a patron's applause for the sound of the world.
+
+[The Court Poet opens his manuscript.]
+
+**COURT POET:** I wrote in the language of the court. I listened in the lanes. Neither language belonged to me alone.
+
+**DEV:** Can a language belong to a ruler?
+
+**COURT POET:** A ruler can pay for a manuscript. He cannot command every meaning a listener will find in it.
+
+[He recites a short original Persian couplet. This is newly written for the game and is not an authentic Amir Khusrau quotation.]
+
+**COURT POET — ORIGINAL GAME VERSE, NOT A HISTORICAL QUOTATION (PERSIAN-INSPIRED COURTLY REGISTER):**
+
+> به نام شاه، سخن بر لبان ماست هنوز  
+> ولی صدای زمین در نهان ماست هنوز
+
+**Plain Romanised reading:**
+
+> Be naam-e shah, sokhan bar labaan-e maast hanooz  
+> Vali sedaaye zamin dar nehaan-e maast hanooz
+
+**English gloss:** In the king's name, words still rest upon our lips; yet the voice of the earth remains hidden within us.
+
+**DEV:** You wrote that for a king?
+
+**COURT POET:** I wrote it where a king could hear it. That is not always the same thing.
+
+**DEV:** And what did he hear?
+
+**COURT POET:** What he was prepared to hear.
+
+**VIRGIL:** A familiar difficulty.
+
+**COURT POET:** Then perhaps your friend has already met my subject.
+
+**DEV:** I have met plenty of people who knew what I meant before I did.
+
+**COURT POET:** That is the danger of being understood too quickly.
+
+[The Court Poet returns the manuscript to its cloth cover.]
+
+**DEV:** Were you happy at court?
+
+**COURT POET:** I was fed. I was heard. I was watched. A man can be all three and still not know whether he is free.
+
+**DEV:** Did you ever write something you regretted?
+
+**COURT POET:** Of course. A poem can outlive the hour in which a man thought he understood it. A ruler may want one thing from it. A child may learn another. A lover may use it to say what the poet never dared to say.
+
+**DEV:** Then what is the poet responsible for?
+
+**COURT POET:** The word he chose. Not every mouth that later carries it. But he must not pretend he did not release it.
+
+[Dev looks toward the Singer of the Western Province, who has been listening from the other end of the landing.]
+
+**COURT POET:** You have come from the west.
+
+**DEV:** Yes.
+
+**COURT POET:** Then go and speak with the one who knows its morning songs. I can tell you how a court remembers a province. He may tell you how a province remembers itself.
+
+### C. The Singer of the Western Province
+
+[The Singer sits beside a low stone platform. A small hand drum rests at his side. He recognises a word Dev uses while speaking to the Court Poet. The Singer answers in Gujarati.]
+
+**SINGER:** You say that word as though you left it behind.
+
+**DEV:** I grew up with it.
+
+**SINGER:** Then it has not left you.
+
+**DEV:** You know the western province?
+
+**SINGER:** I know some of its mornings. Some of its roads. Some of its songs. No one knows a whole province.
+
+**DEV:** I thought I would find someone who could tell me what happened to it.
+
+**SINGER:** You have found someone who can listen while you ask.
+
+**DEV:** I have been away.
+
+**SINGER:** So have many. They return with maps. The people who stayed have different maps.
+
+[The Singer taps the drum softly.]
+
+**SINGER — ORIGINAL GAME VERSE, NOT A HISTORICAL QUOTATION (GUJARATI BHAKTI-INSPIRED REGISTER):**
+
+> એક વાટ પર પગલાં અનેક, ધૂળ બધાની એક;  
+> કોણે ઘર ગુમાવ્યું પૂછ, પછી કરજે વિવેક.
+
+**Plain Romanised reading:**
+
+> Ek vaat par pagla anek, dhool badhaani ek;  
+> kone ghar gumavyu poochh, pachhi karje vivek.
+
+**English gloss:** Many footsteps travel one road, and the dust settles on all; first ask who lost a home, then begin to judge.
+
+[This verse is an original game composition in a Gujarati devotional register. It is not an authenticated Narsinh Mehta poem.]
+
+**DEV:** You speak as though the place is still one place.
+
+**SINGER:** It is. That does not mean everyone has been allowed to feel at home in it.
+
+**DEV:** I want to ask you about the last twenty-four years.
+
+**SINGER:** Then ask about the people, not only the years.
+
+### D. Dev's lament for the western province
+
+[The player may walk between the Singer and a line of seven memory objects. Each object activates a short exchange. The sequence is not a linear lecture. Dev asks questions; the Singer, Court Poet and Virgil respond from their different kinds of knowledge.]
+
+**DEV:** The first date I cannot get past is the twenty-seventh day of the second month in 2002.
+
+**SINGER:** A train burned at a station. Then the violence spread.
+
+**DEV:** I have read the reports.
+
+**SINGER:** Reports are necessary. They are not the same as the houses.
+
+**DEV:** Muslim neighbourhoods were attacked. Families fled. People were killed. The dead were counted, but the living had to keep asking where they could sleep.
+
+**SINGER:** Yes.
+
+**DEV:** There were people who tried to help. There were people who looked away. There were people who joined the mobs. There were offices that failed people. There were accounts that contradicted one another.
+
+**SINGER:** Do not use the contradictions to make the hurt disappear.
+
+**DEV:** I am not.
+
+**SINGER:** Then do not use the hurt to make every other fact disappear either.
+
+**DEV:** I don't know how to hold all of it.
+
+**COURT POET:** A record can hold dates. A song can hold the sound of a name. Neither can contain the whole person.
+
+[The player approaches the next object, a trade-summit invitation and an industrial map.]
+
+**DEV:** A year later, the invitations began to speak of investment. New roads, new power lines, ports, factories, summits. The province was being introduced to people who had never visited it.
+
+**SINGER:** Some of those roads were built. Some of those factories opened. Some people found work. Some villages watched the lorries pass and waited for the promised work to arrive.
+
+**DEV:** The numbers grew.
+
+**SINGER:** Numbers matter. Ask what they count.
+
+**DEV:** And what they leave out?
+
+**SINGER:** Ask who can afford to wait for the answer.
+
+[The player approaches a pair of public banners dated 2014. One shows the end of a long provincial administration; the other shows a national office.]
+
+**DEV:** Then the man who had led the province left for the capital. A state story became a national story.
+
+**COURT POET:** A court may change its city and keep its habits.
+
+**DEV:** People who had argued over the province began arguing over the whole country.
+
+**SINGER:** The people here were still here. They still needed water, work, schools, roads and a place where a dispute could be heard.
+
+**DEV:** But the province had become an example.
+
+**SINGER:** An example is a difficult thing to live inside. Everyone wants it to prove something.
+
+[The player approaches a reservation memorandum and a faded youth rally notice dated 2015.]
+
+**DEV:** In 2015, young people came into the streets asking for reservation and opportunity. They came from a community that had often been described as secure. They said their own future was uncertain.
+
+**SINGER:** A community is not one household. A public description does not pay every child's fees.
+
+**DEV:** The movement became large. It also became contested. Other communities worried about what the demand would mean for them.
+
+**SINGER:** When a door opens for one group, people who have been standing outside for generations may ask why the door was built so narrowly.
+
+**DEV:** And then there was the road in 2016.
+
+[The player approaches a protest route and a court notice. No image of the assault is shown.]
+
+**DEV:** Men were beaten in public because they were Dalit. People protested. Some refused the work and status that had been assigned to them. They marched. They spoke.
+
+**SINGER:** A body should not have to become a demonstration before people agree that it belongs to itself.
+
+**DEV:** I remember the photographs.
+
+**SINGER:** Remember the people too. The photograph is not the person.
+
+**VIRGIL:** You are listening differently now.
+
+**DEV:** I don't know what I am listening for.
+
+**SINGER:** That is not a failure.
+
+[The player reaches two electoral tally boards.]
+
+**DEV:** In 2017 the tally read ninety-nine and seventy-seven.
+
+**COURT POET:** Two numbers. Many houses.
+
+**DEV:** A close contest. People called it a warning. Others called it a recovery. Some said the province had changed its mind. Others said it had not.
+
+**SINGER:** Did every person vote for the same reason?
+
+**DEV:** No.
+
+**SINGER:** Then do not make the tally answer for them.
+
+[The player approaches the 2022 board.]
+
+**DEV:** In 2022 the numbers were one hundred and fifty-six, seventeen and five.
+
+**DEV:** A different result. A different map of representation.
+
+**SINGER:** A result can tell you who won the seats. It cannot tell you what each person feared, hoped, remembered or expected.
+
+**DEV:** People called it a final answer.
+
+**COURT POET:** A poet should distrust any sentence that calls itself final.
+
+[The player approaches a 2026 budget sheet and an industrial proposal.]
+
+**DEV:** And now, in 2026, the public reports speak of a state economy measured in tens of lakh crores. The latest budget projects another eleven per cent rise in nominal output.
+
+**SINGER:** A projection is not a harvest.
+
+**DEV:** The factories are real. The roads are real. The power lines are real.
+
+**SINGER:** So are the people who cannot tell you whether the new road brought them closer to work or farther from the field they lost.
+
+**DEV:** You make every achievement sound uncertain.
+
+**SINGER:** I make every achievement answerable.
+
+**DEV:** What would satisfy you?
+
+**SINGER:** Nothing that can be written in one number. Ask who has water. Ask who has work. Ask who can study. Ask whose complaint is heard. Ask who feels safe returning home. Ask who can disagree without becoming a stranger in their own street.
+
+**DEV:** And if the answer changes from district to district?
+
+**SINGER:** Then your answer must change too.
+
+### E. The province as memory, not verdict
+
+[The Singer rests his hand on the drum. The Court Poet stands beside the old landing. Dev looks across the tide flats.]
+
+**DEV:** I have heard people call this place a success story.
+
+**SINGER:** It has successes.
+
+**DEV:** I have heard people call it a warning.
+
+**SINGER:** It has warnings.
+
+**DEV:** I have heard people say the old wound explains everything.
+
+**SINGER:** It explains much. It does not explain every school, every factory, every protest, every election or every person who was born after it.
+
+**DEV:** I have heard people say the development explains everything.
+
+**SINGER:** It explains much. It does not make the wound disappear.
+
+**DEV:** Then what is the province?
+
+**SINGER:** A place where people have to live after the argument ends.
+
+**DEV:** And what do I owe it?
+
+**SINGER:** You are asking the wrong person for a debt.
+
+**DEV:** You are the one who asked me to speak.
+
+**SINGER:** I asked you to remember that the place is made of people. What you owe them is not mine to price.
+
+**COURT POET:** A song can travel farther than the singer. A sentence can travel farther than the writer. Both should fear the distance.
+
+**DEV:** I used to think if I could explain the place, I could protect it.
+
+**SINGER:** Did you?
+
+**DEV:** No.
+
+**SINGER:** Then begin with that.
+
+**DEV:** I don't know how to write about it without choosing a side.
+
+**SINGER:** You may have to choose what you stand against. You do not have to choose which people are allowed to matter.
+
+[The Singer plays a short instrumental phrase. No additional verse is added.]
+
+**DEV:** Will I see you again?
+
+**SINGER:** You may hear the song again. That is not the same thing.
+
+[The tide turns. The route toward Savan Dungar becomes visible.]
+
+**Progression:** Set `heard_western_province_lament`. The player may have found all, some or none of the seven memory objects. The main path continues in every case.
+
+---
+
+## PUR-02 — Savan Dungar
+
+**Level Design:** [PUR-02 — Savan Dungar](04-LEVEL-DESIGN.md#810-pur-02-savan-dungar)  
+**Location:** Savan Dungar and its seven terraces: Rudrai, Nimri Ghat, Dhuvar, Baval Dhaar, Kansari Kot, Amrai and Sanjh Dari  
+**When:** Main Purgatorio climb  
+**Cast:** Dev, Virgil, Terrace Essayist, Neral, Sovin, Manish Lodhi, Runner, Broker, Critic, other climbers  
+**Mode:** Seven short encounters integrated with traversal and physical repair  
+**State:** Record `completed_rudrai_repair`, `shared_nimri_objects`, `accepted_personal_agency` and optional terrace discoveries.
+
+### A. Rudrai — Pride
+
+[The first terrace is a steep shelf of stone. Essayists and commentators carry slabs engraved with their own celebrated sentences. A broken bridge lies ahead. One slab must be moved from a platform to a lower socket without preserving the engraved name.]
+
+**TERRACE ESSAYIST:** I used to think the weight proved the words mattered.
+
+**DEV:** And now?
+
+**TERRACE ESSAYIST:** Now I know I liked seeing my name carved larger than the person I was writing about.
+
+**DEV:** Did the words help anyone?
+
+**TERRACE ESSAYIST:** Some did. That is what made it difficult to stop.
+
+**DEV:** You could have kept writing without the name.
+
+**TERRACE ESSAYIST:** Could you?
+
+**DEV:** I thought the name made people listen.
+
+**TERRACE ESSAYIST:** It did. Then you began writing for the people who knew the name.
+
+[The player moves the stone slab into place. The engraved name faces the wall.]
+
+**TERRACE ESSAYIST:** You can put it down. The sentence will still be there.
+
+**DEV:** And if nobody remembers who wrote it?
+
+**TERRACE ESSAYIST:** Then perhaps someone else can finally read it.
+
+[If the player completes the repair without turning the inscription toward the path, set `completed_rudrai_repair`.]
+
+### B. Nimri Ghat — Envy
+
+[Two former rivals sit on opposite sides of a narrow ledge. Their eyes are covered with coarse cloth. Two objects with different faction marks lie on separate platforms. They must be carried to a shared resting place. The marks can be removed with a physical tool.]
+
+**NERAL:** I knew his arguments before I knew his face.
+
+**SOVIN:** I knew his face from the posters. I never read the arguments.
+
+**DEV:** You hated each other?
+
+**NERAL:** We needed each other to stay wrong.
+
+**SOVIN:** If he was right, I had to become someone else. I preferred him to be a monster.
+
+**DEV:** And now?
+
+**NERAL:** Now I can hear him breathing.
+
+**SOVIN:** It is irritating.
+
+**NERAL:** You used to say I was incapable of listening.
+
+**SOVIN:** You used to say I was incapable of thinking.
+
+**DEV:** Were either of you right?
+
+**NERAL:** Often enough to make it dangerous.
+
+**SOVIN:** Not often enough to make it useful.
+
+[The player removes the faction marks and places both objects in the shared socket. The bridge forms.]
+
+**DEV:** You can disagree and still share a road.
+
+**NERAL:** We can share a road because we are tired of carrying the other person's face everywhere.
+
+[If the player completes the puzzle without restoring either mark, set `shared_nimri_objects`.]
+
+### C. Dhuvar — Wrath
+
+[Thick smoke obscures the terrace. Manish Lodhi stands by a low wall. The route ahead is partially visible.]
+
+**DEV:** They built the machine to make people afraid.
+
+**MANISH:** Yes.
+
+**DEV:** They taught people who to hate.
+
+**MANISH:** Yes.
+
+**DEV:** They made the truth difficult to find.
+
+**MANISH:** Yes.
+
+**DEV:** Then what could anyone have done?
+
+**MANISH:** You have described the walls. You have not described the hands.
+
+**DEV:** The hands were trained.
+
+**MANISH:** Training is not a chain around every finger.
+
+**DEV:** You make it sound simple.
+
+**MANISH:** It is not simple. It is still a choice. A rigged room is not an empty room. Someone still decides whether to lock the door behind them.
+
+**DEV:** So everyone is responsible?
+
+**MANISH:** Everyone is responsible for what they can choose. Not everyone has the same choices. If you erase the difference, you become cruel. If you erase choice, you become comfortable.
+
+**DEV:** I told myself the larger truth mattered more.
+
+**MANISH:** That is a very large blanket. It covers a great deal.
+
+**DEV:** What if the person making the choice is afraid?
+
+**MANISH:** Then ask what they were afraid of. Ask what it would have cost them. Ask who else was in danger. Do not make the answer before you have listened.
+
+**DEV:** And if they still chose to hurt someone?
+
+**MANISH:** Then do not pretend the fear did it with their hands.
+
+[Manish points to the wall. The player must open a low ventilation panel and move through the clearing smoke.]
+
+**DEV:** You never sound angry.
+
+**MANISH:** I have been angry. It did not always make me wise.
+
+**DEV:** What did?
+
+**MANISH:** Having to live beside the people I was angry with.
+
+[If Dev acknowledges that systems shaped his choices but did not make every decision inevitable, set `accepted_personal_agency`.]
+
+### D. Baval Dhaar — Sloth
+
+[A narrow ridge follows the mountain. Runners repeatedly approach a bridge, stop, retreat and begin again. One Runner stands by a marker.]
+
+**RUNNER:** There was always another meeting. Another appeal. Another reason not to be the first name on the page.
+
+**DEV:** Were you afraid?
+
+**RUNNER:** Of course.
+
+**DEV:** Then what should you have done?
+
+**RUNNER:** I should have stopped pretending that fear was a philosophy.
+
+**DEV:** What if speaking had made it worse?
+
+**RUNNER:** It might have. Some people were right to be careful. I was careful long after the danger had changed.
+
+**DEV:** How were you supposed to know?
+
+**RUNNER:** I wasn't. That is why I should have asked someone outside my own fear.
+
+[The player opens a gate by moving a counterweight while the runners continue their loop.]
+
+**DEV:** They never cross.
+
+**VIRGIL:** They are still waiting for certainty.
+
+**DEV:** Perhaps certainty would help.
+
+**VIRGIL:** It would help many things. It is rarely available before the choice.
+
+### E. Kansari Kot — Avarice and Prodigality
+
+[The terrace is filled with containers, contract boxes and decorative gifts. Brokers and ambitious reformers lie face-down in dust. A Broker sits beside a scale whose weights never settle.]
+
+**BROKER:** I bought access. Then I bought a reputation for giving it away.
+
+**DEV:** Did it satisfy you?
+
+**BROKER:** For a while. Then the room got larger.
+
+**DEV:** What did you want?
+
+**BROKER:** To stop being afraid that I was ordinary.
+
+**DEV:** You could have given the money away.
+
+**BROKER:** I did.
+
+**DEV:** Then what was wrong?
+
+**BROKER:** I made sure everyone knew. I wanted the receipt to be larger than the gift.
+
+**DEV:** And the people who received it?
+
+**BROKER:** Some were helped. Some were made grateful. Some were photographed. I told myself the help mattered more than the arrangement.
+
+**DEV:** Did it?
+
+**BROKER:** To the person who needed it, perhaps. To me, the arrangement mattered more than I admitted.
+
+[The player redistributes weights from an overloaded chest into several smaller containers. The scale balances only when no single container holds all the weight.]
+
+**VIRGIL:** You are looking for the correct amount.
+
+**DEV:** Isn't that what a scale is for?
+
+**VIRGIL:** Sometimes it tells you that the question is too small.
+
+### F. Amrai — Gluttony
+
+[An orchard appears beyond a dry channel. Fruit hangs just beyond reach. A Critic sits under a tree with a stack of notes, each listing the faults of a different person.]
+
+**CRITIC:** I could tell you what everyone had done wrong.
+
+**DEV:** Could you tell them what they needed?
+
+**CRITIC:** I was busy being right.
+
+**DEV:** Were you?
+
+**CRITIC:** Often enough to become unbearable.
+
+**DEV:** Did you listen to anyone?
+
+**CRITIC:** I listened for the part I could correct.
+
+**DEV:** That isn't listening.
+
+**CRITIC:** I know.
+
+**DEV:** When did you stop?
+
+**CRITIC:** When the people I wrote about stopped coming to me. I told myself they were afraid of the truth. It took longer to understand that they were tired of being consumed by it.
+
+[The player observes a dry channel, follows a small water line and moves a stone gate. The irrigation route reaches the orchard. Fruit falls within reach.]
+
+**CRITIC:** You found the water.
+
+**DEV:** It was there.
+
+**CRITIC:** Most things are there before we learn to look.
+
+### G. Sanjh Dari — Borrowed Identity
+
+[A wall of fire cuts across the path. The flames do not burn the body. They consume banners, badges, printed labels and public titles carried by travellers. Dev sees fragments of words from his old essays disappear.]
+
+**DEV:** What if I come out with nothing?
+
+**VIRGIL:** You will come out with what you carried honestly.
+
+**DEV:** And if that is not enough?
+
+**VIRGIL:** Then you will know it was yours.
+
+[Dev steps toward the fire. His old public labels begin to fall away.]
+
+**DEV:** I used to know what to call myself.
+
+**VIRGIL:** You still do.
+
+**DEV:** Essayist. Dissenter. Patriot. Critic.
+
+**VIRGIL:** Those are things you did. They are not the whole person who did them.
+
+**DEV:** What am I supposed to leave here?
+
+**VIRGIL:** Whatever you cannot carry without making it someone else's burden.
+
+[Dev crosses. Virgil remains just beyond the flames.]
+
+### H. Virgil's farewell
+
+[The path opens onto a quiet summit threshold. Virgil has brought Dev as far as his sight can reach. No grand orchestral cue. The mountain wind is audible.]
+
+**DEV:** You knew where every path led.
+
+**VIRGIL:** No.
+
+**DEV:** You brought me here.
+
+**VIRGIL:** I brought you to the edge of what I can explain.
+
+**DEV:** What happens now?
+
+**VIRGIL:** Someone else will walk with you.
+
+**DEV:** Will I see you again?
+
+**VIRGIL:** You will remember the road. That is not the same thing.
+
+**DEV:** I thought you would have an answer.
+
+**VIRGIL:** I have several. They are not all useful.
+
+**DEV:** You have been with me since the forest.
+
+**VIRGIL:** I have walked beside you.
+
+**DEV:** Is that not the same?
+
+**VIRGIL:** It is close enough to hurt when it ends.
+
+[Dev looks toward the path above.]
+
+**DEV:** I don't know what I would have done without you.
+
+**VIRGIL:** You would have done something. I do not know whether it would have helped.
+
+**DEV:** You make even a goodbye sound like an argument.
+
+**VIRGIL:** It is the only form you have consistently listened to.
+
+[For the first time, Virgil allows a small smile.]
+
+**DEV:** Thank you.
+
+**VIRGIL:** Do not make me responsible for what you do next.
+
+**DEV:** I won't.
+
+**VIRGIL:** You say that now.
+
+[Virgil steps back. He does not vanish. Dev walks up the final slope alone.]
+
+**Progression:** Set `virgil_departed`. Trigger PUR-03 at the garden threshold.
+
+---
+
+## PUR-03 — Vasantara
+
+**Level Design:** [PUR-03 — Vasantara](04-LEVEL-DESIGN.md#811-pur-03-vasantara)  
+**Location:** Vasantara, Nirjari and Smarai  
+**When:** Summit of Savan Dungar  
+**Cast:** Dev, Beatrice (player-customisable), Gayatri as a memory echo  
+**Mode:** Quiet exploration, guide customisation, stream choice and memory sequence  
+**State:** Record `chose_nirjari`, `chose_smarai`, `chose_both_memories` as applicable. No choice erases accountability.
+
+### A. Beatrice at the garden threshold
+
+[Vasantara is a wind-swept courtyard, neither a palace nor a reward chamber. Water moves across stone channels. Beatrice stands at the far edge of the garden.]
+
+**BEATRICE:** You expected a gate.
+
+**DEV:** I expected a verdict.
+
+**BEATRICE:** You have spent a long time asking for one.
+
+**DEV:** Is this the end?
+
+**BEATRICE:** It is the end of this climb.
+
+**DEV:** Where is Virgil?
+
+**BEATRICE:** Where his road ends.
+
+**DEV:** Is he gone?
+
+**BEATRICE:** He has not failed you. A guide can only take you as far as the guide's sight reaches.
+
+**DEV:** And yours?
+
+**BEATRICE:** We will find out.
+
+[The player customises Beatrice by selecting a photograph, cropping the portrait surface and choosing a displayed name. The image remains local and cosmetic.]
+
+**BEATRICE:** You have chosen a face.
+
+**DEV:** I thought it would make this easier.
+
+**BEATRICE:** Does it?
+
+**DEV:** Not particularly.
+
+**BEATRICE:** Then it has not made anything worse.
+
+### B. The two streams
+
+[The player approaches Nirjari. The water is clear and slow. It catches the light but does not reflect the player's face.]
+
+**DEV:** Is this the river that makes you forget?
+
+**BEATRICE:** It softens the grip of the worst memory.
+
+**DEV:** Does it remove the event?
+
+**BEATRICE:** No.
+
+**DEV:** Does it make the person I hurt less hurt?
+
+**BEATRICE:** No.
+
+**DEV:** Then what does it do?
+
+**BEATRICE:** It lets memory become something you can carry without pressing it against the wound every moment.
+
+[The player approaches Smarai. This water is clear and bright, moving over small stones.]
+
+**DEV:** And this one?
+
+**BEATRICE:** It restores the memory of good actions.
+
+**DEV:** So one erases the bad and the other adds the good.
+
+**BEATRICE:** You are still trying to balance a ledger.
+
+**DEV:** How else do you judge a life?
+
+**BEATRICE:** Carefully. And with less confidence than you want.
+
+**DEV:** If I remember the good, does it balance the bad?
+
+**BEATRICE:** No. A good action is not a payment. A bad action is not the whole of a person.
+
+**DEV:** Then why remember either?
+
+**BEATRICE:** Because you have been living as though the worst thing you did were the only thing that ever happened.
+
+[Player choice: drink from Nirjari, Smarai or both. The sequence is quiet, with no score change.]
+
+If the player drinks from Nirjari:
+
+**DEV:** I don't want to forget what happened.
+
+**BEATRICE:** Then don't. Forgetting the grip is not the same as erasing the fact.
+
+If the player drinks from Smarai:
+
+**DEV:** I have been afraid that remembering anything good would make me dishonest.
+
+**BEATRICE:** It would be dishonest only if you used it to hide what happened.
+
+If the player drinks from both:
+
+**DEV:** I thought remembering one would betray the other.
+
+**BEATRICE:** Memory is not a courtroom. It can hold more than one truth.
+
+[Record the selected stream flags. The player may revisit the channels, but no further dialogue is required.]
+
+### C. Gayatri's memory
+
+[In a sheltered part of the garden, a brief image of Gayatri appears. It is a memory, not a second physical meeting. She is arranging books in the reading room.]
+
+**GAYATRI — MEMORY:** You used to leave the hard books open on the table.
+
+**DEV:** I thought someone might pick them up.
+
+**GAYATRI — MEMORY:** Someone did. Then they had to move your cup before they could read.
+
+**DEV:** I was going to put it away.
+
+**GAYATRI — MEMORY:** You were going to do many things.
+
+[The memory fades. Beatrice has not been watching Dev's private memory.]
+
+**DEV:** I thought I would find her here.
+
+**BEATRICE:** You found a memory of her.
+
+**DEV:** Is that supposed to be enough?
+
+**BEATRICE:** It is what happened.
+
+**DEV:** I am still going to see her?
+
+**BEATRICE:** That is the road you have chosen.
+
+**DEV:** And if I am not allowed to stay?
+
+**BEATRICE:** You have arrived at a place where you are still asking for a verdict.
+
+**DEV:** You keep saying that.
+
+**BEATRICE:** You keep asking for one.
+
+[The upper path opens. Beatrice waits until Dev begins walking, then follows.]
+
+**Progression:** Set the stream-selection flags. Transition to Taraval.
+
+---
+
+**End of Screenplay Chunk 3.**
