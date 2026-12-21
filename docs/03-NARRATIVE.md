@@ -389,6 +389,8 @@ The Feast of Crumbs is a freezing rain of soot and wet paper. Above, bloated fig
 
 Edda Sen stands near the end of the queue, holding a ration bag. The player may inspect the insignia and the small tear in the bag's seam.
 
+**Continuity note:** Edda's appearance in the Feast is a remembered echo of a living-world moment staged by the realm, not a declaration that ration recipients are literally condemned to Circle 3. The player is encountering the public category and the human life hidden inside it. Her later appearance in Jupiter is her soul, encountered without the label Ilan once placed on her.
+
 **ILAN:** You waited here.
 
 **EDDA:** So did everyone else.
