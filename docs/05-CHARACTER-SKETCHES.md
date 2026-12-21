@@ -320,13 +320,13 @@ Giridhar is lean, angular and visibly tired. His clothing is scholarly rather th
 
 ### 7.2 Personality
 
-Giridhar is intelligent, combative, proud and sometimes unfair. He has a long history of public argument. He is frightened for his son his son and angry that strangers have learned to discuss his family as an abstract case.
+Giridhar is intelligent, combative, proud and sometimes unfair. He has a long history of public argument. He is frightened for his son and angry that strangers have learned to discuss his family as an abstract case.
 
 He is not a flawless dissident. He has mocked people, overestimated his own judgement and sometimes valued winning a public argument too much. This does not make Dev's treatment of him acceptable.
 
 ### 7.3 Relationship with Dev
 
-They were intellectual rivals. Dev considered Giridhar a stubborn defender of a compromised historical tradition. Giridhar considered Dev a gifted writer who had become intoxicated with the certainty of his own side.
+They were once close intellectual companions. They exchanged drafts, argued about poetry and history, and trusted one another enough to speak without performance. Their friendship fractured as their political and intellectual positions hardened into public rivalry. Dev came to see Giridhar as a stubborn defender of a compromised historical tradition. Giridhar came to see Dev as a gifted writer intoxicated with the certainty of his own side.
 
 Dev's article helped make the detention of Giridhar's son seem justified. Giridhar does not know whether his son is alive. He does not promise forgiveness.
 
@@ -393,21 +393,21 @@ When Dev sees Piuba among the Unlikely Just, she should not celebrate being prov
 
 ### 9.1 Appearance
 
-Manish has a small, steady silhouette. She wears a plain coat and practical shoes. Her hair is silver and tied back. Her design should feel modest and clear, not mystical. In Mars her appearance is brighter but recognisably the same person.
+Manish has a small, steady silhouette. He wears a plain coat and practical shoes. His hair is silver and kept neatly back. His design should feel modest and clear, not mystical. In Mars his appearance is brighter but recognisably the same person.
 
 ### 9.2 Personality
 
-Manish is gentle without being indulgent. She listens before speaking. She understands institutional pressure and has no patience for simplistic claims that everyone could have done the same thing.
+Manish is gentle without being indulgent. He listens before speaking. He understands institutional pressure and has no patience for simplistic claims that everyone could have done the same thing.
 
-Her most important distinction is that unequal circumstances do not erase individual agency. People have different choices, different risks and different responsibilities.
+His most important distinction is that unequal circumstances do not erase individual agency. People have different choices, different risks and different responsibilities.
 
 ### 9.3 History
 
-Manish spent decades helping neighbours settle disputes and organise practical support without seeking public recognition. She witnessed political intimidation, but also witnessed people helping one another in small ways that were not reported. She refused the temptation to treat the existence of a system as proof that every person inside it had no choice.
+Manish spent decades helping neighbours settle disputes and organise practical support without seeking public recognition. He witnessed political intimidation, but also witnessed people helping one another in small ways that were not reported. He refused the temptation to treat the existence of a system as proof that every person inside it had no choice.
 
 ### 9.4 Voice
 
-Measured, warm, concrete. She uses ordinary examples rather than abstract doctrine.
+Measured, warm, concrete. He uses ordinary examples rather than abstract doctrine.
 
 Signature lines:
 - "You have described the walls. You have not described the hands."
@@ -417,7 +417,7 @@ Signature lines:
 
 ### 9.5 Return in Mars
 
-Manish's return should be understated. She has completed her ascent, not become a different being. The continuity tells the player that effort and change can proceed beyond the protagonist's field of view.
+Manish's return should be understated. He has completed his ascent, not become a different being. The continuity tells the player that effort and change can proceed beyond the protagonist's field of view.
 
 # 10. Mahant Bhanudaas
 ## The sacred broker
@@ -430,7 +430,7 @@ Manish's return should be understated. She has completed her ascent, not become 
 
 Mahant Bhanudaas is a powerful, carefully presented religious authority in the fictional Sunken Republic. His silhouette is dignified and recognisable: layered ceremonial clothing, a distinctive head covering and a deliberate, controlled posture. His design must not imitate a real religious leader or a recognisable contemporary public figure. His visual authority comes from costume, staging, ritual objects and the way others make room for him.
 
-### 10.2 Personality
+### 11.2 Personality
 
 Bhanudaas is calm, courteous, politically fluent and used to being obeyed. He is capable of sincere attachment to the institution he leads. He believes that spiritual institutions must survive within the world as it exists, and he has persuaded himself that trading appointments, blessings and ceremonial legitimacy for protection is a regrettable necessity.
 
@@ -479,13 +479,13 @@ Bhanudaas must remain a fictional individual, not a one-to-one portrait of a liv
 **Narrative appearances:** Ten Trenches of the Machine; Frozen Lake  
 **Narrative function:** Bureaucratic language as an instrument that hides agency and converts harm into procedure.
 
-### 10.1 Sound and presentation
+### 11.1 Sound and presentation
 
 The Registrar should be calm, mid-register, polished and perfectly intelligible. No monster distortion, demonic growl or obvious villain effect. The horror comes from how ordinary and helpful the voice sounds.
 
 The voice may be performed by one actor and processed lightly. Repetition should be exact enough to suggest an institutional template.
 
-### 10.2 Personality
+### 11.2 Personality
 
 The Registrar is not a person with a hidden tragic biography. It is an institutional persona. It speaks in completed procedures, passive constructions and self-referential definitions.
 
@@ -496,7 +496,7 @@ It never says "I want power". It says:
 - "The matter is outside the scope of this review."
 - "The authority responsible for determining relevance has not found the material relevant."
 
-### 10.3 Writing rules
+### 11.3 Writing rules
 
 - Never shout.
 - Never openly threaten.
@@ -505,7 +505,7 @@ It never says "I want power". It says:
 - Avoid comic bureaucrat parody.
 - Make every sentence sound like it could appear on a real form.
 
-### 10.4 The Frozen Lake
+### 11.4 The Frozen Lake
 
 At the centre of the Frozen Lake, the Registrar's voice seems to come from beneath the ice. Its language is reduced to short statements. The mirror-statue does not need a face or a personal name. The Registrar is the voice of the procedure that keeps the lake frozen.
 
