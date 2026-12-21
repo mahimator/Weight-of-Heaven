@@ -172,7 +172,7 @@ Allow dialogue to breathe. Do not cut away from the emotional centre of a scene 
 **When:** First playable chapter after the prologue  
 **Cast:** Dev, Virgil (player-customisable), Banner-Chaser, Ferryman, the Weaver  
 **Mode:** Gameplay traversal with several short conversations  
-**State:** Set `guide_lower_customised`; set `refused_crowd_dehumanisation` if the player takes the optional action at Saankri Pol.
+**State:** Persist the selected lower-guide portrait and display name as cosmetic settings. Set `refused_crowd_dehumanisation` only if the player takes the optional action at Saankri Pol.
 
 ### A. The guide in Kajalvan
 
