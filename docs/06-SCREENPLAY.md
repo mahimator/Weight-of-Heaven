@@ -2,8 +2,8 @@
 ## Screenplay: Dialogue, Performance and Scene Timing
 
 **Document:** WH-SC-001  
-**Version:** 1.0  
-**Status:** Screenplay in staged production draft  
+**Version:** 1.1  
+**Status:** Complete first story draft; dialogue and poetry require creator and language review  
 **Companion documents:** [Narrative Bible](03-NARRATIVE.md) · [Level Design](04-LEVEL-DESIGN.md) · [Character Sketches](05-CHARACTER-SKETCHES.md) · [Historical Reference Register](07-HISTORICAL-REFERENCE-REGISTER.md)
 
 > This is the dialogue source of truth. Every spoken line, optional branch, lyric, public-address fragment, recorded statement, non-verbal vocal cue and cinematic speech belongs here. Character Sketches contain no dialogue samples. Level Design specifies where each scene happens and links back to this document.
@@ -3395,7 +3395,7 @@ If the player drinks from both:
 
 [The ending branches only after the kiss ends.]
 
-### C. END-FALL — The Fall
+## END-FALL — The Fall
 
 **Level Design:** [END-FALL — The Fall](04-LEVEL-DESIGN.md#814-par-03-antar-pol-and-anant-aangan)  
 **Trigger:** Default and more likely ending, or rare-ending requirements not met  
@@ -3413,7 +3413,7 @@ If the player drinks from both:
 
 [Do not show a verdict, judge, gate, sin count or explanatory voice. Do not clarify whether the fall is cosmic judgement, self-rejection or something else.]
 
-### D. END-EMBRACE — The Embrace
+## END-EMBRACE — The Embrace
 
 **Level Design:** [END-EMBRACE — The Embrace](04-LEVEL-DESIGN.md#814-par-03-antar-pol-and-anant-aangan)  
 **Trigger:** Difficult ending available only when accountability and repair conditions are met and Dev accepts Gayatri's hand  
