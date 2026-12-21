@@ -2,8 +2,8 @@
 ## Screenplay: Dialogue, Performance and Scene Timing
 
 **Document:** WH-SC-001  
-**Version:** 1.1  
-**Status:** Complete first story draft; dialogue and poetry require creator and language review  
+**Version:** 1.2  
+**Status:** Expanded scene-by-scene draft; 61 dramatic scenes; dialogue and poetry require creator and language review  
 **Companion documents:** [Narrative Bible](03-NARRATIVE.md) · [Level Design](04-LEVEL-DESIGN.md) · [Character Sketches](05-CHARACTER-SKETCHES.md) · [Historical Reference Register](07-HISTORICAL-REFERENCE-REGISTER.md)
 
 > This is the dialogue source of truth. Every spoken line, optional branch, lyric, public-address fragment, recorded statement, non-verbal vocal cue and cinematic speech belongs here. Character Sketches contain no dialogue samples. Level Design specifies where each scene happens and links back to this document.
@@ -53,6 +53,10 @@ Allow dialogue to breathe. Do not cut away from the emotional centre of a scene 
 **Mode:** Playable intimate conversation with a short authored final camera move  
 **State:** Establish `prologue_gayatris_offer`, `dev_refused_company`, and the selected optional memory inspection. No ending condition is decided here.
 
+### PRO-01-S01 — Arrival and recognition
+
+**Scene ID:** `PRO-01-S01` · **Target time:** 6 minutes · **Level Design:** [The Last Room](04-LEVEL-DESIGN.md#81-pro-01-the-last-room)
+
 [The room is warm but not idealised. A fan turns slowly. A book lies open with a page folded over. There is a repaired cup on the table. Gayatri stands by the window. Dev enters. She does not rush toward him.]
 
 **GAYATRI:** You took your time.
@@ -92,6 +96,10 @@ Allow dialogue to breathe. Do not cut away from the emotional centre of a scene 
 **DEV:** I don't know what to do with that.
 
 **GAYATRI:** You don't have to do anything with it. You can let it be true.
+
+### PRO-01-S02 — The offer and refusal
+
+**Scene ID:** `PRO-01-S02` · **Target time:** 12 minutes · **Level Design:** [The Last Room](04-LEVEL-DESIGN.md#81-pro-01-the-last-room)
 
 **DEV:** You're there. I'm here. I don't know where I'll end up.
 
@@ -174,7 +182,10 @@ Allow dialogue to breathe. Do not cut away from the emotional centre of a scene 
 **Mode:** Gameplay traversal with several short conversations  
 **State:** Persist the selected lower-guide portrait and display name as cosmetic settings. Set `refused_crowd_dehumanisation` only if the player takes the optional action at Saankri Pol.
 
-### A. The guide in Kajalvan
+### INF-01-S01 — The guide in Kajalvan
+
+**Scene ID:** `INF-01-S01` · **Target time:** 4 minutes · **Level Design:** [INF-01 sequence](04-LEVEL-DESIGN.md#82-inf-01-kajalvan-saankri-pol-and-nirvar-aangan)
+
 
 [Dev wakes on damp ground. Trees are made from cables, bent signposts and dead branches. A bright hill can be seen beyond the canopy. Three silhouettes move between the trunks. They do not attack. Each time Dev approaches, the path seems to fold away from him.]
 
@@ -220,7 +231,10 @@ Allow dialogue to breathe. Do not cut away from the emotional centre of a scene 
 
 [Customisation ends. The guide's selected display name replaces VIRGIL in subtitle UI.]
 
-### B. The three shapes
+### INF-01-S02 — The three shapes
+
+**Scene ID:** `INF-01-S02` · **Target time:** 4 minutes · **Level Design:** [INF-01 sequence](04-LEVEL-DESIGN.md#82-inf-01-kajalvan-saankri-pol-and-nirvar-aangan)
+
 
 [The travellers move toward the visible hill. The three silhouettes block the route: appetite, force and consuming fear. They remain symbolic and do not become boss fights.]
 
@@ -252,7 +266,10 @@ Allow dialogue to breathe. Do not cut away from the emotional centre of a scene 
 
 [The player finds a physical signpost and rotates it to reveal a worn directional mark. The route opens.]
 
-### C. Saankri Pol and the Banner-Chasers
+### INF-01-S03 — Saankri Pol and the Banner-Chasers
+
+**Scene ID:** `INF-01-S03` · **Target time:** 4 minutes · **Level Design:** [INF-01 sequence](04-LEVEL-DESIGN.md#82-inf-01-kajalvan-saankri-pol-and-nirvar-aangan)
+
 
 [The forest opens into Saankri Pol, an endless tiled lobby. Pale figures chase a blank luminous banner. Brass flies sting their hands and faces. The banner never comes close enough to be held.]
 
@@ -298,7 +315,10 @@ Allow dialogue to breathe. Do not cut away from the emotional centre of a scene 
 
 [If the player performs the optional action, set `refused_crowd_dehumanisation`. No praise or moral notification.]
 
-### D. Aakhri Deorhi and the Ferryman
+### INF-01-S04 — Aakhri Deorhi and the Ferryman
+
+**Scene ID:** `INF-01-S04` · **Target time:** 4 minutes · **Level Design:** [INF-01 sequence](04-LEVEL-DESIGN.md#82-inf-01-kajalvan-saankri-pol-and-nirvar-aangan)
+
 
 [The gate stands ahead. Its inscription is in the Avartan formal register.]
 
@@ -334,7 +354,10 @@ Allow dialogue to breathe. Do not cut away from the emotional centre of a scene 
 
 [The water moves without sound. A narrow craft appears. The crossing is playable as a short traversal sequence. The Ferryman does not become a combat encounter.]
 
-### E. Nirvar Aangan and the Weaver
+### INF-01-S05 — Nirvar Aangan and the Weaver
+
+**Scene ID:** `INF-01-S05` · **Target time:** 4 minutes · **Level Design:** [INF-01 sequence](04-LEVEL-DESIGN.md#82-inf-01-kajalvan-saankri-pol-and-nirvar-aangan)
+
 
 [The far bank opens into a twilight courtyard-library. Teachers, dissenters and quiet elders sit among unread books. A man works at a loom in one of the alcoves. He does not look up immediately.]
 
@@ -429,7 +452,10 @@ Allow dialogue to breathe. Do not cut away from the emotional centre of a scene 
 **Mode:** Wind traversal, optional short couple encounter and main Piuba conversation  
 **State:** Optional `helped_piuba`; optional `refused_crowd_dehumanisation`.
 
-### A. The Wind of Spectacle
+### INF-02-S01 — The Wind of Spectacle
+
+**Scene ID:** `INF-02-S01` · **Target time:** 6 minutes · **Level Design:** [INF-02 sequence](04-LEVEL-DESIGN.md#83-inf-02-rangmahal-and-chulha-bazaar)
+
 
 [Rangmahal is filled with posters, glowing portraits, stadium noise and shifting crowd chants. Figures are swept in circles around enormous screens. The wind strengthens when the player looks directly at the central portrait.]
 
@@ -459,7 +485,10 @@ Allow dialogue to breathe. Do not cut away from the emotional centre of a scene 
 
 [The player crosses by observing the wind pattern and sheltering behind large poster frames. If the player stops to watch the crowd, audio layers become clearer but no route is blocked.]
 
-### B. The Lovers of Rangmahal
+### INF-02-S02 — The Lovers of Rangmahal
+
+**Scene ID:** `INF-02-S02` · **Target time:** 5 minutes · **Level Design:** [INF-02 sequence](04-LEVEL-DESIGN.md#83-inf-02-rangmahal-and-chulha-bazaar)
+
 
 [Two figures stand in a sheltered alcove, separated by a screen showing a romantic story. They speak to one another without looking directly at Dev.]
 
@@ -495,7 +524,10 @@ Allow dialogue to breathe. Do not cut away from the emotional centre of a scene 
 
 [The pair turn back toward each other. Their story is fictional and is not intended as a direct reference to a real couple.]
 
-### C. Chulha Bazaar and Piuba
+### INF-02-S03 — Chulha Bazaar and Piuba
+
+**Scene ID:** `INF-02-S03` · **Target time:** 9 minutes · **Level Design:** [INF-02 sequence](04-LEVEL-DESIGN.md#83-inf-02-rangmahal-and-chulha-bazaar)
+
 
 [The storm changes. Soot and wet paper fall like freezing rain. Above, figures fight over gold plates. Below, families wait for identical white ration bags stamped with the smiling insignia of the Riti. The food is real. The weather is real. Piuba stands near the end of the queue.]
 
@@ -610,7 +642,10 @@ Allow dialogue to breathe. Do not cut away from the emotional centre of a scene 
 **Mode:** Physical counterweight puzzle, followed by traversal and an optional listening alcove  
 **State:** The player's choice to stop and listen may set `refused_crowd_dehumanisation` if not already set.
 
-### A. The Twin Wheels
+### INF-03-S01 — The Twin Wheels
+
+**Scene ID:** `INF-03-S01` · **Target time:** 8 minutes · **Level Design:** [INF-03 sequence](04-LEVEL-DESIGN.md#84-inf-03-lohar-maidan-and-kansar-nala)
+
 
 [Two enormous merchant-princes push containers shaped like ports, towers, power stations and grids across an oil-slicked plain. Clerks shovel blank promissory slips into a furnace. The player manipulates freight locks and counterweights to create a route.]
 
@@ -650,7 +685,10 @@ Allow dialogue to breathe. Do not cut away from the emotional centre of a scene 
 
 [The player releases a counterweight and opens a narrow route. The merchant-princes continue pushing after Dev has passed.]
 
-### B. Kansar Nala
+### INF-03-S02 — Kansar Nala
+
+**Scene ID:** `INF-03-S02` · **Target time:** 7 minutes · **Level Design:** [INF-03 sequence](04-LEVEL-DESIGN.md#84-inf-03-lohar-maidan-and-kansar-nala)
+
 
 [Kansar Nala runs beneath a rusted bridge. The wrathful scream into glowing handheld mirrors, repeating accusations and slogans. Beneath the surface, the sullen gurgle in silence.]
 
@@ -722,7 +760,10 @@ Allow dialogue to breathe. Do not cut away from the emotional centre of a scene 
 **Mode:** Playable conversation in a contained chamber, optional questions and dossier inspection  
 **State:** Record `giridhar_confrontation_seen`; classify response as `acknowledged`, `deflected` or `defensive`. No response grants forgiveness or reveals the son's location.
 
-### A. Arrival at the Lower Citadel
+### INF-04-S01 — Arrival at the Lower Citadel
+
+**Scene ID:** `INF-04-S01` · **Target time:** 2 minutes · **Level Design:** [INF-04 sequence](04-LEVEL-DESIGN.md#85-inf-04-rakhkot-ke-garbh)
+
 
 [The passage narrows. The sound of the canal disappears. A wall of iron gates opens into Rakhkot. Beyond it, the stone vaults glow from within. There are no flames on the floor. The fire sits inside the tombs, as though each chamber has swallowed a furnace.]
 
@@ -742,7 +783,10 @@ Allow dialogue to breathe. Do not cut away from the emotional centre of a scene 
 
 **DEV:** Giridhar.
 
-### B. Main confrontation
+### INF-04-S02 — Main confrontation
+
+**Scene ID:** `INF-04-S02` · **Target time:** 7 minutes · **Level Design:** [INF-04 sequence](04-LEVEL-DESIGN.md#85-inf-04-rakhkot-ke-garbh)
+
 
 [Giridhar stands beside a stone shelf. A folded paper rests in his hand. He does not approach Dev.]
 
@@ -816,7 +860,10 @@ Allow dialogue to breathe. Do not cut away from the emotional centre of a scene 
 
 [The player may choose a response.]
 
-### C. Optional questions
+### INF-04-S03 — Optional questions
+
+**Scene ID:** `INF-04-S03` · **Target time:** 4 minutes · **Level Design:** [INF-04 sequence](04-LEVEL-DESIGN.md#85-inf-04-rakhkot-ke-garbh)
+
 
 **PLAYER OPTION — "Do you know where your son is?"**
 
@@ -858,7 +905,10 @@ Allow dialogue to breathe. Do not cut away from the emotional centre of a scene 
 
 [Return to the main conversation.]
 
-### D. Exit
+### INF-04-S04 — Exit
+
+**Scene ID:** `INF-04-S04` · **Target time:** 2 minutes · **Level Design:** [INF-04 sequence](04-LEVEL-DESIGN.md#85-inf-04-rakhkot-ke-garbh)
+
 
 [The player may inspect the folded page on the stone shelf. It is a fragment of the original correspondence between Dev and Giridhar, from before their public rivalry.]
 
@@ -901,7 +951,10 @@ Allow dialogue to breathe. Do not cut away from the emotional centre of a scene 
 **Mode:** One short threat crossing, one physical evidence interaction and a long mentor confrontation  
 **State:** Record `clerk_record_restored`, `brijeshwar_confrontation_seen` and whether Dev acknowledged his own role.
 
-### A. Lohit Ghat
+### INF-05-S01 — Lohit Ghat
+
+**Scene ID:** `INF-05-S01` · **Target time:** 6 minutes · **Level Design:** [INF-05 sequence](04-LEVEL-DESIGN.md#86-inf-05-tridhar-ghati)
+
 
 [Lohit Ghat is a river of boiling red water. Rakhwal enforcers patrol the banks in matching sashes. Above them, magistrates watch from balconies. None moves to intervene.]
 
@@ -943,7 +996,10 @@ Allow dialogue to breathe. Do not cut away from the emotional centre of a scene 
 
 **VIRGIL:** He thinks the people he protected are the only ones who count.
 
-### B. Kantar Van
+### INF-05-S02 — Kantar Van
+
+**Scene ID:** `INF-05-S02` · **Target time:** 4 minutes · **Level Design:** [INF-05 sequence](04-LEVEL-DESIGN.md#86-inf-05-tridhar-ghati)
+
 
 [The forest is made of knotted, bleeding trunks. Papers have been pulled from the branches by flying shadows. A Wounded Clerk is caught against one tree, his hand still holding a broken seal.]
 
@@ -973,7 +1029,10 @@ Allow dialogue to breathe. Do not cut away from the emotional centre of a scene 
 
 [If the player restores the paper, set `clerk_record_restored`. The clerk does not praise Dev.]
 
-### C. Rakhpaat and Brijeshwar Lahiri
+### INF-05-S03 — Rakhpaat and Brijeshwar Lahiri
+
+**Scene ID:** `INF-05-S03` · **Target time:** 8 minutes · **Level Design:** [INF-05 sequence](04-LEVEL-DESIGN.md#86-inf-05-tridhar-ghati)
+
 
 [Rakhpaat opens into a broad plain under falling ash. Brijeshwar stands near a broken marker. His posture remains composed, although he seems physically tired. Dev recognises him before Virgil speaks.]
 
@@ -1126,7 +1185,10 @@ Allow dialogue to breathe. Do not cut away from the emotional centre of a scene 
 **Mode:** Connected exploration, investigation, record-routing puzzle and optional archive encounters  
 **State:** Set `opened_unredacted_archive`, `took_page_privately` or `destroyed_archive`; record optional encounters and discoveries.
 
-### A. Entering the machine
+### INF-06-S01 — Entering the machine
+
+**Scene ID:** `INF-06-S01` · **Target time:** 2 minutes · **Level Design:** [INF-06 sequence](04-LEVEL-DESIGN.md#87-inf-06-bhitar-kot)
+
 
 [Bhitar Kot is a subterranean city of offices, studios, tribunals, studios and administrative corridors. Every space appears to lead to another office that claims not to control the previous one.]
 
@@ -1164,7 +1226,10 @@ Allow dialogue to breathe. Do not cut away from the emotional centre of a scene 
 
 **VIRGIL:** We have arrived.
 
-### B. Rangrez Chowk
+### INF-06-S02 — Rangrez Chowk
+
+**Scene ID:** `INF-06-S02` · **Target time:** 2 minutes · **Level Design:** [INF-06 sequence](04-LEVEL-DESIGN.md#87-inf-06-bhitar-kot)
+
 
 [At Rangrez Chowk, pitchmen sell outrage and praise according to the current buyer. The player may inspect a series of rotating display boards. Praise and condemnation use the same phrases with different names inserted.]
 
@@ -1182,7 +1247,10 @@ Allow dialogue to breathe. Do not cut away from the emotional centre of a scene 
 
 [The player may collect one discarded sheet. It contains no mandatory clue.]
 
-### C. Bhadra Kothi and Mahant Bhanudaas
+### INF-06-S03 — Bhadra Kothi and Mahant Bhanudaas
+
+**Scene ID:** `INF-06-S03` · **Target time:** 4 minutes · **Level Design:** [INF-06 sequence](04-LEVEL-DESIGN.md#87-inf-06-bhitar-kot)
+
 
 [Bhadra Kothi is lined with inverted stone shafts. Ceremonial seals hang above appointment ledgers and contract registers. Mahant Bhanudaas stands beside a table, his robes immaculate and his books of account carefully closed.]
 
@@ -1262,7 +1330,10 @@ Allow dialogue to breathe. Do not cut away from the emotional centre of a scene 
 
 [Return to exploration.]
 
-### D. Ravayat Daptar and the backward record
+### INF-06-S04 — Ravayat Daptar and the backward record
+
+**Scene ID:** `INF-06-S04` · **Target time:** 3 minutes · **Level Design:** [INF-06 sequence](04-LEVEL-DESIGN.md#87-inf-06-bhitar-kot)
+
 
 [The records in Ravayat Daptar are physically written from right to left, then reversed again in the archive machinery. The player rotates a reading frame to align dates and entries.]
 
@@ -1282,7 +1353,10 @@ Allow dialogue to breathe. Do not cut away from the emotional centre of a scene 
 
 [The player aligns the records. A reference to the first public archive of Dev's dossier appears.]
 
-### E. Kalbeli Kacheri and Manak Mahal
+### INF-06-S05 — Kalbeli Kacheri and Manak Mahal
+
+**Scene ID:** `INF-06-S05` · **Target time:** 3 minutes · **Level Design:** [INF-06 sequence](04-LEVEL-DESIGN.md#87-inf-06-bhitar-kot)
+
 
 [Kalbeli Kacheri is a black-tar tribunal. Frozen account books and sealed hearing notices are embedded in the tar. Manak Mahal contains magistrates in gilded robes lined with lead. Each holds a sealed envelope.]
 
@@ -1312,7 +1386,10 @@ Allow dialogue to breathe. Do not cut away from the emotional centre of a scene 
 
 [The player places a counterweight on the tribunal mechanism to release a sealed register. This is a physical interaction, not a dialogue riddle.]
 
-### F. Dohra Bhandar, Vag Dalan and Janjal Gali
+### INF-06-S06 — Dohra Bhandar, Vag Dalan and Janjal Gali
+
+**Scene ID:** `INF-06-S06` · **Target time:** 3 minutes · **Level Design:** [INF-06 sequence](04-LEVEL-DESIGN.md#87-inf-06-bhitar-kot)
+
 
 [At Dohra Bhandar, brokers exchange identities between shell-house ledgers. At Vag Dalan, strategists speak in persuasive flames. At Janjal Gali, rumour-makers carry their own severed slogans as lanterns.]
 
@@ -1332,7 +1409,10 @@ Allow dialogue to breathe. Do not cut away from the emotional centre of a scene 
 
 [The flame flares. The player moves onward.]
 
-### G. The Woman with the Petition
+### INF-06-S07 — The Woman with the Petition
+
+**Scene ID:** `INF-06-S07` · **Target time:** 5 minutes · **Level Design:** [INF-06 sequence](04-LEVEL-DESIGN.md#87-inf-06-bhitar-kot)
+
 
 [A narrow archive chamber is lined with petitions, address changes, relief registers, hearing notices and copies of public statements. A woman sits beside a bundle of letters tied with cloth. Her identity is fictional and composite. She is not a puzzle-giver.]
 
@@ -1386,7 +1466,10 @@ Allow dialogue to breathe. Do not cut away from the emotional centre of a scene 
 
 [Return to exploration. Do not set a generic compassion point. The player has heard the testimony.]
 
-### H. The Young Convenor and the Lawyer from the Cattle Road
+### INF-06-S08 — The Young Convenor and the Lawyer from the Cattle Road
+
+**Scene ID:** `INF-06-S08` · **Target time:** 4 minutes · **Level Design:** [INF-06 sequence](04-LEVEL-DESIGN.md#87-inf-06-bhitar-kot)
+
 
 [The next archive wall is made of protest notices, folded cloth banners, a reservation memorandum, photographs of a large youth gathering and a later protest march. Two fictional people appear as recorded witnesses. They are composites, not the real public figures who inspired the references.]
 
@@ -1430,7 +1513,10 @@ Allow dialogue to breathe. Do not cut away from the emotional centre of a scene 
 
 [The player may inspect both records. No dialogue is attributed to any real activist, organiser or survivor.]
 
-### I. Sanad Kothi and the missing page
+### INF-06-S09 — Sanad Kothi and the missing page
+
+**Scene ID:** `INF-06-S09` · **Target time:** 3 minutes · **Level Design:** [INF-06 sequence](04-LEVEL-DESIGN.md#87-inf-06-bhitar-kot)
+
 
 [Sanad Kothi is bright, sterile and almost silent. Every uncomfortable fact is stamped COUNTERFEIT and sent toward an incinerator. A copy of Dev's dossier sits on a table. The third page is missing.]
 
@@ -1476,7 +1562,10 @@ Allow dialogue to breathe. Do not cut away from the emotional centre of a scene 
 
 **FORMER RECORDS ASSISTANT — WRITTEN NOTE:** "The first copy was incomplete. The second was marked complete. The third was the only one anyone was allowed to see."
 
-### J. Janmela Chowk and the public tally wall
+### INF-06-S10 — Janmela Chowk and the public tally wall
+
+**Scene ID:** `INF-06-S10` · **Target time:** 2 minutes · **Level Design:** [INF-06 sequence](04-LEVEL-DESIGN.md#87-inf-06-bhitar-kot)
+
 
 [Janmela Chowk is an echoing ceremonial voting hall. The result is written on the wall before the doors open. A recorded blessing by Mahant Bhanudaas plays above the hall. The player may inspect dated election boards.]
 
@@ -1540,7 +1629,10 @@ Allow dialogue to breathe. Do not cut away from the emotional centre of a scene 
 
 [The recording cuts out. No additional speech is added.]
 
-### K. The archive choice
+### INF-06-S11 — The archive choice
+
+**Scene ID:** `INF-06-S11` · **Target time:** 1 minutes · **Level Design:** [INF-06 sequence](04-LEVEL-DESIGN.md#87-inf-06-bhitar-kot)
+
 
 [The player stands before three physical controls. One opens the complete archive to all waiting figures. One allows the page to be taken privately. One destroys the file.]
 
@@ -1585,7 +1677,10 @@ Allow dialogue to breathe. Do not cut away from the emotional centre of a scene 
 **Mode:** Quiet traversal and physical carry-object sequence  
 **State:** Set `carried_the_record` if the player carries the page across the lake. Preserve archive-choice flags.
 
-### A. The descent to the lake
+### INF-07-S01 — The descent to the lake
+
+**Scene ID:** `INF-07-S01` · **Target time:** 3 minutes · **Level Design:** [INF-07 sequence](04-LEVEL-DESIGN.md#88-inf-07-neel-sar)
+
 
 [The lift opens onto a vast white lake. The air is silent. There are no flames and no voices from the city above. At the centre, a frozen mirror-statue has three brass wings. Its faces distort the reflected sky.]
 
@@ -1603,7 +1698,10 @@ Allow dialogue to breathe. Do not cut away from the emotional centre of a scene 
 
 [The player steps onto the ice. Movement is slow and deliberate. The three faces of the statue reflect distorted versions of the player character.]
 
-### B. The three reflections
+### INF-07-S02 — The three reflections
+
+**Scene ID:** `INF-07-S02` · **Target time:** 2 minutes · **Level Design:** [INF-07 sequence](04-LEVEL-DESIGN.md#88-inf-07-neel-sar)
+
 
 **DEV:** What are the faces?
 
@@ -1645,7 +1743,10 @@ Allow dialogue to breathe. Do not cut away from the emotional centre of a scene 
 
 [The voice stops. A copy of the missing dossier page lies embedded in the ice.]
 
-### C. Carrying the record
+### INF-07-S03 — Carrying the record
+
+**Scene ID:** `INF-07-S03` · **Target time:** 10 minutes · **Level Design:** [INF-07 sequence](04-LEVEL-DESIGN.md#88-inf-07-neel-sar)
+
 
 [The player frees the page. It is now a physical inventory object. The route requires carrying it across the lake, placing it on a low stone ledge and retrieving it after the ice shifts. If the player drops the page, it remains recoverable. Do not use a fail state that permanently destroys the object.]
 
@@ -1728,7 +1829,10 @@ Allow dialogue to breathe. Do not cut away from the emotional centre of a scene 
 **Mode:** Walk-and-talk, physical letter-carrying, two poetic encounters and the western-province lament  
 **State:** Record `carried_khar_pat_letters`, `heard_western_province_lament`, and discoveries from the regional memory installation.
 
-### A. The shore and the Former Editor
+### PUR-01-S01 — The shore and the Former Editor
+
+**Scene ID:** `PUR-01-S01` · **Target time:** 4 minutes · **Level Design:** [PUR-01 sequence](04-LEVEL-DESIGN.md#89-pur-01-khar-pat)
+
 
 [Dev and Virgil emerge from a narrow passage beneath the mountain. Khar Pat is a long salt shore with tide pools, broken landing stones and wind-worn buildings. A woman sits beside several bundles of letters wrapped in oilcloth. She is the Former Editor. A narrow footbridge has collapsed. The letters must be carried across in two trips.]
 
@@ -1800,7 +1904,10 @@ Allow dialogue to breathe. Do not cut away from the emotional centre of a scene 
 
 [The Former Editor remains by the table. If the player helped carry both bundles, set `carried_khar_pat_letters`. There is no applause or reward animation.]
 
-### B. The Court Poet
+### PUR-01-S02 — The Court Poet
+
+**Scene ID:** `PUR-01-S02` · **Target time:** 3 minutes · **Level Design:** [PUR-01 sequence](04-LEVEL-DESIGN.md#89-pur-01-khar-pat)
+
 
 [Near the old landing, a man sits with a narrow manuscript and a small stringed instrument. His clothing suggests a courtly world, but his posture is relaxed. He watches Dev speak to Virgil before greeting them.]
 
@@ -1884,7 +1991,10 @@ Allow dialogue to breathe. Do not cut away from the emotional centre of a scene 
 
 **COURT POET:** Then go and speak with the one who knows its morning songs. I can tell you how a court remembers a province. He may tell you how a province remembers itself.
 
-### C. The Singer of the Western Province
+### PUR-01-S03 — The Singer of the Western Province
+
+**Scene ID:** `PUR-01-S03` · **Target time:** 3 minutes · **Level Design:** [PUR-01 sequence](04-LEVEL-DESIGN.md#89-pur-01-khar-pat)
+
 
 [The Singer sits beside a low stone platform. A small hand drum rests at his side. He recognises a word Dev uses while speaking to the Court Poet. The Singer answers in Gujarati.]
 
@@ -1930,7 +2040,10 @@ Allow dialogue to breathe. Do not cut away from the emotional centre of a scene 
 
 **SINGER:** Then ask about the people, not only the years.
 
-### D. Dev's lament for the western province
+### PUR-01-S04 — Dev's lament for the western province
+
+**Scene ID:** `PUR-01-S04` · **Target time:** 8 minutes · **Level Design:** [PUR-01 sequence](04-LEVEL-DESIGN.md#89-pur-01-khar-pat)
+
 
 [The player may walk between the Singer and a line of seven memory objects. Each object activates a short exchange. The sequence is not a linear lecture. Dev asks questions; the Singer, Court Poet and Virgil respond from their different kinds of knowledge.]
 
@@ -2062,7 +2175,10 @@ Allow dialogue to breathe. Do not cut away from the emotional centre of a scene 
 
 **SINGER:** Then your answer must change too.
 
-### E. The province as memory, not verdict
+### PUR-01-S05 — The province as memory, not verdict
+
+**Scene ID:** `PUR-01-S05` · **Target time:** 2 minutes · **Level Design:** [PUR-01 sequence](04-LEVEL-DESIGN.md#89-pur-01-khar-pat)
+
 
 [The Singer rests his hand on the drum. The Court Poet stands beside the old landing. Dev looks across the tide flats.]
 
@@ -2129,7 +2245,10 @@ Allow dialogue to breathe. Do not cut away from the emotional centre of a scene 
 **Mode:** Seven short encounters integrated with traversal and physical repair  
 **State:** Record `completed_rudrai_repair`, `shared_nimri_objects`, `accepted_personal_agency` and optional terrace discoveries.
 
-### A. Rudrai — Pride
+### PUR-02-S01 — Rudrai — Pride
+
+**Scene ID:** `PUR-02-S01` · **Target time:** 6 minutes · **Level Design:** [PUR-02 sequence](04-LEVEL-DESIGN.md#810-pur-02-savan-dungar)
+
 
 [The first terrace is a steep shelf of stone. Essayists and commentators carry slabs engraved with their own celebrated sentences. A broken bridge lies ahead. One slab must be moved from a platform to a lower socket without preserving the engraved name.]
 
@@ -2161,7 +2280,10 @@ Allow dialogue to breathe. Do not cut away from the emotional centre of a scene 
 
 [If the player completes the repair without turning the inscription toward the path, set `completed_rudrai_repair`.]
 
-### B. Nimri Ghat — Envy
+### PUR-02-S02 — Nimri Ghat — Envy
+
+**Scene ID:** `PUR-02-S02` · **Target time:** 6 minutes · **Level Design:** [PUR-02 sequence](04-LEVEL-DESIGN.md#810-pur-02-savan-dungar)
+
 
 [Two former rivals sit on opposite sides of a narrow ledge. Their eyes are covered with coarse cloth. Two objects with different faction marks lie on separate platforms. They must be carried to a shared resting place. The marks can be removed with a physical tool.]
 
@@ -2199,7 +2321,10 @@ Allow dialogue to breathe. Do not cut away from the emotional centre of a scene 
 
 [If the player completes the puzzle without restoring either mark, set `shared_nimri_objects`.]
 
-### C. Dhuvar — Wrath
+### PUR-02-S03 — Dhuvar — Wrath
+
+**Scene ID:** `PUR-02-S03` · **Target time:** 7 minutes · **Level Design:** [PUR-02 sequence](04-LEVEL-DESIGN.md#810-pur-02-savan-dungar)
+
 
 [Thick smoke obscures the terrace. Manish Lodhi stands by a low wall. The route ahead is partially visible.]
 
@@ -2255,7 +2380,10 @@ Allow dialogue to breathe. Do not cut away from the emotional centre of a scene 
 
 [If Dev acknowledges that systems shaped his choices but did not make every decision inevitable, set `accepted_personal_agency`.]
 
-### D. Baval Dhaar — Sloth
+### PUR-02-S04 — Baval Dhaar — Sloth
+
+**Scene ID:** `PUR-02-S04` · **Target time:** 4 minutes · **Level Design:** [PUR-02 sequence](04-LEVEL-DESIGN.md#810-pur-02-savan-dungar)
+
 
 [A narrow ridge follows the mountain. Runners repeatedly approach a bridge, stop, retreat and begin again. One Runner stands by a marker.]
 
@@ -2287,7 +2415,10 @@ Allow dialogue to breathe. Do not cut away from the emotional centre of a scene 
 
 **VIRGIL:** It would help many things. It is rarely available before the choice.
 
-### E. Kansari Kot — Avarice and Prodigality
+### PUR-02-S05 — Kansari Kot — Avarice and Prodigality
+
+**Scene ID:** `PUR-02-S05` · **Target time:** 6 minutes · **Level Design:** [PUR-02 sequence](04-LEVEL-DESIGN.md#810-pur-02-savan-dungar)
+
 
 [The terrace is filled with containers, contract boxes and decorative gifts. Brokers and ambitious reformers lie face-down in dust. A Broker sits beside a scale whose weights never settle.]
 
@@ -2325,7 +2456,10 @@ Allow dialogue to breathe. Do not cut away from the emotional centre of a scene 
 
 **VIRGIL:** Sometimes it tells you that the question is too small.
 
-### F. Amrai — Gluttony
+### PUR-02-S06 — Amrai — Gluttony
+
+**Scene ID:** `PUR-02-S06` · **Target time:** 5 minutes · **Level Design:** [PUR-02 sequence](04-LEVEL-DESIGN.md#810-pur-02-savan-dungar)
+
 
 [An orchard appears beyond a dry channel. Fruit hangs just beyond reach. A Critic sits under a tree with a stack of notes, each listing the faults of a different person.]
 
@@ -2359,7 +2493,10 @@ Allow dialogue to breathe. Do not cut away from the emotional centre of a scene 
 
 **CRITIC:** Most things are there before we learn to look.
 
-### G. Sanjh Dari — Borrowed Identity
+### PUR-02-S07 — Sanjh Dari — Borrowed Identity
+
+**Scene ID:** `PUR-02-S07` · **Target time:** 5 minutes · **Level Design:** [PUR-02 sequence](04-LEVEL-DESIGN.md#810-pur-02-savan-dungar)
+
 
 [A wall of fire cuts across the path. The flames do not burn the body. They consume banners, badges, printed labels and public titles carried by travellers. Dev sees fragments of words from his old essays disappear.]
 
@@ -2387,7 +2524,10 @@ Allow dialogue to breathe. Do not cut away from the emotional centre of a scene 
 
 [Dev crosses. Virgil remains just beyond the flames.]
 
-### H. Virgil's farewell
+### PUR-02-S08 — Virgil's farewell
+
+**Scene ID:** `PUR-02-S08` · **Target time:** 5 minutes · **Level Design:** [PUR-02 sequence](04-LEVEL-DESIGN.md#810-pur-02-savan-dungar)
+
 
 [The path opens onto a quiet summit threshold. Virgil has brought Dev as far as his sight can reach. No grand orchestral cue. The mountain wind is audible.]
 
@@ -2454,7 +2594,10 @@ Allow dialogue to breathe. Do not cut away from the emotional centre of a scene 
 **Mode:** Quiet exploration, guide customisation, stream choice and memory sequence  
 **State:** Record `chose_nirjari`, `chose_smarai`, `chose_both_memories` as applicable. No choice erases accountability.
 
-### A. Beatrice at the garden threshold
+### PUR-03-S01 — Beatrice at the garden threshold
+
+**Scene ID:** `PUR-03-S01` · **Target time:** 4 minutes · **Level Design:** [PUR-03 sequence](04-LEVEL-DESIGN.md#811-pur-03-vasantara)
+
 
 [Vasantara is a wind-swept courtyard, neither a palace nor a reward chamber. Water moves across stone channels. Beatrice stands at the far edge of the garden.]
 
@@ -2492,7 +2635,10 @@ Allow dialogue to breathe. Do not cut away from the emotional centre of a scene 
 
 **BEATRICE:** Then it has not made anything worse.
 
-### B. The two streams
+### PUR-03-S02 — The two streams
+
+**Scene ID:** `PUR-03-S02` · **Target time:** 7 minutes · **Level Design:** [PUR-03 sequence](04-LEVEL-DESIGN.md#811-pur-03-vasantara)
+
 
 [The player approaches Nirjari. The water is clear and slow. It catches the light but does not reflect the player's face.]
 
@@ -2556,7 +2702,10 @@ If the player drinks from both:
 
 [Record the selected stream flags. The player may revisit the channels, but no further dialogue is required.]
 
-### C. Gayatri's memory
+### PUR-03-S03 — Gayatri's memory
+
+**Scene ID:** `PUR-03-S03` · **Target time:** 7 minutes · **Level Design:** [PUR-03 sequence](04-LEVEL-DESIGN.md#811-pur-03-vasantara)
+
 
 [In a sheltered part of the garden, a brief image of Gayatri appears. It is a memory, not a second physical meeting. She is arranging books in the reading room.]
 
@@ -2615,7 +2764,10 @@ If the player drinks from both:
 **Mode:** Three connected encounters, optional reading and short environmental interactions  
 **State:** Record `heard_teacher_poet`, `heard_princess_singer`, and `saw_small_repairs`.
 
-### A. Sphere 1 — The Moon: Imperfect Courage
+### PAR-01-S01 — Sphere 1 — The Moon: Imperfect Courage
+
+**Scene ID:** `PAR-01-S01` · **Target time:** 5 minutes · **Level Design:** [PAR-01 sequence](04-LEVEL-DESIGN.md#812-par-01-taraval)
+
 
 [Taraval opens into a silver-lit courtyard. Translucent figures stand near a classroom and a row of filing desks. A Moon Clerk sits beside a form with two signatures. She is not hiding the paper.]
 
@@ -2667,7 +2819,10 @@ If the player drinks from both:
 
 **BEATRICE:** Sometimes you need to know what happened first.
 
-### B. The Teacher Poet
+### PAR-01-S02 — The Teacher Poet
+
+**Scene ID:** `PAR-01-S02` · **Target time:** 7 minutes · **Level Design:** [PAR-01 sequence](04-LEVEL-DESIGN.md#812-par-01-taraval)
+
 
 [The classroom is simple. It contains low desks, chalk, a wall map, a water pot and books that have been repaired many times. A woman teacher is helping a girl sound out a word. She finishes the lesson before turning to Dev.]
 
@@ -2753,7 +2908,10 @@ If the player drinks from both:
 
 [The player may inspect the school register. The entries record attendance, books borrowed and names that were once missing from the roll.]
 
-### C. Sphere 2 — Mercury: Measured Ambition
+### PAR-01-S03 — Sphere 2 — Mercury: Measured Ambition
+
+**Scene ID:** `PAR-01-S03` · **Target time:** 4 minutes · **Level Design:** [PAR-01 sequence](04-LEVEL-DESIGN.md#812-par-01-taraval)
+
 
 [A quiet civic repair site surrounds a working water line. A Small Administrator checks a pipe joint while two workers move tools. There are no banners or inauguration platform.]
 
@@ -2785,7 +2943,10 @@ If the player drinks from both:
 
 **ADMINISTRATOR:** It is enough to fill a pot.
 
-### D. Sphere 3 — Venus: Transformed Passion
+### PAR-01-S04 — Sphere 3 — Venus: Transformed Passion
+
+**Scene ID:** `PAR-01-S04` · **Target time:** 6 minutes · **Level Design:** [PAR-01 sequence](04-LEVEL-DESIGN.md#812-par-01-taraval)
+
 
 [The light becomes warm and rose-coloured. A woman sings in a small courtyard. Her clothes suggest a courtly upbringing, but she stands without a court around her. Two former firebrands sit nearby, now sharing a task.]
 
@@ -2863,7 +3024,10 @@ If the player drinks from both:
 **Mode:** Rotating-ring puzzle, archive notebook, regional inheritance conversation, character returns and three quiet questions  
 **State:** Record `aligned_two_garlands`, `heard_ancestor_history`, `rejected_false_certainty` and selected answers to the Three Quiet Tests.
 
-### A. Sphere 4 — The Sun: The Two Garlands
+### PAR-02-S01 — Sphere 4 — The Sun: The Two Garlands
+
+**Scene ID:** `PAR-02-S01` · **Target time:** 6 minutes · **Level Design:** [PAR-02 sequence](04-LEVEL-DESIGN.md#813-par-02-sukhavan)
+
 
 [Two concentric garlands of light rotate slowly. One is made of old manuscripts, oral histories and inherited forms. The other is made of scientific instruments, public records and critical essays. Neither has a throne. The player must rotate each ring until both retain their own pattern while sharing a common centre.]
 
@@ -2905,7 +3069,10 @@ If the player drinks from both:
 
 **BEATRICE:** You were looking for a victory where a relationship was required.
 
-### B. The Reforming Lexicographer
+### PAR-02-S02 — The Reforming Lexicographer
+
+**Scene ID:** `PAR-02-S02` · **Target time:** 4 minutes · **Level Design:** [PAR-02 sequence](04-LEVEL-DESIGN.md#813-par-02-sukhavan)
+
 
 [An alcove contains word lists, a handwritten dictionary, pages of essays and a map of the western province. A man sits among the papers. His clothes and tools suggest a nineteenth-century writer and reformer. He is known in the creator's private reference as the Reforming Lexicographer.]
 
@@ -2963,7 +3130,10 @@ If the player drinks from both:
 
 [Dev closes the notebook carefully.]
 
-### C. Sphere 5 — Mars: The Ancestor
+### PAR-02-S03 — Sphere 5 — Mars: The Ancestor
+
+**Scene ID:** `PAR-02-S03` · **Target time:** 13 minutes · **Level Design:** [PAR-02 sequence](04-LEVEL-DESIGN.md#813-par-02-sukhavan)
+
 
 [A cross-shaped constellation appears against a deep blue field. An old man stands on a low stone platform. He is the Ancestor, a fictional composite. He does not wear a crown or insignia. Manish Lodhi stands nearby.]
 
@@ -3101,7 +3271,10 @@ If the player drinks from both:
 
 [The Ancestor steps back. He does not disappear; the constellation carries the scene onward.]
 
-### D. Sphere 6 — Jupiter: The Unlikely Just
+### PAR-02-S04 — Sphere 6 — Jupiter: The Unlikely Just
+
+**Scene ID:** `PAR-02-S04` · **Target time:** 5 minutes · **Level Design:** [PAR-02 sequence](04-LEVEL-DESIGN.md#813-par-02-sukhavan)
+
 
 [Ordinary, unlabeled souls form a vast balance of light. There are no banners, categories or visible ranks. Piuba stands among them.]
 
@@ -3147,7 +3320,10 @@ If the player drinks from both:
 
 [Piuba turns back toward the other souls. She does not offer a private reconciliation.]
 
-### E. Sphere 7 — Saturn: The Contemplatives
+### PAR-02-S05 — Sphere 7 — Saturn: The Contemplatives
+
+**Scene ID:** `PAR-02-S05` · **Target time:** 3 minutes · **Level Design:** [PAR-02 sequence](04-LEVEL-DESIGN.md#813-par-02-sukhavan)
+
 
 [A ladder of quiet glass rises into darkness. The player climbs slowly. Looking down, Avarta becomes a tiny blue-grey shape, then a point.]
 
@@ -3173,7 +3349,10 @@ If the player drinks from both:
 
 [The camera holds. Do not add explanatory music or another speech.]
 
-### F. Sphere 8 — The Fixed Stars: The Three Quiet Tests
+### PAR-02-S06 — Sphere 8 — The Fixed Stars: The Three Quiet Tests
+
+**Scene ID:** `PAR-02-S06` · **Target time:** 4 minutes · **Level Design:** [PAR-02 sequence](04-LEVEL-DESIGN.md#813-par-02-sukhavan)
+
 
 [Three points of light appear. Each voice speaks from a different direction. They are not judges and do not grade answers.]
 
@@ -3217,7 +3396,10 @@ If the player drinks from both:
 **Mode:** Observational sequence followed by an uninterrupted reunion cinematic and ending branch  
 **State:** Ending state is evaluated from authored accountability, repair and other event flags. The player may accept Gayatri's hand only if the difficult embrace ending is available.
 
-### A. The Primum Mobile
+### PAR-03-S01 — The Primum Mobile
+
+**Scene ID:** `PAR-03-S01` · **Target time:** 3 minutes · **Level Design:** [PAR-03 sequence](04-LEVEL-DESIGN.md#814-par-03-antar-pol-and-anant-aangan)
+
 
 [The path narrows into Antar Pol. No seal, throne or gatekeeper is visible. Beyond it, nine rings of light turn around a tiny, blinding centre. The player can move slowly around the point. No conventional puzzle is required.]
 
@@ -3251,7 +3433,10 @@ If the player drinks from both:
 
 [The camera approaches the point. The rings become sound, then light, then silence. Beatrice remains behind. The architecture dissolves.]
 
-### B. Anant Aangan — The reunion
+### PAR-03-S02 — Anant Aangan — The reunion
+
+**Scene ID:** `PAR-03-S02` · **Target time:** 15 minutes · **Level Design:** [PAR-03 sequence](04-LEVEL-DESIGN.md#814-par-03-antar-pol-and-anant-aangan)
+
 
 [Anant Aangan resembles the prologue room but is not an exact copy. No throne, tribunal, scales or official verdict are visible. Gayatri stands in the room. Dev enters slowly. There are no UI prompts.]
 
