@@ -5,7 +5,7 @@
 **Version:** 1.2  
 **Status:** Baseline specification for pre-production  
 **Project:** Weight-of-Heaven
-**Narrative sources:** [Narrative Bible](03-NARRATIVE.md) · [Character Sketches](05-CHARACTER-SKETCHES.md) · [Level Design](04-LEVEL-DESIGN.md) · [Screenplay](06-SCREENPLAY.md) · [Historical Reference Register](07-HISTORICAL-REFERENCE-REGISTER.md)  
+**Narrative sources:** [Narrative Bible](03-NARRATIVE.md) · [Character Sketches](05-CHARACTER-SKETCHES.md) · [Level Design](04-LEVEL-DESIGN.md) · [Screenplay](06-SCREENPLAY.md) · [Historical Reference Register](07-HISTORICAL-REFERENCE-REGISTER.md) · [Asset Procurement](../assets/procurement.md)  
 **Engine:** Godot 4.x  
 **Primary language:** GDScript  
 **Target platforms:** Windows, macOS, Linux  
