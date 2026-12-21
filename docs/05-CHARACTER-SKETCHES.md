@@ -8,6 +8,10 @@
 
 ---
 
+# Naming direction
+
+The recurring cast has been given Indian-sounding names to fit the fictional ancient-modern Republic. The naming palette is intentionally varied and should feel like a plausible society rather than a single-region caricature. The humour comes from the tonal contrast between an intimate cosmic epic, familiar names and the player's ability to upload absurd guide portraits. Characters themselves must still be written sincerely.
+
 # 1. Character philosophy
 
 Characters in The Weight of Heaven must feel like people before they feel like allegories.
@@ -16,9 +20,9 @@ They may embody a social position, political mechanism, historical contradiction
 
 The protagonist's journey is built by discovering that people cannot be reliably understood through a single label. Character writing must therefore resist one-dimensional moral categories.
 
-**Recurring characters covered here:** Ilan Vey, Mara Vey, Virgil, Beatrice, Oren Voss, Professor Salen Rusk, Edda Sen, Tamar Othen and the Registrar. One-scene roles are defined in the Narrative Document and do not require full recurring-character dossiers at this stage.
+**Recurring characters covered here:** Ishaan Iyer, Mira Iyer, Viren, Beena, Omprakash Vashisht, Professor Samar Raza, Esha Sen, Tara Oza and the Registrar. One-scene roles are defined in the Narrative Document and do not require full recurring-character dossiers at this stage.
 
-# 2. Ilan Vey
+# 2. Ishaan Iyer
 ## The protagonist
 
 **Age:** 36  
@@ -29,7 +33,7 @@ The protagonist's journey is built by discovering that people cannot be reliably
 
 ### 2.1 Appearance and silhouette
 
-Ilan should look like an ordinary adult man rather than a fantasy hero. His silhouette is practical and slightly unremarkable: a simple coat or layered everyday clothing, worn shoes, a modest bag or satchel and no heroic armour. His proportions should fit the low-poly PS2-inspired character language.
+Ishaan should look like an ordinary adult man rather than a fantasy hero. His silhouette is practical and slightly unremarkable: a simple coat or layered everyday clothing, worn shoes, a modest bag or satchel and no heroic armour. His proportions should fit the low-poly PS2-inspired character language.
 
 His posture matters more than ornament:
 - At the beginning, his shoulders are held tight and slightly forward.
@@ -42,7 +46,7 @@ Do not make his appearance visibly transform into a saintly or corrupted form ac
 
 ### 2.2 Personality
 
-Ilan is intelligent, curious, verbally quick and capable of genuine tenderness. He is also defensive, proud of his ability to identify patterns, prone to treating a persuasive explanation as a moral conclusion, and uncomfortable when someone refuses his framing.
+Ishaan is intelligent, curious, verbally quick and capable of genuine tenderness. He is also defensive, proud of his ability to identify patterns, prone to treating a persuasive explanation as a moral conclusion, and uncomfortable when someone refuses his framing.
 
 He is not a fool who simply learns facts. He is a person whose intelligence has often helped him avoid the emotional cost of what he already knows.
 
@@ -57,19 +61,19 @@ Traits:
 
 ### 2.3 History and central harm
 
-Ilan rose to prominence as a writer criticising the Mandate's concentration of power. His early work exposed real abuses and gave language to people who felt unheard. He admired Oren Voss, who helped him secure his first major editorial position.
+Ishaan rose to prominence as a writer criticising the Mandate's concentration of power. His early work exposed real abuses and gave language to people who felt unheard. He admired Omprakash Vashisht, who helped him secure his first major editorial position.
 
-During a politically charged investigation, Ilan obtained a dossier concerning Professor Salen Rusk and Salen's son, Neri. The dossier was incomplete. Ilan saw that a page was missing and knew that some claims were not independently established. Oren urged him to publish the parts that demonstrated the broader pattern. Ilan did so, presenting uncertain connections as stronger than they were.
+During a politically charged investigation, Ishaan obtained a dossier concerning Professor Samar Raza and Samar's son, Neri. The dossier was incomplete. Ishaan saw that a page was missing and knew that some claims were not independently established. Omprakash urged him to publish the parts that demonstrated the broader pattern. Ishaan did so, presenting uncertain connections as stronger than they were.
 
-The article helped turn public suspicion into public certainty. Neri was detained. Ilan did not order the detention and did not control the machinery that carried it out, but his words helped make the detention appear deserved. When later evidence complicated the article, Ilan did not issue a full correction. He feared that admitting the error would discredit work that had also exposed genuine abuses.
+The article helped turn public suspicion into public certainty. Neri was detained. Ishaan did not order the detention and did not control the machinery that carried it out, but his words helped make the detention appear deserved. When later evidence complicated the article, Ishaan did not issue a full correction. He feared that admitting the error would discredit work that had also exposed genuine abuses.
 
-In private, Mara challenged him. He repeatedly treated her objections as failures to understand the political stakes. He made their home another room in which he had to win.
+In private, Mira challenged him. He repeatedly treated her objections as failures to understand the political stakes. He made their home another room in which he had to win.
 
 These are the principal harms that give his guilt substance. Do not add murder, secret villainy or a hidden conspiracy to make him seem more sinful. His actual actions are enough.
 
 ### 2.4 Internal contradiction
 
-Ilan believes that moral judgement must be rigorous when directed at powerful people, but he has used selective evidence when it served his own cause. He can recognise systemic pressure but initially uses it to explain away individual agency. He accepts that other people are more complex than their worst actions, but cannot apply that principle to himself.
+Ishaan believes that moral judgement must be rigorous when directed at powerful people, but he has used selective evidence when it served his own cause. He can recognise systemic pressure but initially uses it to explain away individual agency. He accepts that other people are more complex than their worst actions, but cannot apply that principle to himself.
 
 ### 2.5 Character arc
 
@@ -77,11 +81,11 @@ Ilan believes that moral judgement must be rigorous when directed at powerful pe
 - **Inferno:** "The people and institutions I trusted are not what I thought."
 - **Purgatorio:** "Systems matter, but I still chose. I must change what I do."
 - **Paradiso:** "I can see humanity beyond labels, but I still believe I am excluded."
-- **Final scene:** He confesses love without asking Mara to erase his wrongdoing. His final response determines whether he can remain held or falls away.
+- **Final scene:** He confesses love without asking Mira to erase his wrongdoing. His final response determines whether he can remain held or falls away.
 
 ### 2.6 Voice and dialogue rules
 
-Ilan should sound articulate without sounding like a lecturer. His first response to criticism is often a distinction, correction or qualification. Over time, he uses fewer defensive clauses.
+Ishaan should sound articulate without sounding like a lecturer. His first response to criticism is often a distinction, correction or qualification. Over time, he uses fewer defensive clauses.
 
 Early voice:
 - "That is not what I said."
@@ -104,45 +108,45 @@ Avoid constant poetic monologues. He is a writer, not a walking thesis.
 - Emotional scenes: small changes in gaze, jaw and hand position.
 - Ending: no exaggerated crying animation. Let the stillness carry the scene.
 
-# 3. Mara Vey
+# 3. Mira Iyer
 ## The wife
 
 **Age at death:** 34  
 **Occupation:** Public-school teacher; volunteer keeper of a neighbourhood reading room  
-**Marital status:** Married to Ilan  
-**Narrative function:** The emotional centre of the journey; a person who knows Ilan fully and loves him without declaring his actions harmless.
+**Marital status:** Married to Ishaan  
+**Narrative function:** The emotional centre of the journey; a person who knows Ishaan fully and loves him without declaring his actions harmless.
 
 ### 3.1 Appearance and silhouette
 
-Mara's design should feel warm, grounded and recognisable in the low-poly style. Her clothing is simple and lived-in: practical layers, comfortable shoes, a cardigan or modest outer garment, and small personal details associated with teaching and repairing books. Her silhouette should be distinct through posture and movement rather than elaborate costume.
+Mira's design should feel warm, grounded and recognisable in the low-poly style. Her clothing is simple and lived-in: practical layers, comfortable shoes, a cardigan or modest outer garment, and small personal details associated with teaching and repairing books. Her silhouette should be distinct through posture and movement rather than elaborate costume.
 
 She is not an ethereal reward object. In the final room she should feel physically present and familiar.
 
 ### 3.2 Personality
 
-Mara is perceptive, practical, warm, direct and quietly funny. She has patience, but not infinite patience. She is capable of anger and disappointment without withdrawing love.
+Mira is perceptive, practical, warm, direct and quietly funny. She has patience, but not infinite patience. She is capable of anger and disappointment without withdrawing love.
 
 She notices what people need before they know how to ask. She is not politically naive; she understands the Republic's abuses but distrusts the way ideological certainty can make a person careless with other people's lives.
 
-She does not agree with Ilan merely because she loves him. She can challenge him without turning every disagreement into a debate.
+She does not agree with Ishaan merely because she loves him. She can challenge him without turning every disagreement into a debate.
 
-### 3.3 Relationship with Ilan
+### 3.3 Relationship with Ishaan
 
-They loved one another in ordinary, sustained ways. Their relationship was not perfect. Ilan often brought the outside argument home. Mara could identify when his principles were becoming an excuse not to listen. She asked him to correct the incomplete article about Salen and Neri. He refused to do so in the way she believed necessary.
+They loved one another in ordinary, sustained ways. Their relationship was not perfect. Ishaan often brought the outside argument home. Mira could identify when his principles were becoming an excuse not to listen. She asked him to correct the incomplete article about Samar and Neri. He refused to do so in the way she believed necessary.
 
-She died before the journey begins. The cause of death should not be used as a cheap consequence of Ilan's political work or as a puzzle to solve. Her death is a loss, not a hidden punishment for him.
+She died before the journey begins. The cause of death should not be used as a cheap consequence of Ishaan's political work or as a puzzle to solve. Her death is a loss, not a hidden punishment for him.
 
 She knows his sins and his failures. She also knows his kindness, his humour, the books he repaired badly and the ways he tried. She loves the whole person, not a sanitised version.
 
 ### 3.4 Agency and boundaries
 
-Mara offers to accompany Ilan wherever his fate leads. He refuses, partly because he thinks he is sparing her and partly because he believes he must face his sentence alone. The narrative should let the player see that his refusal is also another way of deciding for her.
+Mira offers to accompany Ishaan wherever his fate leads. He refuses, partly because he thinks he is sparing her and partly because he believes he must face his sentence alone. The narrative should let the player see that his refusal is also another way of deciding for her.
 
-Mara does not exist to absolve him. She does not promise that love makes consequences disappear. In the final scene, she does not tell him that everything he did was fine. She tells him that she knows him and still loves him.
+Mira does not exist to absolve him. She does not promise that love makes consequences disappear. In the final scene, she does not tell him that everything he did was fine. She tells him that she knows him and still loves him.
 
 ### 3.5 Voice
 
-Mara speaks plainly, often with warm bluntness. She uses everyday images rather than abstract theological language. Her dialogue should contain affectionate familiarity and the history of a shared home.
+Mira speaks plainly, often with warm bluntness. She uses everyday images rather than abstract theological language. Her dialogue should contain affectionate familiarity and the history of a shared home.
 
 She does not over-explain.  
 She does not call him a monster.  
@@ -161,12 +165,12 @@ These are motifs, not lines to repeat verbatim in every scene.
 
 ### 3.7 Performance
 
-The prologue Mara is warm but firm. The Earthly Paradise echo is brief and memory-like. The Empyrean Mara is fully present, with natural pauses, familiar posture and no saintly spectacle. Her final embrace must feel chosen, not automatic.
+The prologue Mira is warm but firm. The Earthly Paradise echo is brief and memory-like. The Empyrean Mira is fully present, with natural pauses, familiar posture and no saintly spectacle. Her final embrace must feel chosen, not automatic.
 
-# 4. Virgil
+# 4. Viren
 ## Guide of the Lower Road
 
-**Development label:** Virgil  
+**Development label:** Viren  
 **Player-facing name:** Chosen by the player  
 **Player-facing portrait:** Chosen by the player and cropped to the male guide portrait surface  
 **Narrative range:** Inferno through Purgatorio; departs at the summit  
@@ -174,15 +178,15 @@ The prologue Mara is warm but firm. The Earthly Paradise echo is brief and memor
 
 ### 4.1 Presentation
 
-The guide is a stylised low-poly male character. The uploaded photograph is used as a cropped portrait surface, not as a generated 3D face. The player can preview, position and crop the photo. The selected display name replaces "Virgil" in dialogue UI and subtitles.
+The guide is a stylised low-poly male character. The uploaded photograph is used as a cropped portrait surface, not as a generated 3D face. The player can preview, position and crop the photo. The selected display name replaces "Viren" in dialogue UI and subtitles.
 
 The guide's clothing and silhouette are authored: a travel-worn robe or coat, simple belt, practical shoes and an understated staff or book if required by the final model design.
 
 ### 4.2 Personality
 
-Virgil is measured, dry, observant and occasionally sardonic. He values reason but knows its limits. He can explain a mechanism, identify a contradiction and help the protagonist see a pattern. He cannot guarantee the meaning of the entire journey.
+Viren is measured, dry, observant and occasionally sardonic. He values reason but knows its limits. He can explain a mechanism, identify a contradiction and help the protagonist see a pattern. He cannot guarantee the meaning of the entire journey.
 
-He is not a quest marker with a human body. He can be mistaken about a local detail. He sometimes admits that he does not know the route. He does not make every decision for Ilan.
+He is not a quest marker with a human body. He can be mistaken about a local detail. He sometimes admits that he does not know the route. He does not make every decision for Ishaan.
 
 ### 4.3 Voice
 
@@ -190,7 +194,7 @@ He is not a quest marker with a human body. He can be mistaken about a local det
 - Dry understatement.
 - Questions that expose a contradiction.
 - No constant grand poetic phrasing.
-- Never humiliates Ilan for being afraid.
+- Never humiliates Ishaan for being afraid.
 - Does not give a complete moral explanation before the player has encountered the relevant situation.
 
 Examples:
@@ -201,16 +205,16 @@ Examples:
 
 ### 4.4 Limits
 
-Virgil can guide Ilan through Inferno and Purgatorio. He cannot enter the final realm as the protagonist's guide. His reason is valuable but incomplete. His departure is not abandonment or failure.
+Viren can guide Ishaan through Inferno and Purgatorio. He cannot enter the final realm as the protagonist's guide. His reason is valuable but incomplete. His departure is not abandonment or failure.
 
 ### 4.5 Player customisation rule
 
 The portrait and name are cosmetic/presentation choices. They do not alter the authored personality, pronouns, dialogue conditions, animation or plot. The game should not assume the photograph is a real person or make jokes about it.
 
-# 5. Beatrice
+# 5. Beena
 ## Guide of the Upper Light
 
-**Development label:** Beatrice  
+**Development label:** Beena  
 **Player-facing name:** Chosen by the player  
 **Player-facing portrait:** Chosen by the player and cropped to the female guide portrait surface  
 **Narrative range:** Earthly Paradise through Paradiso  
@@ -220,19 +224,19 @@ The portrait and name are cosmetic/presentation choices. They do not alter the a
 
 The guide is a stylised low-poly female character. The player's photograph is applied to a portrait surface. Her model, costume, animation and authored performance are fixed.
 
-The visual design should distinguish her from Mara. Mara is a remembered and beloved person from Ilan's life. Beatrice is a guide with a separate narrative role.
+The visual design should distinguish her from Mira. Mira is a remembered and beloved person from Ishaan's life. Beena is a guide with a separate narrative role.
 
 ### 5.2 Personality
 
-Beatrice is precise, perceptive, patient and frank. She is less dry than Virgil and less concerned with proving an argument. She notices questions before Ilan speaks them, but does not pretend to know every answer.
+Beena is precise, perceptive, patient and frank. She is less dry than Viren and less concerned with proving an argument. She notices questions before Ishaan speaks them, but does not pretend to know every answer.
 
-She is not an angelic judge, romantic substitute or exposition machine. Her function is to help Ilan interpret what he has seen without replacing his own judgement.
+She is not an angelic judge, romantic substitute or exposition machine. Her function is to help Ishaan interpret what he has seen without replacing his own judgement.
 
 ### 5.3 Voice
 
 - Clear, calm and exact.
 - Uses questions more than declarations.
-- Can be gently amused by Ilan's habit of turning experience into an audit.
+- Can be gently amused by Ishaan's habit of turning experience into an audit.
 - Does not speak in constant riddles.
 - Does not claim that mystery makes all explanations equally valid.
 
@@ -244,9 +248,9 @@ Examples:
 
 ### 5.4 Guide distinction
 
-Virgil helps Ilan reason through the world. Beatrice helps him recognise where reason has become another instrument of control. Neither guide should simply be "the smart one" or "the spiritual one". Both must remain humanly readable, despite their otherworldly function.
+Viren helps Ishaan reason through the world. Beena helps him recognise where reason has become another instrument of control. Neither guide should simply be "the smart one" or "the spiritual one". Both must remain humanly readable, despite their otherworldly function.
 
-# 6. Oren Voss
+# 6. Omprakash Vashisht
 ## The admired mentor
 
 **Age at death:** Late 50s  
@@ -256,23 +260,23 @@ Virgil helps Ilan reason through the world. Beatrice helps him recognise where r
 
 ### 6.1 Appearance
 
-Oren is an older, composed man with a deliberate silhouette. His clothing once communicated public respectability: well-kept coat, formal layers, good shoes. In the Burning Plain, ash has settled into the seams. He should still look dignified; the point is not that corruption makes a person physically monstrous.
+Omprakash is an older, composed man with a deliberate silhouette. His clothing once communicated public respectability: well-kept coat, formal layers, good shoes. In the Burning Plain, ash has settled into the seams. He should still look dignified; the point is not that corruption makes a person physically monstrous.
 
 ### 6.2 Personality
 
-Oren is articulate, strategic, patient and capable of genuine affection. He remembers the young writers he encouraged. He believes he protected people from a worse collapse. He has difficulty seeing when the emergency became a permanent excuse.
+Omprakash is articulate, strategic, patient and capable of genuine affection. He remembers the young writers he encouraged. He believes he protected people from a worse collapse. He has difficulty seeing when the emergency became a permanent excuse.
 
 He is not secretly delighted by cruelty. He is more dangerous than that: he became able to accept it while believing himself decent.
 
-### 6.3 Relationship with Ilan
+### 6.3 Relationship with Ishaan
 
-Oren gave Ilan his first serious editorial platform and taught him how to construct an argument. He also urged him to publish the incomplete dossier concerning Salen Rusk and Neri. Oren understood that the missing page created uncertainty but believed the larger political threat justified publication.
+Omprakash gave Ishaan his first serious editorial platform and taught him how to construct an argument. He also urged him to publish the incomplete dossier concerning Samar Raza and Neri. Omprakash understood that the missing page created uncertainty but believed the larger political threat justified publication.
 
-Ilan once treated Oren's approval as proof that his own work was righteous. The encounter in Inferno destroys that shortcut.
+Ishaan once treated Omprakash's approval as proof that his own work was righteous. The encounter in Inferno destroys that shortcut.
 
 ### 6.4 Dialogue rules
 
-Oren should never say "I am evil" or confess everything in one tidy monologue. He speaks in the language of responsibility, order and risk. His tragedy is that each compromise was presented as temporary and then became his normal operating principle.
+Omprakash should never say "I am evil" or confess everything in one tidy monologue. He speaks in the language of responsibility, order and risk. His tragedy is that each compromise was presented as temporary and then became his normal operating principle.
 
 Signature lines:
 - "I watched the Republic nearly tear itself apart."
@@ -282,39 +286,39 @@ Signature lines:
 
 ### 6.5 What he must not do
 
-- He must not take all blame away from Ilan.
+- He must not take all blame away from Ishaan.
 - He must not be a caricature of a current political leader.
 - He must not be defeated in combat.
 - He must not receive an easy forgiveness scene.
 - He must not explain the entire political allegory to the player.
 
-# 7. Professor Salen Rusk
+# 7. Professor Samar Raza
 ## The rival thinker
 
 **Age:** Early 50s  
 **Occupation:** Historian and essayist  
 **Narrative appearance:** Circle 6, The Flaming Vaults; referenced by records in the Ten Trenches  
-**Narrative function:** The person Ilan turned into a public symbol and the first person who refuses to become a convenient redemption device.
+**Narrative function:** The person Ishaan turned into a public symbol and the first person who refuses to become a convenient redemption device.
 
 ### 7.1 Appearance
 
-Salen is lean, angular and visibly tired. His clothing is scholarly rather than aristocratic: a worn jacket, simple shirt, old shoes and a pocket full of folded notes. His face should be low-poly and expressive through silhouette, posture and eye direction.
+Samar is lean, angular and visibly tired. His clothing is scholarly rather than aristocratic: a worn jacket, simple shirt, old shoes and a pocket full of folded notes. His face should be low-poly and expressive through silhouette, posture and eye direction.
 
 ### 7.2 Personality
 
-Salen is intelligent, combative, proud and sometimes unfair. He has a long history of public argument. He is frightened for his son Neri and angry that strangers have learned to discuss his family as an abstract case.
+Samar is intelligent, combative, proud and sometimes unfair. He has a long history of public argument. He is frightened for his son Neri and angry that strangers have learned to discuss his family as an abstract case.
 
-He is not a flawless dissident. He has mocked people, overestimated his own judgement and sometimes valued winning a public argument too much. This does not make Ilan's treatment of him acceptable.
+He is not a flawless dissident. He has mocked people, overestimated his own judgement and sometimes valued winning a public argument too much. This does not make Ishaan's treatment of him acceptable.
 
-### 7.3 Relationship with Ilan
+### 7.3 Relationship with Ishaan
 
-They were intellectual rivals. Ilan considered Salen a stubborn defender of a compromised historical tradition. Salen considered Ilan a gifted writer who had become intoxicated with the certainty of his own side.
+They were intellectual rivals. Ishaan considered Samar a stubborn defender of a compromised historical tradition. Samar considered Ishaan a gifted writer who had become intoxicated with the certainty of his own side.
 
-Ilan's article helped make the detention of Salen's son seem justified. Salen does not know whether Neri is alive. He does not promise forgiveness.
+Ishaan's article helped make the detention of Samar's son seem justified. Samar does not know whether Neri is alive. He does not promise forgiveness.
 
 ### 7.4 Voice
 
-Salen uses short, incisive sentences. His anger is controlled until the subject of his son. He does not debate for the pleasure of debate in this scene.
+Samar uses short, incisive sentences. His anger is controlled until the subject of his son. He does not debate for the pleasure of debate in this scene.
 
 Signature lines:
 - "You called me worse. Traitor has the decency to describe an act."
@@ -324,9 +328,9 @@ Signature lines:
 
 ### 7.5 Narrative boundary
 
-Do not make Salen forgive Ilan to make the player feel better. Do not resolve Neri's fate solely to give Ilan closure. The uncertainty is part of the harm Ilan helped create.
+Do not make Samar forgive Ishaan to make the player feel better. Do not resolve Neri's fate solely to give Ishaan closure. The uncertainty is part of the harm Ishaan helped create.
 
-# 8. Edda Sen
+# 8. Esha Sen
 ## The ration-line mother
 
 **Age:** Late 30s to early 40s  
@@ -337,17 +341,17 @@ Do not make Salen forgive Ilan to make the player feel better. Do not resolve Ne
 
 ### 8.1 Appearance
 
-Edda is practical and weather-worn. She wears layered everyday clothing suitable for rain and work. Her ration bag should be a simple, recognisable prop. Do not make her a picturesque symbol of poverty. Her silhouette should communicate somebody carrying things because daily life requires it.
+Esha is practical and weather-worn. She wears layered everyday clothing suitable for rain and work. Her ration bag should be a simple, recognisable prop. Do not make her a picturesque symbol of poverty. Her silhouette should communicate somebody carrying things because daily life requires it.
 
 ### 8.2 Personality
 
-Edda is observant, direct, economical with words and impatient with people who mistake commentary for knowledge. She is neither politically innocent nor secretly a revolutionary mastermind. She knows what the Mandate's insignia means. She also knows what food means when a child is hungry.
+Esha is observant, direct, economical with words and impatient with people who mistake commentary for knowledge. She is neither politically innocent nor secretly a revolutionary mastermind. She knows what the Mandate's insignia means. She also knows what food means when a child is hungry.
 
 ### 8.3 History
 
-Edda received ration bags distributed under the Republic's targeted welfare programme. She also shared food with a neighbour whose name had been removed from the register. Ilan once wrote about people like her as though accepting the bag proved that the Republic had purchased their gratitude.
+Esha received ration bags distributed under the Republic's targeted welfare programme. She also shared food with a neighbour whose name had been removed from the register. Ishaan once wrote about people like her as though accepting the bag proved that the Republic had purchased their gratitude.
 
-Edda does not deny that the programme was used for political loyalty. She refuses to let Ilan pretend that her need was a political endorsement.
+Esha does not deny that the programme was used for political loyalty. She refuses to let Ishaan pretend that her need was a political endorsement.
 
 **Continuity:** Her appearance in the Feast of Crumbs is an echo of a living-world moment, not her literal placement among the condemned. Her later appearance in Sphere 6 is her soul. This distinction is essential: the game must not imply that accepting food under economic pressure is itself a sin.
 
@@ -363,29 +367,29 @@ Signature lines:
 
 ### 8.5 Sphere 6 return
 
-When Ilan sees Edda among the Unlikely Just, she should not celebrate being proven right. She simply recognises him. The player's earlier assumptions are exposed by the return, not explained in a long speech.
+When Ishaan sees Esha among the Unlikely Just, she should not celebrate being proven right. She simply recognises him. The player's earlier assumptions are exposed by the return, not explained in a long speech.
 
-# 9. Tamar Othen
+# 9. Tara Oza
 ## The quiet elder
 
 **Age:** Late 60s  
 **Former occupation:** Teacher, neighbourhood mediator and local organiser  
 **Narrative appearances:** Purgatorio Terrace 3, Blind Smoke; Paradiso Sphere 5, Mars  
-**Narrative function:** The correction to Ilan's systemic fatalism and the continuity of moral agency.
+**Narrative function:** The correction to Ishaan's systemic fatalism and the continuity of moral agency.
 
 ### 9.1 Appearance
 
-Tamar has a small, steady silhouette. She wears a plain coat and practical shoes. Her hair is silver and tied back. Her design should feel modest and clear, not mystical. In Mars her appearance is brighter but recognisably the same person.
+Tara has a small, steady silhouette. She wears a plain coat and practical shoes. Her hair is silver and tied back. Her design should feel modest and clear, not mystical. In Mars her appearance is brighter but recognisably the same person.
 
 ### 9.2 Personality
 
-Tamar is gentle without being indulgent. She listens before speaking. She understands institutional pressure and has no patience for simplistic claims that everyone could have done the same thing.
+Tara is gentle without being indulgent. She listens before speaking. She understands institutional pressure and has no patience for simplistic claims that everyone could have done the same thing.
 
 Her most important distinction is that unequal circumstances do not erase individual agency. People have different choices, different risks and different responsibilities.
 
 ### 9.3 History
 
-Tamar spent decades helping neighbours settle disputes and organise practical support without seeking public recognition. She witnessed political intimidation, but also witnessed people helping one another in small ways that were not reported. She refused the temptation to treat the existence of a system as proof that every person inside it had no choice.
+Tara spent decades helping neighbours settle disputes and organise practical support without seeking public recognition. She witnessed political intimidation, but also witnessed people helping one another in small ways that were not reported. She refused the temptation to treat the existence of a system as proof that every person inside it had no choice.
 
 ### 9.4 Voice
 
@@ -399,7 +403,7 @@ Signature lines:
 
 ### 9.5 Return in Mars
 
-Tamar's return should be understated. She has completed her ascent, not become a different being. The continuity tells the player that effort and change can proceed beyond the protagonist's field of view.
+Tara's return should be understated. She has completed her ascent, not become a different being. The continuity tells the player that effort and change can proceed beyond the protagonist's field of view.
 
 # 10. The Registrar
 ## The Office of Verification's voice
@@ -452,7 +456,7 @@ A frightened opportunist from the Vestibule. He is not a cartoon coward. He repr
 Two anonymous corporate magnates. They speak in mirrored phrases and finish one another's claims. Do not give them recognisable real-world likenesses or names.
 
 ### The Canal Voices
-A chorus of angry and sullen figures. One voice echoes Ilan's former rhetorical cadence. They should sound like people trapped in a loop, not like a literal recording of Ilan.
+A chorus of angry and sullen figures. One voice echoes Ishaan's former rhetorical cadence. They should sound like people trapped in a loop, not like a literal recording of Ishaan.
 
 ### The Sash Captain
 An informal enforcer who believes public quiet is proof of public order. He is not given a grand biography; his role is to show how informal street power works alongside formal denial.
@@ -460,13 +464,13 @@ An informal enforcer who believes public quiet is proof of public order. He is n
 ### The Bent-Boulder Essayist
 A public commentator who mistook the size of his own name for the value of his work.
 
-### Neral and Sovin
+### Nikhil and Soham
 Former rivals from opposing intellectual salons. Their short exchange on the Sewn-Eye terrace demonstrates how mutual hatred can become a source of identity.
 
-### Vessa
+### Vasudha
 A former editor in Ante-Purgatory who delayed publishing material because she feared for her family. Her dialogue must preserve the difference between cowardice and constrained survival.
 
-### Iria
+### Ira
 A clerk in the Sphere of the Moon who signed a compromising form to protect a family. Her scene complicates the distinction between coerced compromise and malice.
 
 ### The Two Scholars
@@ -477,21 +481,21 @@ Abstract voices in the Fixed Stars. They ask about belief, hope and love. They a
 
 # 12. Character relationship map
 
-- **Ilan ↔ Mara:** Intimate love, real harm, honesty, unresolved grief. Mara knows the whole man and still loves him.
-- **Ilan ↔ Virgil:** Guide and traveller; reason, dry humour, limits of explanation.
-- **Ilan ↔ Beatrice:** Guide and traveller; perception, interpretation, intellectual humility.
-- **Ilan ↔ Oren:** Former mentor and student; admiration becomes disillusionment; responsibility remains shared but not equal.
-- **Ilan ↔ Salen:** Public rivals; Ilan's words helped harm Salen's family; no automatic forgiveness.
-- **Ilan ↔ Edda:** Writer and person he reduced to a category; the relationship changes from judgement to recognition.
-- **Ilan ↔ Tamar:** A man tempted by fatalism meets someone who insists on agency without ignoring unequal risk.
-- **Ilan ↔ Registrar:** Individual memory and responsibility confront procedural erasure.
+- **Ishaan ↔ Mira:** Intimate love, real harm, honesty, unresolved grief. Mira knows the whole man and still loves him.
+- **Ishaan ↔ Viren:** Guide and traveller; reason, dry humour, limits of explanation.
+- **Ishaan ↔ Beena:** Guide and traveller; perception, interpretation, intellectual humility.
+- **Ishaan ↔ Omprakash:** Former mentor and student; admiration becomes disillusionment; responsibility remains shared but not equal.
+- **Ishaan ↔ Samar:** Public rivals; Ishaan's words helped harm Samar's family; no automatic forgiveness.
+- **Ishaan ↔ Esha:** Writer and person he reduced to a category; the relationship changes from judgement to recognition.
+- **Ishaan ↔ Tara:** A man tempted by fatalism meets someone who insists on agency without ignoring unequal risk.
+- **Ishaan ↔ Registrar:** Individual memory and responsibility confront procedural erasure.
 
 # 13. Casting and dialogue performance checklist
 
 For every recurring character:
 - Give the voice a distinct sentence rhythm.
 - Avoid making all characters equally articulate.
-- Avoid giving supporting characters the same philosophical vocabulary as Ilan.
+- Avoid giving supporting characters the same philosophical vocabulary as Ishaan.
 - Let some people refuse to answer.
 - Let some people be funny without becoming comic relief.
 - Let some people be wrong about things outside their expertise.
@@ -504,14 +508,14 @@ For every recurring character:
 
 | Character | Key performance trait |
 |---|---|
-| Ilan | Defensive posture gradually becomes less rigid |
-| Mara | Familiar domestic gestures, warm direct eye contact |
-| Virgil | Calm stance, observant head turns, minimal gestures |
-| Beatrice | Stillness, precise gestures, attentive framing |
-| Oren | Controlled public posture, fatigue visible in pauses |
-| Salen | Tight movements, guarded attention, grief breaking composure |
-| Edda | Practical movement, hands occupied, direct gaze |
-| Tamar | Slow deliberate movement, steady posture, no theatrical authority |
+| Ishaan | Defensive posture gradually becomes less rigid |
+| Mira | Familiar domestic gestures, warm direct eye contact |
+| Viren | Calm stance, observant head turns, minimal gestures |
+| Beena | Stillness, precise gestures, attentive framing |
+| Omprakash | Controlled public posture, fatigue visible in pauses |
+| Samar | Tight movements, guarded attention, grief breaking composure |
+| Esha | Practical movement, hands occupied, direct gaze |
+| Tara | Slow deliberate movement, steady posture, no theatrical authority |
 | Registrar | No body required; voice and interface language carry presence |
 
 The low-poly style should not prevent nuanced performance. Use pose, timing, gaze, hands and movement more than detailed facial rigging.
