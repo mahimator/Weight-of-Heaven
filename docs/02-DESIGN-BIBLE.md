@@ -4,7 +4,7 @@
 **Document:** WH-DB-001  
 **Version:** 1.2  
 **Status:** Art-direction baseline  
-**Companion documents:** [SRS](01-SRS.md) · [Narrative Bible](03-NARRATIVE.md) · [Level Design](04-LEVEL-DESIGN.md) · [Character Sketches](05-CHARACTER-SKETCHES.md) · [Screenplay](06-SCREENPLAY.md) · [Historical Reference Register](07-HISTORICAL-REFERENCE-REGISTER.md)
+**Companion documents:** [SRS](01-SRS.md) · [Narrative Bible](03-NARRATIVE.md) · [Level Design](04-LEVEL-DESIGN.md) · [Character Sketches](05-CHARACTER-SKETCHES.md) · [Screenplay](06-SCREENPLAY.md) · [Historical Reference Register](07-HISTORICAL-REFERENCE-REGISTER.md) · [Asset Procurement](../assets/procurement.md)
 
 ---
 
