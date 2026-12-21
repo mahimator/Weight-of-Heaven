@@ -349,6 +349,8 @@ Edda received ration bags distributed under the Republic's targeted welfare prog
 
 Edda does not deny that the programme was used for political loyalty. She refuses to let Ilan pretend that her need was a political endorsement.
 
+**Continuity:** Her appearance in the Feast of Crumbs is an echo of a living-world moment, not her literal placement among the condemned. Her later appearance in Sphere 6 is her soul. This distinction is essential: the game must not imply that accepting food under economic pressure is itself a sin.
+
 ### 8.4 Voice
 
 Practical, dry, direct. She uses household and work examples. She does not deliver an academic rebuttal.
