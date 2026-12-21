@@ -2,7 +2,7 @@
 ## Level Design Document: World Structure, Locations, Interactions and Progression
 
 **Document:** WH-LD-001  
-**Version:** 1.0  
+**Version:** 1.1  
 **Status:** Structural level-design baseline  
 **Companion:** SRS WH-SRS-001 and Narrative WH-NAR-001
 
