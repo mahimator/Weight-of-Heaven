@@ -2,9 +2,10 @@
 ## Software Requirements Specification (SRS)
 
 **Document:** WH-SRS-001  
-**Version:** 1.0  
+**Version:** 1.1  
 **Status:** Baseline specification for pre-production  
-**Project:** Weight-of-Heaven  
+**Project:** Weight-of-Heaven
+**Narrative sources:** [Narrative Bible](03-NARRATIVE.md) · [Character Sketches](05-CHARACTER-SKETCHES.md) · [Level Design](04-LEVEL-DESIGN.md) · [Screenplay](06-SCREENPLAY.md) · [Historical Reference Register](07-HISTORICAL-REFERENCE-REGISTER.md)  
 **Engine:** Godot 4.x  
 **Primary language:** GDScript  
 **Target platforms:** Windows, macOS, Linux  
@@ -77,18 +78,19 @@ The following decisions are approved project direction:
 
 ### 2.3 Decisions not yet fixed
 
-Do not silently invent or hard-code the following:
-- Final protagonist name, age, nationality, history and specific sins.
-- Wife's name, detailed appearance, personal history and exact dialogue.
-- Names and biographies of supporting characters.
-- Final fictional polity, geography, factions and political institutions.
-- Exact chapter count and final level names.
-- Exact weapon or defensive tool, if any.
-- Final puzzle solutions and all optional collectible content.
-- Final soundtrack, licensed assets and voice cast.
-- Final game title trademark clearance.
+The narrative baseline is now defined in the companion documents. Do not revert to the earlier placeholders for the protagonist, wife, recurring cast, fictional country, capital, institutions or canonical locations.
 
-Use data-driven content and clearly labelled placeholders until these decisions are approved.
+The following implementation and production decisions remain open:
+- Exact Godot minor version and rendering fallback policy.
+- Final dialogue engine or structured resource format.
+- Exact puzzle solutions and all optional discoveries.
+- Detailed coordinate maps, room dimensions and final object transforms.
+- Exact defensive or combat tool, if any.
+- Final soundtrack, licensed assets, casting and voice-recording plan.
+- Final game title trademark clearance.
+- Native-language reviewer and translation approval for each original poetic passage.
+
+Use the Narrative Bible for story canon, Character Sketches for character canon, Level Design for spatial implementation, Screenplay for dialogue and the Historical Reference Register for creator-facing historical research. Do not create conflicting copies of those decisions in code comments or scene-local notes.
 
 ## 3. Target platforms and technical stack
 
@@ -357,7 +359,11 @@ Separate four state categories:
 
 Do not collapse these into one morality number.
 
-Dialogue data should be external to gameplay scripts. Evaluate Ink or a custom JSON/resource-based system in a prototype. Choose based on localisation support, tooling, Godot integration, testability and ease of authoring.
+Dialogue data must be authored from [06-SCREENPLAY.md](06-SCREENPLAY.md), which is the single source of truth for all spoken lines, branches, lyrics, poems, public-address fragments and cinematic speech. The [Level Design](04-LEVEL-DESIGN.md) document owns scene placement, triggers and spatial dependencies. Character voice and performance rules live in [Character Sketches](05-CHARACTER-SKETCHES.md). Do not duplicate dialogue in scene scripts, character dossiers or level notes.
+
+Each screenplay scene has a stable scene ID. Runtime dialogue data must reference that ID and store node IDs, speaker IDs, text, timing, choice options, conditions, effects, audio cues, subtitle variants and translation metadata as structured content. The selected Virgil and Beatrice display names are presentation variables only.
+
+Evaluate Ink or a custom JSON/resource-based system in a prototype. Choose based on localisation support, tooling, Godot integration, testability, conditional branching, subtitle timing and ease of authoring. The format must support non-Latin scripts, font fallback, right-to-left text where required for Persian, and a plain Romanised performance aid without treating transliteration as the original text.
 
 ## 13. Guide portrait customisation
 
