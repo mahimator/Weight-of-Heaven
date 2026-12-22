@@ -184,11 +184,11 @@ mesh = SubResource("GateLintelMesh")
 material_override = SubResource("GateMaterial")
 
 [node name="Banner" type="StaticBody3D" parent="."]
-position = Vector3(0, 4.65, -7.2)
+position = Vector3(0, 3.55, -7.2)
 script = ExtResource("2_stateful_interactable")
 interaction_id = "kajalvan_banner"
 display_name = "Examine the banner"
-interaction_distance = 3.0
+interaction_distance = 4.0
 interaction_method = "inspect"
 inspection_description = "Watch how the wind moves it."
 action = 0
