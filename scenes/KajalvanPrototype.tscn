@@ -219,7 +219,7 @@ mesh = SubResource("DoorMesh")
 material_override = SubResource("DoorMaterial")
 
 [node name="GateLatch" type="StaticBody3D" parent="."]
-position = Vector3(-1.55, 1.2, -7.0)
+position = Vector3(-1.95, 1.2, -7.0)
 script = ExtResource("2_stateful_interactable")
 interaction_id = "kajalvan_gate_latch"
 display_name = "Operate the gate latch"
