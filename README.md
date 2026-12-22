@@ -53,6 +53,16 @@ blender --background --python tools/asset-build/reexport_characters.py
 
 Then reopen Godot and let it reimport the corrected GLBs. See the asset audit for the exact issue and acceptance checks.
 
+### Generating the environment starter kit
+
+The modular environment kit is generated separately:
+
+```bash
+blender --background --python tools/asset-build/build_environment_kit.py
+```
+
+This creates 12 editable source modules and GLB exports under `assets/models/environments/`. These are starter modules, not completed chapter environments.
+
 ## Documentation
 
 - [Software Requirements Specification](docs/01-SRS.md)
