@@ -6,8 +6,9 @@ Consistent human scale across all models.
 import bpy, bmesh, math, os
 from mathutils import Vector
 
-ROOT = '/Users/madhavtrivedi/weight-of-heaven/models'
-CHAR = os.path.join(ROOT, "characters")
+PROJECT_ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
+CHAR_SOURCE = os.path.join(PROJECT_ROOT, "assets", "models", "characters", "source")
+CHAR_EXPORTS = os.path.join(PROJECT_ROOT, "assets", "models", "characters", "exports")
 H = 1.75
 
 
@@ -212,9 +213,10 @@ def build_char(cid, dn, h, cskin, ccloth):
     bind(me, ao)
     anim_idle(ao, h)
     anim_walk(ao, h)
-    od = os.path.join(CHAR, cid)
-    glb = os.path.join(od, cid + '.glb')
-    blend = os.path.join(od, cid + '.blend')
+    os.makedirs(CHAR_SOURCE, exist_ok=True)
+    os.makedirs(CHAR_EXPORTS, exist_ok=True)
+    glb = os.path.join(CHAR_EXPORTS, cid + '.glb')
+    blend = os.path.join(CHAR_SOURCE, cid + '.blend')
     ao.select_set(True); me.select_set(True)
     bpy.context.view_layer.objects.active = ao
     export_glb(ao, glb)
