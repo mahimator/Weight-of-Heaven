@@ -1,4 +1,4 @@
-[gd_scene load_steps=12 format=3 uid="d6e9f3a1-1111-2222-3333-444455556666"]
+[gd_scene load_steps=15 format=3 uid="d6e9f3a1-1111-2222-3333-444455556666"]
 
 [ext_resource type="Script" path="res://scripts/player/PlayerController.gd" id="1_player_controller"]
 [ext_resource type="Script" path="res://scripts/camera/CameraDirector.gd" id="2_camera_director"]
