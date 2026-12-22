@@ -95,7 +95,10 @@ func start_dialogue(scene_id: String, dialogue_script: String) -> bool:
 func _input(event: InputEvent) -> void:
 	if not _active:
 		return
-	if event.is_action_pressed("ui_accept") or event.is_action_pressed("interact"):
+	if event.is_action_pressed("ui_cancel"):
+		_end_dialogue()
+		get_viewport().set_input_as_handled()
+	elif event.is_action_pressed("ui_accept") or event.is_action_pressed("interact"):
 		_advance()
 		get_viewport().set_input_as_handled()
 
