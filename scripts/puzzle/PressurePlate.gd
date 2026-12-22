@@ -18,7 +18,9 @@ var _original_mesh_position: Vector3
 func _ready() -> void:
 	_mesh = get_node_or_null(mesh_path) as MeshInstance3D
 	if not _mesh:
-		_mesh = find_child("*", true, false) as MeshInstance3D
+		var mesh_nodes := find_children("*", "MeshInstance3D", true, false)
+		if not mesh_nodes.is_empty():
+			_mesh = mesh_nodes[0] as MeshInstance3D
 	if _mesh:
 		_original_mesh_position = _mesh.position
 
