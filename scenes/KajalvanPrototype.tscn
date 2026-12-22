@@ -1,17 +1,16 @@
-[gd_scene load_steps=33 format=3]
+[gd_scene load_steps=28 format=3]
 
 [ext_resource type="PackedScene" path="res://scenes/Player.tscn" id="1_player"]
-[ext_resource type="Script" path="res://scripts/interaction/PhysicalObject.gd" id="2_physical_object"]
-[ext_resource type="Script" path="res://scripts/puzzle/PressurePlate.gd" id="3_pressure_plate"]
-[ext_resource type="Script" path="res://scripts/puzzle/PuzzleDoor.gd" id="4_puzzle_door"]
-[ext_resource type="Script" path="res://scripts/puzzle/PuzzleGate.gd" id="5_puzzle_gate"]
-[ext_resource type="Script" path="res://scripts/ui/InteractionPromptUI.gd" id="6_interaction_prompt"]
-[ext_resource type="PackedScene" path="res://assets/models/props/exports/RockCluster.glb" id="7_rock_cluster"]
-[ext_resource type="PackedScene" path="res://assets/models/props/exports/DeadBranches.glb" id="8_dead_branches"]
-[ext_resource type="PackedScene" path="res://assets/models/props/exports/Roots.glb" id="9_roots"]
-[ext_resource type="PackedScene" path="res://assets/models/props/exports/SmallDebris.glb" id="10_debris"]
-[ext_resource type="PackedScene" path="res://assets/models/mechanisms/exports/INT-003_GateLatch.glb" id="11_gate_latch"]
-[ext_resource type="PackedScene" path="res://assets/models/mechanisms/exports/INT-002_MovingBanner.glb" id="12_moving_banner"]
+[ext_resource type="Script" path="res://scripts/interaction/StatefulInteractable.gd" id="2_stateful_interactable"]
+[ext_resource type="Script" path="res://scripts/puzzle/PuzzleDoor.gd" id="3_puzzle_door"]
+[ext_resource type="Script" path="res://scripts/ui/InteractionPromptUI.gd" id="4_interaction_prompt"]
+[ext_resource type="PackedScene" path="res://assets/models/props/exports/DeadBranches.glb" id="5_dead_branches"]
+[ext_resource type="PackedScene" path="res://assets/models/props/exports/Roots.glb" id="6_roots"]
+[ext_resource type="PackedScene" path="res://assets/models/props/exports/RockCluster.glb" id="7_rocks"]
+[ext_resource type="PackedScene" path="res://assets/models/props/exports/SmallDebris.glb" id="8_debris"]
+[ext_resource type="PackedScene" path="res://assets/models/mechanisms/exports/INT-003_GateLatch.glb" id="9_gate_latch"]
+[ext_resource type="PackedScene" path="res://assets/models/mechanisms/exports/INT-002_MovingBanner.glb" id="10_banner"]
+[ext_resource type="Script" path="res://scripts/world/BannerWind.gd" id="11_banner_wind"]
 
 [sub_resource type="Environment" id="Environment_kajalvan"]
 background_mode = 2
@@ -72,25 +71,11 @@ size = Vector3(2.55, 3.2, 0.34)
 albedo_color = Color(0.16, 0.12, 0.12, 1)
 roughness = 1.0
 
-[sub_resource type="BoxShape3D" id="PlateShape"]
-size = Vector3(1.2, 0.25, 1.2)
+[sub_resource type="BoxShape3D" id="BannerShape"]
+size = Vector3(2.2, 1.5, 0.3)
 
-[sub_resource type="BoxMesh" id="PlateMesh"]
-size = Vector3(1.2, 0.16, 1.2)
-
-[sub_resource type="StandardMaterial3D" id="PlateMaterial"]
-albedo_color = Color(0.31, 0.27, 0.24, 1)
-roughness = 0.95
-
-[sub_resource type="BoxShape3D" id="WeightShape"]
-size = Vector3(0.72, 0.72, 0.72)
-
-[sub_resource type="BoxMesh" id="PlinthMesh"]
-size = Vector3(0.7, 0.22, 0.7)
-
-[sub_resource type="StandardMaterial3D" id="PlinthMaterial"]
-albedo_color = Color(0.24, 0.2, 0.18, 1)
-roughness = 1.0
+[sub_resource type="BoxShape3D" id="LatchShape"]
+size = Vector3(0.9, 1.15, 0.6)
 
 [node name="KajalvanPrototype" type="Node3D"]
 
@@ -126,7 +111,7 @@ position = Vector3(0, 1.8, 0)
 mesh = SubResource("TreeTrunkMesh")
 material_override = SubResource("TreeMaterial")
 
-[node name="Branches" parent="TreeWest" instance=ExtResource("8_dead_branches")]
+[node name="Branches" parent="TreeWest" instance=ExtResource("5_dead_branches")]
 position = Vector3(0.05, 3.0, 0.0)
 scale = Vector3(2.2, 2.2, 2.2)
 
@@ -139,7 +124,7 @@ position = Vector3(0, 1.8, 0)
 mesh = SubResource("TreeTrunkMesh")
 material_override = SubResource("TreeMaterial")
 
-[node name="Branches" parent="TreeEast" instance=ExtResource("8_dead_branches")]
+[node name="Branches" parent="TreeEast" instance=ExtResource("5_dead_branches")]
 position = Vector3(-0.1, 3.0, 0.0)
 rotation_degrees = Vector3(0, 35, 15)
 scale = Vector3(2.6, 2.6, 2.6)
@@ -153,28 +138,28 @@ position = Vector3(0, 1.8, 0)
 mesh = SubResource("TreeTrunkMesh")
 material_override = SubResource("TreeMaterial")
 
-[node name="Branches" parent="TreeSouthWest" instance=ExtResource("8_dead_branches")]
+[node name="Branches" parent="TreeSouthWest" instance=ExtResource("5_dead_branches")]
 position = Vector3(0, 3.0, 0)
 scale = Vector3(2.0, 2.0, 2.0)
 
-[node name="RootsWest" parent="." instance=ExtResource("9_roots")]
+[node name="RootsWest" parent="." instance=ExtResource("6_roots")]
 position = Vector3(-4.2, 0.05, -1.8)
 scale = Vector3(1.8, 1.8, 1.8)
 
-[node name="RootsEast" parent="." instance=ExtResource("9_roots")]
+[node name="RootsEast" parent="." instance=ExtResource("6_roots")]
 position = Vector3(4.4, 0.05, -2.4)
 rotation_degrees = Vector3(0, 90, 0)
 scale = Vector3(2.0, 2.0, 2.0)
 
-[node name="RockWest" parent="." instance=ExtResource("7_rock_cluster")]
+[node name="RockWest" parent="." instance=ExtResource("7_rocks")]
 position = Vector3(-3.8, 0.05, -7.0)
 scale = Vector3(1.8, 1.8, 1.8)
 
-[node name="RockEast" parent="." instance=ExtResource("7_rock_cluster")]
+[node name="RockEast" parent="." instance=ExtResource("7_rocks")]
 position = Vector3(4.0, 0.05, -10.0)
 scale = Vector3(2.0, 2.0, 2.0)
 
-[node name="Debris" parent="." instance=ExtResource("10_debris")]
+[node name="Debris" parent="." instance=ExtResource("8_debris")]
 position = Vector3(-2.9, 0.05, 5.7)
 scale = Vector3(1.6, 1.6, 1.6)
 
@@ -196,13 +181,29 @@ position = Vector3(0, 4.0, 0)
 mesh = SubResource("GateLintelMesh")
 material_override = SubResource("GateMaterial")
 
-[node name="Banner" parent="GateFrame" instance=ExtResource("12_moving_banner")]
-position = Vector3(0, 4.65, 0.05)
+[node name="Banner" type="StaticBody3D" parent="."]
+position = Vector3(0, 4.65, -7.2)
+script = ExtResource("2_stateful_interactable")
+interaction_id = "kajalvan_banner"
+display_name = "Examine the banner"
+interaction_distance = 3.0
+interaction_method = "inspect"
+inspection_description = "Watch how the wind moves it."
+action = 0
+set_flag = "kajalvan_banner_observed"
+
+[node name="WindMotion" type="Node3D" parent="Banner"]
+script = ExtResource("11_banner_wind")
+
+[node name="Model" parent="Banner/WindMotion" instance=ExtResource("10_banner")]
 scale = Vector3(2.0, 2.0, 2.0)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Banner"]
+shape = SubResource("BannerShape")
 
 [node name="PuzzleDoor" type="StaticBody3D" parent="."]
 position = Vector3(0, 1.6, -7.5)
-script = ExtResource("4_puzzle_door")
+script = ExtResource("3_puzzle_door")
 puzzle_id = "kajalvan_gate"
 open_distance = 3.4
 open_speed = 2.0
@@ -215,107 +216,23 @@ shape = SubResource("DoorShape")
 mesh = SubResource("DoorMesh")
 material_override = SubResource("DoorMaterial")
 
-[node name="GateLatch" parent="PuzzleDoor" instance=ExtResource("11_gate_latch")]
-position = Vector3(0, 0.0, 0.24)
+[node name="GateLatch" type="StaticBody3D" parent="."]
+position = Vector3(-1.55, 1.2, -7.0)
+script = ExtResource("2_stateful_interactable")
+interaction_id = "kajalvan_gate_latch"
+display_name = "Operate the gate latch"
+interaction_distance = 2.5
+interaction_method = "operate"
+action = 1
+puzzle_to_complete = "kajalvan_gate"
+required_flag = "kajalvan_banner_observed"
+blocked_display_name = "The latch is caught. Examine the banner first."
+
+[node name="LatchModel" parent="GateLatch" instance=ExtResource("9_gate_latch")]
 scale = Vector3(1.3, 1.3, 1.3)
 
-[node name="PlateA" type="Area3D" parent="."]
-position = Vector3(-2.0, 0.12, -3.9)
-script = ExtResource("3_pressure_plate")
-puzzle_id = "kajalvan_gate"
-component_id = "stone_a"
-required_object_id = "weight_a"
-
-[node name="Mesh" type="MeshInstance3D" parent="PlateA"]
-mesh = SubResource("PlateMesh")
-material_override = SubResource("PlateMaterial")
-
-[node name="CollisionShape3D" type="CollisionShape3D" parent="PlateA"]
-shape = SubResource("PlateShape")
-
-[node name="PlateB" type="Area3D" parent="."]
-position = Vector3(0.0, 0.12, -3.9)
-script = ExtResource("3_pressure_plate")
-puzzle_id = "kajalvan_gate"
-component_id = "stone_b"
-required_object_id = "weight_b"
-
-[node name="Mesh" type="MeshInstance3D" parent="PlateB"]
-mesh = SubResource("PlateMesh")
-material_override = SubResource("PlateMaterial")
-
-[node name="CollisionShape3D" type="CollisionShape3D" parent="PlateB"]
-shape = SubResource("PlateShape")
-
-[node name="PlateC" type="Area3D" parent="."]
-position = Vector3(2.0, 0.12, -3.9)
-script = ExtResource("3_pressure_plate")
-puzzle_id = "kajalvan_gate"
-component_id = "stone_c"
-required_object_id = "weight_c"
-
-[node name="Mesh" type="MeshInstance3D" parent="PlateC"]
-mesh = SubResource("PlateMesh")
-material_override = SubResource("PlateMaterial")
-
-[node name="CollisionShape3D" type="CollisionShape3D" parent="PlateC"]
-shape = SubResource("PlateShape")
-
-[node name="WeightA" type="StaticBody3D" parent="."]
-position = Vector3(-2.0, 0.38, 2.0)
-script = ExtResource("2_physical_object")
-interaction_id = "weight_a"
-display_name = "Stone weight"
-interaction_distance = 2.25
-interaction_method = "pickup"
-object_id = "weight_a"
-mass = 2.0
-
-[node name="Model" parent="WeightA" instance=ExtResource("7_rock_cluster")]
-scale = Vector3(1.15, 1.15, 1.15)
-
-[node name="CollisionShape3D" type="CollisionShape3D" parent="WeightA"]
-shape = SubResource("WeightShape")
-
-[node name="WeightB" type="StaticBody3D" parent="."]
-position = Vector3(0.0, 0.38, 4.0)
-script = ExtResource("2_physical_object")
-interaction_id = "weight_b"
-display_name = "Stone weight"
-interaction_distance = 2.25
-interaction_method = "pickup"
-object_id = "weight_b"
-mass = 2.0
-
-[node name="Model" parent="WeightB" instance=ExtResource("7_rock_cluster")]
-scale = Vector3(1.15, 1.15, 1.15)
-
-[node name="CollisionShape3D" type="CollisionShape3D" parent="WeightB"]
-shape = SubResource("WeightShape")
-
-[node name="WeightC" type="StaticBody3D" parent="."]
-position = Vector3(2.0, 0.38, 2.0)
-script = ExtResource("2_physical_object")
-interaction_id = "weight_c"
-display_name = "Stone weight"
-interaction_distance = 2.25
-interaction_method = "pickup"
-object_id = "weight_c"
-mass = 2.0
-
-[node name="Model" parent="WeightC" instance=ExtResource("7_rock_cluster")]
-scale = Vector3(1.15, 1.15, 1.15)
-
-[node name="CollisionShape3D" type="CollisionShape3D" parent="WeightC"]
-shape = SubResource("WeightShape")
-
-[node name="PuzzleGate" type="Node3D" parent="."]
-script = ExtResource("5_puzzle_gate")
-puzzle_id = "kajalvan_gate"
-plate_a = NodePath("../PlateA")
-plate_b = NodePath("../PlateB")
-plate_c = NodePath("../PlateC")
-door = NodePath("../PuzzleDoor")
+[node name="CollisionShape3D" type="CollisionShape3D" parent="GateLatch"]
+shape = SubResource("LatchShape")
 
 [node name="Player" parent="." instance=ExtResource("1_player")]
 position = Vector3(0, 0.92, 9.0)
@@ -324,4 +241,4 @@ position = Vector3(0, 0.92, 9.0)
 position = Vector3(0, 0.92, 9.0)
 
 [node name="InteractionPromptUI" type="CanvasLayer" parent="."]
-script = ExtResource("6_interaction_prompt")
+script = ExtResource("4_interaction_prompt")
