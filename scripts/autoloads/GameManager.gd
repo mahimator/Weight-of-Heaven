@@ -19,7 +19,9 @@ func _ready() -> void:
 func register_player(player: Node3D) -> void:
 	current_player = player
 	if is_instance_valid(player):
-		current_scene_path = player.scene_file_path
+		var active_scene := get_tree().current_scene
+		if active_scene and not active_scene.scene_file_path.is_empty():
+			current_scene_path = active_scene.scene_file_path
 
 func unregister_player(player: Node3D) -> void:
 	if current_player == player:
