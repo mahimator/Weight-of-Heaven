@@ -1,75 +1,73 @@
 extends Node
 class_name PhysicalInventory
 
-## PhysicalInventory - carried-object management (SRS Section 8).
-##
-## The inventory is not a grid-based RPG inventory. Categories:
-##   1. Carried objects: held or visibly attached to the protagonist.
-##   2. Quest objects: important objects used in progression.
-##   3. Recorded discoveries: journal entries (no physical carriage).
-##
-## For ordinary held objects, use a controlled attachment transform rather
-## than unrestricted rigid-body simulation (SRS Section 7.3).
+## One visible carried object at a time. Collision is disabled while held and
+## restored after dropping so held objects cannot activate floor puzzles.
 
 @export_group("Attachment")
 @export var hand_node_path: NodePath = NodePath("")
 
-var _carried_object: PhysicalObject = null
-var _original_parent: Node = null
+var _carried_object: PhysicalObject
+var _original_parent: Node
 var _original_transform: Transform3D
-var _attach_marker: Node3D = null
+var _attach_marker: Node3D
+var _saved_collision_layer: int = 1
+var _saved_collision_mask: int = 1
 
 func _ready() -> void:
 	if hand_node_path != NodePath(""):
-		var node = get_node_or_null(hand_node_path)
-		if node is Node3D:
-			_attach_marker = node
+		_attach_marker = get_node_or_null(hand_node_path) as Node3D
 
 func pick_up(obj: PhysicalObject) -> bool:
-	if _carried_object:
-		push_warning("PhysicalInventory: already carrying %s" % _carried_object.interaction_id)
-		return false
-	if not obj or not obj.is_available():
+	if _carried_object or not is_instance_valid(obj) or not obj.is_available():
 		return false
 
 	_original_parent = obj.get_parent()
 	_original_transform = obj.global_transform
+	if obj is CollisionObject3D:
+		var collision_object := obj as CollisionObject3D
+		_saved_collision_layer = collision_object.collision_layer
+		_saved_collision_mask = collision_object.collision_mask
+		collision_object.set_deferred("collision_layer", 0)
+		collision_object.set_deferred("collision_mask", 0)
 
-	if _original_parent:
-		_original_parent.remove_child(obj)
-	add_child(obj)
-
+	obj.reparent(self, true)
 	if _attach_marker:
 		obj.global_transform = _attach_marker.global_transform
 	else:
-		var owner = get_owner() or get_parent()
-		if owner is Node3D:
-			obj.global_position = owner.global_position
+		obj.global_transform = _owner_transform()
 
 	_carried_object = obj
-	EventBus.player_pickup.emit(obj.get_interaction_id())
 	obj._set_carried(true)
+	EventBus.player_pickup.emit(obj.get_interaction_id())
 	return true
 
 func drop_at(transform: Transform3D = Transform3D.IDENTITY) -> bool:
-	if not _carried_object:
+	if not is_instance_valid(_carried_object):
 		return false
-	var obj = _carried_object
 
-	if transform == Transform3D.IDENTITY:
-		transform = _attach_marker.global_transform if _attach_marker else _owner_transform()
+	var obj := _carried_object
+	var destination := transform
+	if destination == Transform3D.IDENTITY:
+		if _attach_marker:
+			destination = _attach_marker.global_transform
+		else:
+			destination = _owner_transform()
 
-	obj.global_transform = transform
-	remove_child(obj)
+	var parent := _original_parent
+	if not is_instance_valid(parent):
+		parent = get_tree().current_scene
+	if not is_instance_valid(parent):
+		return false
 
-	var scene = get_tree().get_current_scene()
-	if _original_parent:
-		_original_parent.add_child(obj)
-	elif scene:
-		scene.add_child(obj)
-
-	EventBus.player_drop.emit(obj.get_interaction_id())
+	obj.reparent(parent, true)
+	obj.global_transform = destination
 	obj._set_carried(false)
+
+	if obj is CollisionObject3D:
+		var collision_object := obj as CollisionObject3D
+		collision_object.set_deferred("collision_layer", _saved_collision_layer)
+		collision_object.set_deferred("collision_mask", _saved_collision_mask)
 
 	if obj.persist_state and obj.object_id != "":
 		SaveManager.set_object_state(obj.object_id, {
@@ -78,34 +76,32 @@ func drop_at(transform: Transform3D = Transform3D.IDENTITY) -> bool:
 			"owner": "world"
 		})
 
+	EventBus.player_drop.emit(obj.get_interaction_id())
 	_carried_object = null
 	_original_parent = null
 	return true
 
 func drop() -> bool:
-	if not _carried_object or not _attach_marker:
+	if not _carried_object:
 		return false
-	var forward = -_attach_marker.global_transform.basis.z
-	var drop_pos = _attach_marker.global_position + forward * 1.5
-	return drop_at(Transform3D(Basis.IDENTITY, drop_pos))
+	var drop_transform := _attach_marker.global_transform if _attach_marker else _owner_transform()
+	drop_transform.origin += -drop_transform.basis.z * 1.4
+	return drop_at(drop_transform)
 
 func get_carried_object() -> PhysicalObject:
 	return _carried_object
 
 func _owner_transform() -> Transform3D:
-	var owner = get_owner() or get_parent()
-	if owner is Node3D:
-		return owner.global_transform
-	return Transform3D.IDENTITY
+	var owner := get_parent() as Node3D
+	return owner.global_transform if owner else global_transform
 
 func is_carrying() -> bool:
-	return _carried_object != null
+	return is_instance_valid(_carried_object)
 
-func rotate_carried(angle_deg: float) -> void:
-	if not _carried_object or not _attach_marker:
+func rotate_carried(angle_degrees: float) -> void:
+	if not is_instance_valid(_carried_object) or not _attach_marker:
 		return
-	_carried_object.global_rotate_object_local(Vector3.UP, deg_to_rad(angle_deg))
+	_carried_object.global_rotate_object_local(Vector3.UP, deg_to_rad(angle_degrees))
 	EventBus.state_changed.emit(_carried_object.get_interaction_id(), {
 		"rotation_y": _carried_object.global_rotation.y
 	})
-
