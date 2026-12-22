@@ -9,9 +9,11 @@ Usage in Blender: exec(open('build_ps1_assets.py').read())
 import bpy, bmesh, math, os
 from mathutils import Vector
 
-ROOT = os.path.dirname(os.path.abspath(__file__))
-CHAR = os.path.join(ROOT, "characters")
-OBJ = os.path.join(ROOT, "objects")
+PROJECT_ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
+CHAR_SOURCE = os.path.join(PROJECT_ROOT, "assets", "models", "characters", "source")
+CHAR_EXPORTS = os.path.join(PROJECT_ROOT, "assets", "models", "characters", "exports")
+MECH_SOURCE = os.path.join(PROJECT_ROOT, "assets", "models", "mechanisms", "source")
+MECH_EXPORTS = os.path.join(PROJECT_ROOT, "assets", "models", "mechanisms", "exports")
 H = 1.75  # consistent human scale (meters)
 
 
@@ -216,9 +218,10 @@ def build_char(cid, dn, h, cskin, ccloth):
     bind(me, ao)
     anim_idle(ao, h)
     anim_walk(ao, h)
-    od = os.path.join(CHAR, cid)
-    glb = os.path.join(od, cid + '.glb')
-    blend = os.path.join(od, cid + '.blend')
+    os.makedirs(CHAR_SOURCE, exist_ok=True)
+    os.makedirs(CHAR_EXPORTS, exist_ok=True)
+    glb = os.path.join(CHAR_EXPORTS, cid + '.glb')
+    blend = os.path.join(CHAR_SOURCE, cid + '.blend')
     ao.select_set(True); me.select_set(True)
     bpy.context.view_layer.objects.active = ao
     export_glb(ao, glb)
@@ -233,9 +236,10 @@ def build_obj(oid, bfn, sub):
     bpy.context.view_layer.objects.active = ob
     bpy.ops.object.origin_set(type='ORIGIN_GEOMETRY', center='BOUNDS')
     ob.data.materials.append(vcol_mat(oid))
-    od = os.path.join(OBJ, sub)
-    glb = os.path.join(od, oid + '.glb')
-    blend = os.path.join(od, oid + '.blend')
+    os.makedirs(MECH_SOURCE, exist_ok=True)
+    os.makedirs(MECH_EXPORTS, exist_ok=True)
+    glb = os.path.join(MECH_EXPORTS, oid + '.glb')
+    blend = os.path.join(MECH_SOURCE, oid + '.blend')
     ob.select_set(True); bpy.context.view_layer.objects.active = ob
     export_glb(ob, glb)
     bpy.ops.wm.save_as_mainfile(filepath=blend)
