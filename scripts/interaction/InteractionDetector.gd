@@ -4,7 +4,7 @@ class_name InteractionDetector
 ## Selects the interactable under the camera reticle, with a proximity fallback.
 
 @export_group("Detection")
-@export var ray_length: float = 4.0
+@export var ray_length: float = 6.0
 @export var proximity_radius: float = 2.75
 @export_flags_3d_physics var ray_collision_mask: int = 1
 
@@ -82,7 +82,7 @@ func _raycast_interactable() -> Interactable:
 
 	var interactable := _find_interactable(result.get("collider"))
 	if interactable and interactable.is_available():
-		if ray_origin.distance_to(interactable.global_position) <= interactable.get_interaction_distance():
+		if global_position.distance_to(interactable.global_position) <= interactable.get_interaction_distance():
 			return interactable
 	return null
 
