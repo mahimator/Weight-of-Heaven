@@ -55,10 +55,11 @@ A Blender generator now exists at `tools/asset-build/build_environment_kit.py`. 
 The Kajalvan prototype uses:
 - the RockCluster, DeadBranches, Roots and SmallDebris prop exports;
 - the MovingBanner and GateLatch mechanism exports;
-- a three-weight physical-object puzzle;
-- three object-specific pressure plates;
-- a gate that opens when all three matching weights are placed;
-- the Player scene, follow camera, interaction prompt and physical inventory.
+- a wind-swaying banner that can be inspected;
+- a gate latch that unlocks after the banner observation is recorded;
+- a sliding gate driven by the puzzle-completion signal;
+- Virgil as an interactable NPC with the opening INF-01-S01 dialogue excerpt;
+- a pausable dialogue panel, Player scene, follow camera and contextual interaction prompt.
 
 The terrain, ground, path, tree trunks and gate frame are currently built from simple Godot primitives. This is an intentional greybox/prototype stage, not a finished environment art pass.
 
