@@ -83,9 +83,19 @@ func load_game(slot: String = "") -> bool:
 
 	var migrated = _migrate(result)
 	save_data = migrated
-	_apply_state(migrated)
-
 	current_slot = target
+
+	var player_data := _get_dict(migrated, "player")
+	var saved_scene := String(player_data.get("scene", ""))
+	if not saved_scene.is_empty() and saved_scene != GameManager.current_scene_path:
+		if ResourceLoader.exists(saved_scene):
+			var packed_scene := ResourceLoader.load(saved_scene) as PackedScene
+			if packed_scene:
+				GameManager.load_scene(packed_scene)
+				call_deferred("_apply_loaded_state", migrated)
+				return true
+
+	_apply_state(migrated)
 	EventBus.load_completed.emit()
 	return true
 
@@ -112,7 +122,7 @@ func _capture_state() -> Dictionary:
 	var player_scene = ""
 	if player:
 		player_pos = player.global_position
-		player_scene = player.scene_file_path if not player.scene_file_path.is_empty() else ""
+		player_scene = GameManager.current_scene_path
 
 	return {
 		"schema_version": SAVE_SCHEMA_VERSION,
@@ -128,6 +138,10 @@ func _capture_state() -> Dictionary:
 		"guides": _get_dict(save_data, "guides"),
 		"ending_state": _get_dict(save_data, "ending_state")
 	}
+
+func _apply_loaded_state(data: Dictionary) -> void:
+	_apply_state(data)
+	EventBus.load_completed.emit()
 
 func _apply_state(data: Dictionary) -> void:
 	var player = GameManager.get_player()
