@@ -21,6 +21,17 @@ func get_display_name() -> String:
 		return blocked_display_name
 	return super.get_display_name()
 
+func _get_availability() -> bool:
+	if not available:
+		return false
+	if action == Action.SET_NARRATIVE_FLAG and not set_flag.is_empty():
+		if bool(SaveManager.get_narrative_flag(set_flag, false)):
+			return false
+	if action == Action.COMPLETE_PUZZLE and not puzzle_to_complete.is_empty():
+		if PuzzleManager.is_complete(puzzle_to_complete):
+			return false
+	return true
+
 func _on_interact() -> bool:
 	if not required_flag.is_empty() and not bool(SaveManager.get_narrative_flag(required_flag, false)):
 		EventBus.audio_play.emit("interaction_blocked", global_position)
