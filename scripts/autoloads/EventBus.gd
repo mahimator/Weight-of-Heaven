@@ -1,5 +1,4 @@
 extends Node
-class_name EventBus
 
 ## EventBus - typed signal hub for loose coupling between systems.
 ##
