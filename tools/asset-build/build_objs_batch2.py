@@ -5,8 +5,9 @@ PS1/PSX style, vertex-shaded, consistent scale, Godot-ready GLB.
 import bpy, bmesh, math, os
 from mathutils import Vector
 
-ROOT = '/Users/madhavtrivedi/weight-of-heaven/models'
-OBJ = os.path.join(ROOT, 'objects')
+PROJECT_ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
+OBJ_SOURCE = os.path.join(PROJECT_ROOT, "assets", "models", "mechanisms", "source")
+OBJ_EXPORTS = os.path.join(PROJECT_ROOT, "assets", "models", "mechanisms", "exports")
 
 
 def reset():
@@ -54,10 +55,10 @@ def build_obj(oid, bfn, sub, color=(0.8, 0.8, 0.8)):
     for p in me.polygons:
         for li in p.loop_indices:
             cl.data[li].color = (*color, 1.0)
-    od = os.path.join(OBJ, sub)
-    os.makedirs(od, exist_ok=True)
-    glb = os.path.join(od, oid + '.glb')
-    blend = os.path.join(od, oid + '.blend')
+    os.makedirs(OBJ_SOURCE, exist_ok=True)
+    os.makedirs(OBJ_EXPORTS, exist_ok=True)
+    glb = os.path.join(OBJ_EXPORTS, oid + '.glb')
+    blend = os.path.join(OBJ_SOURCE, oid + '.blend')
     ob.select_set(True); bpy.context.view_layer.objects.active = ob
     export_glb(ob, glb)
     bpy.ops.wm.save_as_mainfile(filepath=blend)
