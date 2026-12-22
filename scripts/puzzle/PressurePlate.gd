@@ -1,70 +1,56 @@
 extends Area3D
 class_name PressurePlate
 
-## PressurePlate - pressure / weight puzzle component (SRS Section 9.2).
-##
-## A pressure plate that registers when a PhysicalObject (or the player)
-## stands on it. Reports component state to PuzzleManager.
-##
-## Detection polls overlapping bodies each frame so it works for objects
-## moved by transform (carried) as well as physics bodies.
+## Registers only its assigned physical object, or player weight when enabled.
 
 @export_group("Pressure Plate")
 @export var puzzle_id: String = ""
 @export var component_id: String = ""
 @export var required_object_id: String = ""
 @export var accept_player_weight: bool = false
-@export var depression_distance: float = 0.15
+@export var depression_distance: float = 0.08
+@export var mesh_path: NodePath = NodePath("Mesh")
 
 var _pressed: bool = false
-var _original_position: Vector3
 var _mesh: MeshInstance3D
+var _original_mesh_position: Vector3
 
 func _ready() -> void:
-	_original_position = global_position
-	_mesh = get_node_or_null("Mesh")
+	_mesh = get_node_or_null(mesh_path) as MeshInstance3D
+	if not _mesh:
+		_mesh = find_child("*", true, false) as MeshInstance3D
+	if _mesh:
+		_original_mesh_position = _mesh.position
 
-	if puzzle_id != "" and component_id != "":
+	if not puzzle_id.is_empty() and not component_id.is_empty():
 		PuzzleManager.set_component_state(puzzle_id, component_id, false)
 
 func _process(_delta: float) -> void:
-	var satisfy = false
+	var satisfied := false
 	for body in get_overlapping_bodies():
 		if accept_player_weight and body is CharacterBody3D:
-			satisfy = true
-		if required_object_id != "":
-			var phys: Node = body
-			while phys:
-				if phys is PhysicalObject and phys.object_id == required_object_id:
-					satisfy = true
-					break
-				phys = phys.get_owner() or phys.get_parent()
+			satisfied = true
+			break
+		if body is PhysicalObject:
+			var physical := body as PhysicalObject
+			if required_object_id.is_empty() or physical.object_id == required_object_id:
+				satisfied = true
+				break
 
-	if satisfy and not _pressed:
-		_press()
-	elif not satisfy and _pressed:
-		_release()
+	if satisfied and not _pressed:
+		_set_pressed(true)
+	elif not satisfied and _pressed:
+		_set_pressed(false)
 
-func _press() -> void:
-	_pressed = true
+func _set_pressed(value: bool) -> void:
+	_pressed = value
 	if _mesh:
-		_mesh.global_position = _original_position - Vector3(0, depression_distance, 0)
-	PuzzleManager.set_component_state(puzzle_id, component_id, true)
-
-func _release() -> void:
-	_pressed = false
-	if _mesh:
-		_mesh.global_position = _original_position
-	PuzzleManager.set_component_state(puzzle_id, component_id, false)
+		_mesh.position = _original_mesh_position + Vector3(0.0, -depression_distance if value else 0.0, 0.0)
+	if not puzzle_id.is_empty() and not component_id.is_empty():
+		PuzzleManager.set_component_state(puzzle_id, component_id, value)
 
 func is_pressed() -> bool:
 	return _pressed
 
 func reset() -> void:
-	_pressed = false
-	global_position = _original_position
-	if _mesh:
-		_mesh.global_position = _original_position
-	if puzzle_id != "" and component_id != "":
-		PuzzleManager.set_component_state(puzzle_id, component_id, false)
-
+	_set_pressed(false)
