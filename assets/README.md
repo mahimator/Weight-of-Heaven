@@ -5,6 +5,8 @@ This directory contains the project's 3D asset procurement plan and the organise
 
 Start here:
 
+1. [Asset Integration Audit](ASSET_AUDIT.md) — which models have visible geometry, what is wired into the prototype, and what remains unverified.
+
 1. [Procurement Plan](procurement.md) — the full model, environment, prop and interaction shopping list.
 2. Use the stable asset IDs in that document when naming files and recording sources.
 3. Do not mark an item as acquired until it has been imported and tested in Godot.
