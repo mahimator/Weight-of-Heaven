@@ -63,6 +63,20 @@ blender --background --python tools/asset-build/build_environment_kit.py
 
 This creates 12 editable source modules and GLB exports under `assets/models/environments/`. These are starter modules, not completed chapter environments.
 
+### Rebuilding the model library
+
+These commands overwrite matching asset IDs. Run them only when you intentionally want to regenerate those assets:
+
+```bash
+blender --background --python-exit-code 1 --python tools/asset-build/build_ps1_assets.py
+blender --background --python-exit-code 1 --python tools/asset-build/build_chars_batch2.py
+blender --background --python-exit-code 1 --python tools/asset-build/build_objs_batch1.py
+blender --background --python-exit-code 1 --python tools/asset-build/build_objs_batch2.py
+blender --background --python-exit-code 1 --python tools/asset-build/build_shared_props.py
+```
+
+The builders resolve paths relative to the repository and write editable sources and runtime exports into the matching `assets/models/` folders. The character re-export command above repairs the current skeleton-only GLBs; it does not redesign the models.
+
 ## Documentation
 
 - [Software Requirements Specification](docs/01-SRS.md)
