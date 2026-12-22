@@ -1,0 +1,29 @@
+[gd_resource load_steps=3 format=3 uid="dlg-pur-02-s02-0001"]
+
+[ext_resource path="res://scripts/narrative/DialogueNode.gd" type="Script" id="1"]
+
+[resource]
+scene_id = "PUR-02-S02"
+location = "Nimri Ghat"
+start_node_id = "nimri_1"
+
+nodes = [
+    ExtResource("1") {
+        id = "nimri_1"
+        speaker = "First Rival"
+        text = "My object. My side."
+        effects = {}
+    },
+    ExtResource("1") {
+        id = "second_rival"
+        speaker = "Second Rival"
+        text = "Mine too. We held them apart for years."
+        effects = {}
+    },
+    ExtResource("1") {
+        id = "dev_2"
+        speaker = "Dev"
+        text = "Place them together. Remove the faction marks."
+        effects = {"shared_nimri_objects": true}
+    }
+]

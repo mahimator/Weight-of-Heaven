@@ -1,0 +1,113 @@
+[gd_scene load_steps=4 format=3 uid="main-menu-0001"]
+
+[ext_resource path="res://scripts/ui/MenuScript.gd" type="Script" id="1_menu_script"]
+
+[node name="MainMenu" type="Control"]
+
+[node name="MenuScript" type="Node" parent="."]
+script = ExtResource("1_menu_script")
+
+[node name="Background" type="ColorRect" parent="."]
+anchor_left = 0.0
+anchor_right = 1.0
+anchor_top = 0.0
+anchor_bottom = 1.0
+offset_left = 0
+offset_right = 0
+offset_top = 0
+offset_bottom = 0
+color = Color(0.05, 0.05, 0.08, 1.0)
+
+[node name="TitleContainer" type="VBoxContainer" parent="."]
+anchor_left = 0.0
+anchor_right = 1.0
+anchor_top = 0.0
+anchor_bottom = 0.3
+offset_left = 0
+offset_right = 0
+offset_top = 0
+offset_bottom = 0
+alignment = 2
+
+[node name="TitleLabel" type="Label" parent="TitleContainer"]
+text = "The Weight of Heaven"
+anchor_left = 0.0
+anchor_right = 1.0
+offset_left = 0
+offset_right = 0
+offset_top = 60
+offset_bottom = 60
+horizontal_alignment = 2
+custom_font_size = 48
+custom_color = Color(0.9, 0.85, 0.7, 1.0)
+
+[node name="SubtitleLabel" type="Label" parent="TitleContainer"]
+text = "A narrative journey through the three realms"
+anchor_left = 0.0
+anchor_right = 1.0
+offset_left = 0
+offset_right = 0
+offset_top = 0
+offset_bottom = 0
+horizontal_alignment = 2
+custom_font_size = 18
+custom_color = Color(0.7, 0.7, 0.7, 1.0)
+
+[node name="ButtonContainer" type="VBoxContainer" parent="."]
+anchor_left = 0.0
+anchor_right = 1.0
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_left = 0
+offset_right = 0
+offset_top = -100
+offset_bottom = -100
+alignment = 2
+
+[node name="BtnNewGame" type="Button" parent="ButtonContainer"]
+text = "New Game"
+custom_minimum_size = Vector2(240, 50)
+anchor_left = 0.5
+anchor_right = 0.5
+anchor_top = 0.0
+anchor_bottom = 0.0
+offset_left = -120
+offset_right = -120
+offset_top = 0
+offset_bottom = 0
+
+[node name="BtnLoadGame" type="Button" parent="ButtonContainer"]
+text = "Load Game"
+custom_minimum_size = Vector2(240, 50)
+anchor_left = 0.5
+anchor_right = 0.5
+anchor_top = 0.0
+anchor_bottom = 0.0
+offset_left = -120
+offset_right = -120
+offset_top = 60
+offset_bottom = 60
+
+[node name="BtnSettings" type="Button" parent="ButtonContainer"]
+text = "Settings"
+custom_minimum_size = Vector2(240, 50)
+anchor_left = 0.5
+anchor_right = 0.5
+anchor_top = 0.0
+anchor_bottom = 0.0
+offset_left = -120
+offset_right = -120
+offset_top = 120
+offset_bottom = 120
+
+[node name="BtnQuit" type="Button" parent="ButtonContainer"]
+text = "Quit"
+custom_minimum_size = Vector2(240, 50)
+anchor_left = 0.5
+anchor_right = 0.5
+anchor_top = 0.0
+anchor_bottom = 0.0
+offset_left = -120
+offset_right = -120
+offset_top = 180
+offset_bottom = 180

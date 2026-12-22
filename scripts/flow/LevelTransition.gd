@@ -7,17 +7,18 @@ class_name LevelTransition
 ## GameFlowManager.advance_to_next_level().
 
 @export_group("Transition")
-@export var next_level_id: String = ""  # if empty, uses GameFlowManager's next
+@export var next_level_id: String = ""  # specific level ID to load
 @export var require_flag: String = ""   # narrative flag required to pass
 @export var block_message: String = "The way forward is not yet open."
 
 # --- Internal ---
 var _triggered: bool = false
+var _area: Area3D
 
 func _ready() -> void:
-	var area = get_node_or_null("Area")
-	if area:
-		area.body_entered.connect(_on_body_entered)
+	_area = get_node_or_null("Area")
+	if _area:
+		_area.body_entered.connect(_on_body_entered)
 
 func _on_body_entered(body: Node) -> void:
 	if _triggered:
@@ -25,20 +26,15 @@ func _on_body_entered(body: Node) -> void:
 	if body is not CharacterBody3D:
 		return
 
-	# Check requirement
+	# Check requirement flag
 	if require_flag != "" and not NarrativeFlags.is_set(require_flag):
-		# Show block message (could emit to UI)
 		push_warning("LevelTransition: blocked - %s" % block_message)
 		return
 
 	_triggered = true
 
-	var next_level = null
 	if next_level_id != "":
-		# Find the level by ID
-		var all = GameFlowManager.get_current_level()  # placeholder - we need full list
-		# Use GameFlowManager directly
-		GameFlowManager.advance_to_next_level()
+		GameFlowManager.load_level_by_id(next_level_id)
 	else:
 		GameFlowManager.advance_to_next_level()
 

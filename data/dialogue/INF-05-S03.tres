@@ -1,0 +1,92 @@
+[gd_resource load_steps=3 format=3 uid="dlg-inf-05-s03-0001"]
+
+[ext_resource path="res://scripts/narrative/DialogueNode.gd" type="Script" id="1"]
+[ext_resource path="res://scripts/narrative/DialogueChoice.gd" type="Script" id="2"]
+
+[resource]
+scene_id = "INF-05-S03"
+location = "Rakhpaat"
+start_node_id = "brijeshwar_1"
+
+nodes = [
+    ExtResource("1") {
+        id = "brijeshwar_1"
+        speaker = "BRIJESHWAR"
+        text = "You have become difficult to find."
+        effects = {"brijeshwar_confrontation_seen": true}
+    },
+    ExtResource("1") {
+        id = "dev_1"
+        speaker = "DEV"
+        text = "I thought you would be lower."
+        effects = {}
+    },
+    ExtResource("1") {
+        id = "brijeshwar_2"
+        speaker = "BRIJESHWAR"
+        text = "You thought a great many things about where people belonged."
+        effects = {}
+    },
+    ExtResource("1") {
+        id = "dev_2"
+        speaker = "DEV"
+        text = "You taught me how to write."
+        effects = {}
+    },
+    ExtResource("1") {
+        id = "brijeshwar_3"
+        speaker = "BRIJESHWAR"
+        text = "I taught you how to make an argument survive contact with a hostile room."
+        effects = {}
+    },
+    ExtResource("1") {
+        id = "dev_3"
+        speaker = "DEV"
+        text = "You taught me to leave out what weakened the point."
+        effects = {}
+    },
+    ExtResource("1") {
+        id = "brijeshwar_4"
+        speaker = "BRIJESHWAR"
+        text = "I taught you to choose what mattered."
+        effects = {}
+    },
+    ExtResource("1") {
+        id = "dev_4"
+        speaker = "DEV"
+        text = "You told me the dossier was clean."
+        effects = {}
+    },
+    ExtResource("1") {
+        id = "brijeshwar_5"
+        speaker = "BRIJESHWAR"
+        text = "I told you it was credible."
+        effects = {}
+    },
+    ExtResource("1") {
+        id = "choice_own"
+        speaker = "DEV"
+        text = "I own my part of this choice."
+        target_node_id = "brijeshwar_owned"
+        effects = {"owned_dev_harm": true, "accepted_personal_agency": true}
+    },
+    ExtResource("1") {
+        id = "choice_shift"
+        speaker = "DEV"
+        text = "You made me do it."
+        target_node_id = "brijeshwar_shifted"
+        effects = {}
+    },
+    ExtResource("1") {
+        id = "brijeshwar_owned"
+        speaker = "BRIJESHWAR"
+        text = "I am not asking you to forgive me. I am asking you not to make me the only author of what you chose."
+        effects = {}
+    },
+    ExtResource("1") {
+        id = "brijeshwar_shifted"
+        speaker = "BRIJESHWAR"
+        text = "I made my choices. You made yours. We must both live with them."
+        effects = {}
+    }
+]

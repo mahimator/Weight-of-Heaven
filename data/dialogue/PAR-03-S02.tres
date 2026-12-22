@@ -1,0 +1,68 @@
+[gd_resource load_steps=3 format=3 uid="dlg-par-03-s02-0001"]
+
+[ext_resource path="res://scripts/narrative/DialogueNode.gd" type="Script" id="1"]
+[ext_resource path="res://scripts/narrative/DialogueChoice.gd" type="Script" id="2"]
+
+[resource]
+scene_id = "PAR-03-S02"
+location = "Anant Aangan"
+start_node_id = "gayatri_reunion"
+
+nodes = [
+    ExtResource("1") {
+        id = "gayatri_reunion"
+        speaker = "GAYATRI"
+        text = "You have walked far. I am here."
+        effects = {}
+    },
+    ExtResource("1") {
+        id = "dev_2"
+        speaker = "DEV"
+        text = "I do not know if I deserve to stay."
+        effects = {}
+    },
+    ExtResource("1") {
+        id = "gayatri_3"
+        speaker = "GAYATRI"
+        text = "Love is not exoneration. But it is not a verdict either."
+        effects = {}
+    },
+    ExtResource("1") {
+        id = "dev_4"
+        speaker = "DEV"
+        text = "I hurt you. I hurt many."
+        effects = {}
+    },
+    ExtResource("1") {
+        id = "gayatri_5"
+        speaker = "GAYATRI"
+        text = "Yes. And you have walked through the realms to see that."
+        effects = {}
+    },
+    ExtResource("1") {
+        id = "choice_hold"
+        speaker = "DEV"
+        text = "I will hold you, if you will let me."
+        target_node_id = "hold_end"
+        effects = {"accepted_gayatris_hand": true}
+    },
+    ExtResource("1") {
+        id = "choice_release"
+        speaker = "DEV"
+        text = "I must release you. I cannot stay."
+        target_node_id = "release_end"
+        effects = {}
+    },
+    ExtResource("1") {
+        id = "hold_end"
+        speaker = "GAYATRI"
+        text = "Then stay, if you can carry your harm with you."
+        effects = {"accepted_gayatris_hand": true}
+    },
+    ExtResource("1") {
+        id = "release_end"
+        speaker = "GAYATRI"
+        text = "Go, then. Walk where you must."
+        effects = {}
+    }
+]

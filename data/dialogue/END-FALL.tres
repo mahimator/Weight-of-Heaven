@@ -1,0 +1,41 @@
+[gd_resource load_steps=3 format=3 uid="dlg-end-fall-0001"]
+
+[ext_resource path="res://scripts/narrative/DialogueNode.gd" type="Script" id="1"]
+
+[resource]
+scene_id = "END-FALL"
+location = "Anant Aangan"
+start_node_id = "fall_1"
+
+nodes = [
+    ExtResource("1") {
+        id = "fall_1"
+        speaker = "GAYATRI"
+        text = "The kiss ends. You release the embrace first."
+        effects = {}
+    },
+    ExtResource("1") {
+        id = "fall_2"
+        speaker = "DEV"
+        text = "I cannot stay."
+        effects = {}
+    },
+    ExtResource("1") {
+        id = "fall_3"
+        speaker = "GAYATRI"
+        text = "I know."
+        effects = {}
+    },
+    ExtResource("1") {
+        id = "fall_4"
+        speaker = "DEV"
+        text = "Goodbye."
+        effects = {}
+    },
+    ExtResource("1") {
+        id = "fall_5"
+        speaker = "GAYATRI"
+        text = "Goodbye."
+        effects = {}
+    }
+]

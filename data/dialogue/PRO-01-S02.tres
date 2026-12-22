@@ -1,0 +1,96 @@
+[gd_resource load_steps=3 format=3 uid="dlg-pro-01-s02-0001"]
+
+[ext_resource path="res://scripts/narrative/DialogueNode.gd" type="Script" id="1"]
+[ext_resource path="res://scripts/narrative/DialogueChoice.gd" type="Script" id="2"]
+
+[resource]
+scene_id = "PRO-01-S02"
+location = "Dharaval, The Last Room"
+start_node_id = "dev_offer"
+
+nodes = [
+    ExtResource("1") {
+        id = "dev_offer"
+        speaker = "DEV"
+        text = "You're there. I'm here. I don't know where I'll end up."
+        effects = {}
+    },
+    ExtResource("1") {
+        id = "gayatri_offer"
+        speaker = "GAYATRI"
+        text = "Then I'll go with you."
+        effects = {}
+    },
+    ExtResource("1") {
+        id = "dev_refuse"
+        speaker = "DEV"
+        text = "No."
+        effects = {"dev_refused_company": true}
+    },
+    ExtResource("1") {
+        id = "gayatri_respond"
+        speaker = "GAYATRI"
+        text = "You are deciding my fate for me again."
+        effects = {}
+    },
+    ExtResource("1") {
+        id = "dev_spare"
+        speaker = "DEV"
+        text = "I'm trying to spare you."
+        effects = {}
+    },
+    ExtResource("1") {
+        id = "gayatri_cage"
+        speaker = "GAYATRI"
+        text = "I know. You have always been very good at making a cage sound like a gift."
+        effects = {}
+    },
+    ExtResource("1") {
+        id = "dev_alone"
+        speaker = "DEV"
+        text = "I need to do this myself."
+        effects = {}
+    },
+    ExtResource("1") {
+        id = "gayatri_walk"
+        speaker = "GAYATRI"
+        text = "You need to walk. That is not the same as being alone."
+        effects = {}
+    },
+    ExtResource("1") {
+        id = "dev_follow"
+        speaker = "DEV"
+        text = "I can't ask you to follow me into whatever waits below."
+        effects = {}
+    },
+    ExtResource("1") {
+        id = "gayatri_offered"
+        speaker = "GAYATRI"
+        text = "You didn't ask. I offered."
+        effects = {}
+    },
+    ExtResource("1") {
+        id = "dev_see"
+        speaker = "DEV"
+        text = "I only want to see you once more."
+        effects = {}
+    },
+    ExtResource("1") {
+        id = "gayatri_go"
+        speaker = "GAYATRI"
+        text = "Then keep walking."
+        effects = {}
+    },
+    ExtResource("1") {
+        id = "dev_love"
+        speaker = "DEV"
+        text = "I love you."
+        effects = {}
+    },
+    ExtResource("1") {
+        id = "gayatri_end"
+        speaker = "GAYATRI"
+        text = "I know. Now go before you turn that into another thing you have to prove."
+        effects = {}
+    }
+]

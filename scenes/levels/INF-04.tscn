@@ -1,0 +1,155 @@
+[gd_scene load_steps=6 format=3 uid="lvl-inf-04-0001"]
+
+[ext_resource path="res://scenes/Player.tscn" type="PackedScene" id="1_player_scene"]
+[ext_resource path="res://scripts/flow/LevelTransition.gd" type="Script" id="2_transition"]
+[ext_resource path="res://scripts/interaction/PhysicalObject.gd" type="Script" id="3_physical_object"]
+[ext_resource path="res://scripts/ui/InteractionPromptUI.gd" type="Script" id="4_prompt_ui"]
+[ext_resource path="res://scripts/ui/DialogueUI.gd" type="Script" id="5_dialogue_ui"]
+[ext_resource path="res://scripts/narrative/DialogueManager.gd" type="Script" id="6_dialogue_manager"]
+[ext_resource path="res://scripts/interaction/NPCInteraction.gd" type="Script" id="9_npc_interaction"]
+
+[node name="INF-04" type="Node3D"]
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="."]
+direction = Vector3(0.5, -1, 0.3)
+energy = 1.1
+
+[node name="Floor" type="StaticBody3D" parent="."]
+position = Vector3(0, 0, 0)
+
+[node name="FloorShape" type="CollisionShape3D" parent="Floor"]
+shape = SubResource("1_floor_box")
+
+[node name="FloorMesh" type="MeshInstance3D" parent="Floor"]
+mesh = SubResource("2_floor_mesh")
+
+[node name="WallBack" type="StaticBody3D" parent="."]
+position = Vector3(0, 3, -12)
+
+[node name="WallBackShape" type="CollisionShape3D" parent="WallBack"]
+shape = SubResource("3_wall_box")
+
+[node name="WallBackMesh" type="MeshInstance3D" parent="WallBack"]
+mesh = SubResource("4_wall_mesh")
+
+[node name="WallLeft" type="StaticBody3D" parent="."]
+position = Vector3(-10, 3, 0)
+
+[node name="WallLeftShape" type="CollisionShape3D" parent="WallLeft"]
+shape = SubResource("5_wall_box")
+
+[node name="WallLeftMesh" type="MeshInstance3D" parent="WallLeft"]
+mesh = SubResource("4_wall_mesh")
+
+[node name="WallRight" type="StaticBody3D" parent="."]
+position = Vector3(10, 3, 0)
+
+[node name="WallRightShape" type="CollisionShape3D" parent="WallRight"]
+shape = SubResource("5_wall_box")
+
+[node name="WallRightMesh" type="MeshInstance3D" parent="WallRight"]
+mesh = SubResource("4_wall_mesh")
+
+[node name="WallFront" type="StaticBody3D" parent="."]
+position = Vector3(0, 3, 12)
+
+[node name="WallFrontShape" type="CollisionShape3D" parent="WallFront"]
+shape = SubResource("3_wall_box")
+
+[node name="WallFrontMesh" type="MeshInstance3D" parent="WallFront"]
+mesh = SubResource("4_wall_mesh")
+
+# --- Player ---
+[node name="Player" type="CharacterBody3D" parent="." instance=ExtResource("1_player_scene")]
+position = Vector3(0, 1.4, 10)
+
+# --- Giridhar (interactable NPC) ---
+[node name="Giridhar" type="StaticBody3D" parent="."]
+position = Vector3(0, 1.4, -4)
+rotation = Vector3(0, 3.14, 0)
+
+[node name="GiridharMesh" type="MeshInstance3D" parent="Giridhar"]
+mesh = SubResource("6_npc_mesh")
+
+[node name="GiridharShape" type="CollisionShape3D" parent="Giridhar"]
+shape = SubResource("7_npc_box")
+
+[node name="GiridharInteract" type="Area3D" parent="Giridhar"]
+
+[node name="GiridharInteractShape" type="CollisionShape3D" parent="GiridharInteract"]
+shape = SubResource("8_interact_box")
+
+[node name="GiridharNPC" type="Node3D" parent="Giridhar"]
+script = ExtResource("9_npc_interaction")
+dialogue_scene_id = "INF-04-S02"
+npc_display_name = "Giridhar"
+
+# --- Dossier fragment object ---
+[node name="DossierFragment" type="StaticBody3D" parent="."]
+script = ExtResource("3_physical_object")
+position = Vector3(-1, 0.5, -2)
+interaction_id = "obj_dossier"
+display_name = "Dossier Fragment"
+object_id = "obj_dossier"
+persist_state = true
+
+[node name="DossierMesh" type="MeshInstance3D" parent="DossierFragment"]
+mesh = SubResource("9_dossier_mesh")
+
+[node name="DossierShape" type="CollisionShape3D" parent="DossierFragment"]
+shape = SubResource("10_dossier_box")
+
+# --- Transition to INF-05 ---
+[node name="NextTransition" type="Area3D" parent="."]
+position = Vector3(0, 0.5, -11)
+
+[node name="NextTransitionShape" type="CollisionShape3D" parent="NextTransition"]
+shape = SubResource("11_next_box")
+
+[node name="NextTransitionNode" type="Node3D" parent="NextTransition"]
+script = ExtResource("2_transition")
+next_level_id = "INF-05"
+
+# --- UI ---
+[node name="InteractionPromptUI" type="CanvasLayer" parent="."]
+script = ExtResource("4_prompt_ui")
+
+[node name="DialogueUI" type="CanvasLayer" parent="."]
+script = ExtResource("5_dialogue_ui")
+
+[node name="DialogueManager" type="Node" parent="."]
+script = ExtResource("6_dialogue_manager")
+
+# --- SubResources ---
+[sub_resource type="BoxShape3D" id="1_floor_box"]
+size = Vector3(24, 1, 24)
+
+[sub_resource type="BoxShape3D" id="3_wall_box"]
+size = Vector3(26, 6, 1)
+
+[sub_resource type="BoxShape3D" id="5_wall_box"]
+size = Vector3(1, 6, 26)
+
+[sub_resource type="BoxMesh" id="2_floor_mesh"]
+size = Vector3(24, 1, 24)
+
+[sub_resource type="BoxMesh" id="4_wall_mesh"]
+size = Vector3(26, 6, 1)
+
+[sub_resource type="BoxMesh" id="6_npc_mesh"]
+size = Vector3(0.4, 1.6, 0.4)
+
+[sub_resource type="BoxShape3D" id="7_npc_box"]
+size = Vector3(0.4, 1.6, 0.4)
+
+[sub_resource type="BoxShape3D" id="8_interact_box"]
+size = Vector3(1.2, 2.0, 1.2)
+
+[sub_resource type="BoxMesh" id="9_dossier_mesh"]
+size = Vector3(0.3, 0.4, 0.05)
+
+[sub_resource type="BoxShape3D" id="10_dossier_box"]
+size = Vector3(0.3, 0.4, 0.05)
+
+[sub_resource type="BoxShape3D" id="11_next_box"]
+size = Vector3(8, 1, 1)

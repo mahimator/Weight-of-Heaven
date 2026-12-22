@@ -1,0 +1,29 @@
+[gd_resource load_steps=3 format=3 uid="dlg-pur-02-s03-0001"]
+
+[ext_resource path="res://scripts/narrative/DialogueNode.gd" type="Script" id="1"]
+
+[resource]
+scene_id = "PUR-02-S03"
+location = "Dhuvar"
+start_node_id = "dhuvar_1"
+
+nodes = [
+    ExtResource("1") {
+        id = "dhuvar_1"
+        speaker = "Manish Lodhi"
+        text = "Structural pressure is real. So is agency."
+        effects = {}
+    },
+    ExtResource("1") {
+        id = "dev_2"
+        speaker = "Dev"
+        text = "Not everyone had equal freedom."
+        effects = {}
+    },
+    ExtResource("1") {
+        id = "manish_2"
+        speaker = "Manish Lodhi"
+        text = "And not everyone was without choice. You must hold both truths."
+        effects = {"accepted_personal_agency": true}
+    }
+]

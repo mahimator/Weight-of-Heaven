@@ -1,0 +1,47 @@
+[gd_resource load_steps=3 format=3 uid="dlg-end-embrace-0001"]
+
+[ext_resource path="res://scripts/narrative/DialogueNode.gd" type="Script" id="1"]
+
+[resource]
+scene_id = "END-EMBRACE"
+location = "Anant Aangan"
+start_node_id = "embrace_1"
+
+nodes = [
+    ExtResource("1") {
+        id = "embrace_1"
+        speaker = "GAYATRI"
+        text = "The kiss ends. You expect to fall."
+        effects = {}
+    },
+    ExtResource("1") {
+        id = "embrace_2"
+        speaker = "DEV"
+        text = "But you are still holding me."
+        effects = {}
+    },
+    ExtResource("1") {
+        id = "embrace_3"
+        speaker = "GAYATRI"
+        text = "I am. Accountability and love can coexist."
+        effects = {}
+    },
+    ExtResource("1") {
+        id = "embrace_4"
+        speaker = "DEV"
+        text = "I am not innocent."
+        effects = {}
+    },
+    ExtResource("1") {
+        id = "embrace_5"
+        speaker = "GAYATRI"
+        text = "I know. And you are not alone."
+        effects = {}
+    },
+    ExtResource("1") {
+        id = "embrace_6"
+        speaker = "DEV"
+        text = "Thank you."
+        effects = {}
+    }
+]

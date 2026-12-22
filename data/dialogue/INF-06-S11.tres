@@ -1,0 +1,57 @@
+[gd_resource load_steps=3 format=3 uid="dlg-inf-06-s11-0001"]
+
+[ext_resource path="res://scripts/narrative/DialogueNode.gd" type="Script" id="1"]
+[ext_resource path="res://scripts/narrative/DialogueChoice.gd" type="Script" id="2"]
+
+[resource]
+scene_id = "INF-06-S11"
+location = "Sanad Kothi"
+start_node_id = "archive_choice"
+
+nodes = [
+    ExtResource("1") {
+        id = "archive_choice"
+        speaker = "DAFTARI"
+        text = "The record is complete. The choice is yours."
+        effects = {}
+    },
+    ExtResource("1") {
+        id = "choice_open"
+        speaker = "DEV"
+        text = "Open the full archive. Make it all visible."
+        target_node_id = "archive_opened"
+        effects = {"opened_unredacted_archive": true}
+    },
+    ExtResource("1") {
+        id = "choice_private"
+        speaker = "DEV"
+        text = "Take the page privately. Keep it between us."
+        target_node_id = "archive_private"
+        effects = {"took_page_privately": true}
+    },
+    ExtResource("1") {
+        id = "choice_destroy"
+        speaker = "DEV"
+        text = "Destroy the file. Let it stay buried."
+        target_node_id = "archive_destroyed"
+        effects = {"destroyed_archive": true}
+    },
+    ExtResource("1") {
+        id = "archive_opened"
+        speaker = "DAFTARI"
+        text = "As you wish. The truth is now unredacted."
+        effects = {}
+    },
+    ExtResource("1") {
+        id = "archive_private"
+        speaker = "DAFTARI"
+        text = "A private truth. As you choose."
+        effects = {}
+    },
+    ExtResource("1") {
+        id = "archive_destroyed"
+        speaker = "DAFTARI"
+        text = "Destroyed. The record is closed."
+        effects = {}
+    }
+]

@@ -1,0 +1,93 @@
+[gd_resource load_steps=3 format=3 uid="dlg-inf-04-s02-0001"]
+
+[ext_resource path="res://scripts/narrative/DialogueNode.gd" type="Script" id="1"]
+[ext_resource path="res://scripts/narrative/DialogueChoice.gd" type="Script" id="2"]
+
+[resource]
+scene_id = "INF-04-S02"
+location = "Rakhkot ke Garbh"
+start_node_id = "giridhar_1"
+
+nodes = [
+    ExtResource("1") {
+        id = "giridhar_1"
+        speaker = "GIRIDHAR"
+        text = "You still say my name like we're about to argue over a footnote."
+        effects = {"giridhar_confrontation_seen": true}
+    },
+    ExtResource("1") {
+        id = "dev_1"
+        speaker = "DEV"
+        text = "We used to argue over worse."
+        effects = {}
+    },
+    ExtResource("1") {
+        id = "giridhar_2"
+        speaker = "GIRIDHAR"
+        text = "We used to trust each other with unfinished thoughts. That was before we started publishing them as weapons."
+        effects = {}
+    },
+    ExtResource("1") {
+        id = "dev_2"
+        speaker = "DEV"
+        text = "I read what happened to your son."
+        effects = {}
+    },
+    ExtResource("1") {
+        id = "giridhar_3"
+        speaker = "GIRIDHAR"
+        text = "No. You read the report. You helped write the sentence everyone used instead of his name."
+        effects = {}
+    },
+    ExtResource("1") {
+        id = "dev_3"
+        speaker = "DEV"
+        text = "I didn't send him there."
+        effects = {}
+    },
+    ExtResource("1") {
+        id = "giridhar_4"
+        speaker = "GIRIDHAR"
+        text = "You didn't need to. You made it easier for people to stop asking where he went."
+        effects = {}
+    },
+    ExtResource("1") {
+        id = "choice_acknowledge"
+        speaker = "DEV"
+        text = "I acknowledge my part in this."
+        target_node_id = "giridhar_acknowledged"
+        effects = {"owned_dev_harm": true}
+    },
+    ExtResource("1") {
+        id = "choice_deflect"
+        speaker = "DEV"
+        text = "Brijeshwar told me to publish it."
+        target_node_id = "giridhar_deflected"
+        effects = {}
+    },
+    ExtResource("1") {
+        id = "choice_defensive"
+        speaker = "DEV"
+        text = "I believed the dossier was true."
+        target_node_id = "giridhar_defensive"
+        effects = {}
+    },
+    ExtResource("1") {
+        id = "giridhar_acknowledged"
+        speaker = "GIRIDHAR"
+        text = "That is a beginning. It is not a receipt."
+        effects = {}
+    },
+    ExtResource("1") {
+        id = "giridhar_deflected"
+        speaker = "GIRIDHAR"
+        text = "Brijeshwar may have encouraged you, but you held the pen."
+        effects = {}
+    },
+    ExtResource("1") {
+        id = "giridhar_defensive"
+        speaker = "GIRIDHAR"
+        text = "Belief does not erase consequence."
+        effects = {}
+    }
+]

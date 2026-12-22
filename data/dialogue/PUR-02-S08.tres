@@ -1,0 +1,35 @@
+[gd_resource load_steps=3 format=3 uid="dlg-pur-02-s08-0001"]
+
+[ext_resource path="res://scripts/narrative/DialogueNode.gd" type="Script" id="1"]
+
+[resource]
+scene_id = "PUR-02-S08"
+location = "Sanjh Dari"
+start_node_id = "virgil_farewell"
+
+nodes = [
+    ExtResource("1") {
+        id = "virgil_farewell"
+        speaker = "guide_lower"
+        text = "I have brought you to the edge of my understanding."
+        effects = {"virgil_departed": true}
+    },
+    ExtResource("1") {
+        id = "dev_2"
+        speaker = "Dev"
+        text = "You will not come further."
+        effects = {}
+    },
+    ExtResource("1") {
+        id = "virgil_3"
+        speaker = "guide_lower"
+        text = "Reason carries you this far. Beyond it, you walk alone."
+        effects = {}
+    },
+    ExtResource("1") {
+        id = "dev_4"
+        speaker = "Dev"
+        text = "Thank you."
+        effects = {}
+    }
+]

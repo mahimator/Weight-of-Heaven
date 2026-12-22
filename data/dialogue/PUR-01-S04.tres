@@ -1,0 +1,47 @@
+[gd_resource load_steps=3 format=3 uid="dlg-pur-01-s04-0001"]
+
+[ext_resource path="res://scripts/narrative/DialogueNode.gd" type="Script" id="1"]
+
+[resource]
+scene_id = "PUR-01-S04"
+location = "Khar Pat"
+start_node_id = "dev_lament"
+
+nodes = [
+    ExtResource("1") {
+        id = "dev_lament"
+        speaker = "DEV"
+        text = "What became of the western province? Between 2002 and 2026..."
+        effects = {"heard_western_province_lament": true}
+    },
+    ExtResource("1") {
+        id = "singer_1"
+        speaker = "Singer of the Western Province"
+        text = "The province is more than its government, more than its worst tragedy."
+        effects = {}
+    },
+    ExtResource("1") {
+        id = "dev_2"
+        speaker = "DEV"
+        text = "I saw the violence, the displacement, the investment, the elections."
+        effects = {}
+    },
+    ExtResource("1") {
+        id = "singer_2"
+        speaker = "Singer of the Western Province"
+        text = "You saw fragments. The whole is lived by those who remain."
+        effects = {}
+    },
+    ExtResource("1") {
+        id = "dev_3"
+        speaker = "DEV"
+        text = "I wrote about it as if I understood."
+        effects = {}
+    },
+    ExtResource("1") {
+        id = "singer_3"
+        speaker = "Singer of the Western Province"
+        text = "Now you walk through its memory. Listen before you write again."
+        effects = {}
+    }
+]

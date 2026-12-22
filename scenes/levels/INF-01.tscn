@@ -1,0 +1,170 @@
+[gd_scene load_steps=6 format=3 uid="lvl-inf-01-0001"]
+
+[ext_resource path="res://scenes/Player.tscn" type="PackedScene" id="1_player_scene"]
+[ext_resource path="res://scripts/flow/LevelTransition.gd" type="Script" id="2_transition"]
+[ext_resource path="res://scripts/interaction/PhysicalObject.gd" type="Script" id="3_physical_object"]
+[ext_resource path="res://scripts/puzzle/PressurePlate.gd" type="Script" id="4_pressure_plate"]
+[ext_resource path="res://scripts/puzzle/PuzzleGate.gd" type="Script" id="5_puzzle_gate"]
+[ext_resource path="res://scripts/puzzle/PuzzleDoor.gd" type="Script" id="6_puzzle_door"]
+[ext_resource path="res://scripts/ui/InteractionPromptUI.gd" type="Script" id="7_prompt_ui"]
+[ext_resource path="res://scripts/ui/DialogueUI.gd" type="Script" id="8_dialogue_ui"]
+[ext_resource path="res://scripts/narrative/DialogueManager.gd" type="Script" id="9_dialogue_manager"]
+
+[node name="INF-01" type="Node3D"]
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="."]
+direction = Vector3(0.5, -1, 0.3)
+energy = 1.0
+
+[node name="Floor" type="StaticBody3D" parent="."]
+position = Vector3(0, 0, 0)
+
+[node name="FloorShape" type="CollisionShape3D" parent="Floor"]
+shape = SubResource("1_floor_box")
+
+[node name="FloorMesh" type="MeshInstance3D" parent="Floor"]
+mesh = SubResource("2_floor_mesh")
+
+[node name="WallBack" type="StaticBody3D" parent="."]
+position = Vector3(0, 3, -12)
+
+[node name="WallBackShape" type="CollisionShape3D" parent="WallBack"]
+shape = SubResource("3_wall_box")
+
+[node name="WallBackMesh" type="MeshInstance3D" parent="WallBack"]
+mesh = SubResource("4_wall_mesh")
+
+[node name="WallLeft" type="StaticBody3D" parent="."]
+position = Vector3(-10, 3, 0)
+
+[node name="WallLeftShape" type="CollisionShape3D" parent="WallLeft"]
+shape = SubResource("5_wall_box")
+
+[node name="WallLeftMesh" type="MeshInstance3D" parent="WallLeft"]
+mesh = SubResource("4_wall_mesh")
+
+[node name="WallRight" type="StaticBody3D" parent="."]
+position = Vector3(10, 3, 0)
+
+[node name="WallRightShape" type="CollisionShape3D" parent="WallRight"]
+shape = SubResource("5_wall_box")
+
+[node name="WallRightMesh" type="MeshInstance3D" parent="WallRight"]
+mesh = SubResource("4_wall_mesh")
+
+[node name="WallFront" type="StaticBody3D" parent="."]
+position = Vector3(0, 3, 12)
+
+[node name="WallFrontShape" type="CollisionShape3D" parent="WallFront"]
+shape = SubResource("3_wall_box")
+
+[node name="WallFrontMesh" type="MeshInstance3D" parent="WallFront"]
+mesh = SubResource("4_wall_mesh")
+
+# --- Player ---
+[node name="Player" type="CharacterBody3D" parent="." instance=ExtResource("1_player_scene")]
+position = Vector3(0, 1.4, 10)
+
+# --- Guide customization marker ---
+[node name="GuideMarker" type="Marker3D" parent="."]
+position = Vector3(0, 1.4, 0)
+
+# --- Pressure plates for tutorial puzzle ---
+[node name="PlateA" type="Area3D" parent="."]
+script = ExtResource("4_pressure_plate")
+position = Vector3(-2, 0, 4)
+puzzle_id = "inf01_puzzle"
+component_id = "plate_a"
+
+[node name="PlateAMesh" type="MeshInstance3D" parent="PlateA"]
+mesh = SubResource("7_plate_mesh")
+position = Vector3(0, 0, 0)
+
+[node name="PlateACol" type="CollisionShape3D" parent="PlateA"]
+shape = SubResource("8_plate_box")
+
+[node name="PlateB" type="Area3D" parent="."]
+script = ExtResource("4_pressure_plate")
+position = Vector3(2, 0, 4)
+puzzle_id = "inf01_puzzle"
+component_id = "plate_b"
+
+[node name="PlateBMesh" type="MeshInstance3D" parent="PlateB"]
+mesh = SubResource("7_plate_mesh")
+position = Vector3(0, 0, 0)
+
+[node name="PlateBCol" type="CollisionShape3D" parent="PlateB"]
+shape = SubResource("8_plate_box")
+
+# --- Puzzle gate and door ---
+[node name="PuzzleGate" type="Node3D" parent="."]
+script = ExtResource("5_puzzle_gate")
+puzzle_id = "inf01_puzzle"
+plate_a = NodePath("PlateA")
+plate_b = NodePath("PlateB")
+door = NodePath("ExitDoor")
+
+[node name="ExitDoor" type="StaticBody3D" parent="."]
+script = ExtResource("6_puzzle_door")
+position = Vector3(0, 1.5, -10)
+puzzle_id = "inf01_puzzle"
+open_distance = 4.0
+axis = Vector3(0, 0, -1)
+
+[node name="DoorShape" type="CollisionShape3D" parent="ExitDoor"]
+shape = SubResource("9_door_box")
+
+[node name="DoorMesh" type="MeshInstance3D" parent="ExitDoor"]
+mesh = SubResource("10_door_mesh")
+
+# --- Transition to INF-02 ---
+[node name="NextTransition" type="Area3D" parent="."]
+position = Vector3(0, 0.5, -11)
+
+[node name="NextTransitionShape" type="CollisionShape3D" parent="NextTransition"]
+shape = SubResource("11_next_box")
+
+[node name="NextTransitionNode" type="Node3D" parent="NextTransition"]
+script = ExtResource("2_transition")
+next_level_id = "INF-02"
+
+# --- UI ---
+[node name="InteractionPromptUI" type="CanvasLayer" parent="."]
+script = ExtResource("7_prompt_ui")
+
+[node name="DialogueUI" type="CanvasLayer" parent="."]
+script = ExtResource("8_dialogue_ui")
+
+[node name="DialogueManager" type="Node" parent="."]
+script = ExtResource("9_dialogue_manager")
+
+# --- SubResources ---
+[sub_resource type="BoxShape3D" id="1_floor_box"]
+size = Vector3(24, 1, 24)
+
+[sub_resource type="BoxShape3D" id="3_wall_box"]
+size = Vector3(26, 6, 1)
+
+[sub_resource type="BoxShape3D" id="5_wall_box"]
+size = Vector3(1, 6, 26)
+
+[sub_resource type="BoxMesh" id="2_floor_mesh"]
+size = Vector3(24, 1, 24)
+
+[sub_resource type="BoxMesh" id="4_wall_mesh"]
+size = Vector3(26, 6, 1)
+
+[sub_resource type="BoxMesh" id="7_plate_mesh"]
+size = Vector3(1.2, 0.16, 1.2)
+
+[sub_resource type="BoxShape3D" id="8_plate_box"]
+size = Vector3(1.2, 0.16, 1.2)
+
+[sub_resource type="BoxShape3D" id="9_door_box"]
+size = Vector3(1.6, 3, 0.2)
+
+[sub_resource type="BoxMesh" id="10_door_mesh"]
+size = Vector3(1.6, 3, 0.2)
+
+[sub_resource type="BoxShape3D" id="11_next_box"]
+size = Vector3(8, 1, 1)

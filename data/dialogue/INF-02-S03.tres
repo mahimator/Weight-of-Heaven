@@ -1,0 +1,108 @@
+[gd_resource load_steps=3 format=3 uid="dlg-inf-02-s03-0001"]
+
+[ext_resource path="res://scripts/narrative/DialogueNode.gd" type="Script" id="1"]
+[ext_resource path="res://scripts/narrative/DialogueChoice.gd" type="Script" id="2"]
+
+[resource]
+scene_id = "INF-02-S03"
+location = "Chulha Bazaar"
+start_node_id = "dev_piuba"
+
+nodes = [
+    ExtResource("1") {
+        id = "dev_piuba"
+        speaker = "DEV"
+        text = "You waited here."
+        effects = {}
+    },
+    ExtResource("1") {
+        id = "piuba_1"
+        speaker = "PIUBA"
+        text = "So did everyone else."
+        effects = {}
+    },
+    ExtResource("1") {
+        id = "dev_banner"
+        speaker = "DEV"
+        text = "They put their face on the food."
+        effects = {}
+    },
+    ExtResource("1") {
+        id = "piuba_2"
+        speaker = "PIUBA"
+        text = "The food still went into a pot."
+        effects = {}
+    },
+    ExtResource("1") {
+        id = "dev_silence"
+        speaker = "DEV"
+        text = "They bought your silence."
+        effects = {}
+    },
+    ExtResource("1") {
+        id = "piuba_3"
+        speaker = "PIUBA"
+        text = "Did they? I gave half of it to the woman upstairs. Her name wasn't on the register anymore. Would you like to put that in your next essay?"
+        effects = {}
+    },
+    ExtResource("1") {
+        id = "choice_help"
+        speaker = "DEV"
+        text = "Let me help you with that bag."
+        effects = {"helped_piuba": true}
+        choices = [
+            ExtResource("2") {
+                label = "Help Piuba with the spilled bag"
+                target_node_id = "piuba_thanks"
+                effects = {"helped_piuba": true}
+            },
+            ExtResource("2") {
+                label = "Continue without helping"
+                target_node_id = "piuba_no_help"
+                effects = {}
+            }
+        ]
+    },
+    ExtResource("1") {
+        id = "piuba_thanks"
+        speaker = "PIUBA"
+        text = "Hold it from the bottom. The seam is split."
+        effects = {}
+    },
+    ExtResource("1") {
+        id = "dev_hold"
+        speaker = "DEV"
+        text = "I see it."
+        effects = {}
+    },
+    ExtResource("1") {
+        id = "piuba_proper"
+        speaker = "PIUBA"
+        text = "Then hold it properly."
+        effects = {}
+    },
+    ExtResource("1") {
+        id = "piuba_all"
+        speaker = "PIUBA"
+        text = "Thank you."
+        effects = {}
+    },
+    ExtResource("1") {
+        id = "dev_all"
+        speaker = "DEV"
+        text = "That's all?"
+        effects = {}
+    },
+    ExtResource("1") {
+        id = "piuba_better"
+        speaker = "PIUBA"
+        text = "That is a better answer than the last one."
+        effects = {}
+    },
+    ExtResource("1") {
+        id = "piuba_no_help"
+        speaker = "PIUBA"
+        text = "The rain does not wait for permission either."
+        effects = {}
+    }
+]

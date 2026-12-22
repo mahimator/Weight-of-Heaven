@@ -1,0 +1,41 @@
+[gd_resource load_steps=3 format=3 uid="dlg-par-02-s03-0001"]
+
+[ext_resource path="res://scripts/narrative/DialogueNode.gd" type="Script" id="1"]
+
+[resource]
+scene_id = "PAR-02-S03"
+location = "Mars"
+start_node_id = "ancestor_1"
+
+nodes = [
+    ExtResource("1") {
+        id = "ancestor_1"
+        speaker = "The Ancestor"
+        text = "Inheritance is not nostalgia. It is what you choose to carry forward."
+        effects = {"heard_ancestor_history": true}
+    },
+    ExtResource("1") {
+        id = "dev_2"
+        speaker = "Dev"
+        text = "The province I knew—it changed. I did not understand."
+        effects = {}
+    },
+    ExtResource("1") {
+        id = "ancestor_3"
+        speaker = "The Ancestor"
+        text = "Political change must also be social and personal. You are learning this now."
+        effects = {}
+    },
+    ExtResource("1") {
+        id = "dev_4"
+        speaker = "Dev"
+        text = "What do I do with what I have learned?"
+        effects = {}
+    },
+    ExtResource("1") {
+        id = "ancestor_5"
+        speaker = "The Ancestor"
+        text = "You walk into the light. Carry your harm, but do not let it be your only companion."
+        effects = {}
+    }
+]

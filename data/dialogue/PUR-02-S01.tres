@@ -1,0 +1,29 @@
+[gd_resource load_steps=3 format=3 uid="dlg-pur-02-s01-0001"]
+
+[ext_resource path="res://scripts/narrative/DialogueNode.gd" type="Script" id="1"]
+
+[resource]
+scene_id = "PUR-02-S01"
+location = "Rudrai"
+start_node_id = "rudrai_1"
+
+nodes = [
+    ExtResource("1") {
+        id = "rudrai_1"
+        speaker = "Dev"
+        text = "These stones carry names. Celebrated names."
+        effects = {}
+    },
+    ExtResource("1") {
+        id = "essayist_1"
+        speaker = "Bent-Boulder Essayist"
+        text = "My words were the stone. The public carried them."
+        effects = {}
+    },
+    ExtResource("1") {
+        id = "dev_2"
+        speaker = "Dev"
+        text = "Lift the stone without claiming the inscription."
+        effects = {"completed_rudrai_repair": true}
+    }
+]
