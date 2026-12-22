@@ -7,7 +7,7 @@ class_name DialogueInteractable
 @export_multiline var dialogue_script: String = ""
 
 func _on_interact() -> bool:
-	var dialogue_ui := get_tree().get_first_node_in_group("dialogue_ui")
+	var dialogue_ui := get_tree().get_first_node_in_group("dialogue_ui") as DialogueUI
 	if not dialogue_ui:
 		push_warning("DialogueInteractable '%s': no DialogueUI is present." % interaction_id)
 		return false
