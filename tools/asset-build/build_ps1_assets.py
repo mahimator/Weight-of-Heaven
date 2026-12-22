@@ -178,8 +178,19 @@ def export_glb(ob, fp):
         export_format='GLB',
         use_selection=True,
         export_skins=True,
-        export_animations=True
+        export_animations=True,
+        export_nla_strips=True
     )
+
+def _store_action_in_nla(armature, action):
+    animation_data = armature.animation_data
+    if animation_data is None:
+        animation_data = armature.animation_data_create()
+    track = animation_data.nla_tracks.new()
+    track.name = action.name
+    track.strips.new(action.name, int(action.frame_range[0]), action)
+    animation_data.action = None
+
 
 def anim_idle(ao, h, fr=30):
     ac = bpy.data.actions.new(ao.name + '_Idle')
@@ -189,10 +200,12 @@ def anim_idle(ao, h, fr=30):
     for f in range(fr + 1):
         hp.location.z = math.sin(f / fr * 2 * math.pi) * 0.008
         hp.keyframe_insert(data_path='location', index=2, frame=f)
+    _store_action_in_nla(ao, ac)
 
 
 def anim_walk(ao, h, fr=30):
     ac = bpy.data.actions.new(ao.name + '_Walk')
+    ao.animation_data_create(); ao.animation_data.action = ac
     tl = ao.pose.bones.get('mch::thigh.L'); tr = ao.pose.bones.get('mch::thigh.R')
     sl = ao.pose.bones.get('mch::shin.L'); sr = ao.pose.bones.get('mch::shin.R')
     if not (tl and tr and sl and sr): return
@@ -202,6 +215,7 @@ def anim_walk(ao, h, fr=30):
         sl.rotation_euler.x = -t * 0.6; sr.rotation_euler.x = t * 0.6
         for bb in (tl, tr, sl, sr):
             bb.keyframe_insert(data_path='rotation_euler', frame=f)
+    _store_action_in_nla(ao, ac)
 
 
 def build_char(cid, dn, h, cskin, ccloth):
