@@ -1,0 +1,126 @@
+[gd_resource load_steps=3 format=3 uid="dlg-pro-01-s01-0001"]
+
+[ext_resource path="res://scripts/narrative/DialogueNode.gd" type="Script" id="1"]
+[ext_resource path="res://scripts/narrative/DialogueChoice.gd" type="Script" id="2"]
+
+[resource]
+scene_id = "PRO-01-S01"
+location = "Dharaval, The Last Room"
+start_node_id = "arrival"
+
+nodes = [
+    ExtResource("1") {
+        id = "arrival"
+        speaker = "GAYATRI"
+        text = "You took your time."
+        effects = {}
+    },
+    ExtResource("1") {
+        id = "dev_1"
+        speaker = "DEV"
+        text = "I wasn't sure I was allowed to come this far."
+        effects = {}
+    },
+    ExtResource("1") {
+        id = "gayatri_1"
+        speaker = "GAYATRI"
+        text = "You always did wait for permission when it was the one thing you wanted."
+        effects = {}
+    },
+    ExtResource("1") {
+        id = "dev_2"
+        speaker = "DEV"
+        text = "I wanted to see you."
+        effects = {}
+    },
+    ExtResource("1") {
+        id = "gayatri_2"
+        speaker = "GAYATRI"
+        text = "I know."
+        effects = {}
+    },
+    ExtResource("1") {
+        id = "dev_3"
+        speaker = "DEV"
+        text = "Just once. I don't want to ask for anything else."
+        effects = {}
+    },
+    ExtResource("1") {
+        id = "gayatri_3"
+        speaker = "GAYATRI"
+        text = "You say that as though wanting one thing makes the rest of you disappear."
+        effects = {}
+    },
+    ExtResource("1") {
+        id = "dev_4"
+        speaker = "DEV"
+        text = "You know what I am."
+        effects = {}
+    },
+    ExtResource("1") {
+        id = "gayatri_4"
+        speaker = "GAYATRI"
+        text = "I know what you did. I know what you refused to do. I know the things you said when you were frightened and called them principles afterward."
+        effects = {}
+    },
+    ExtResource("1") {
+        id = "dev_5"
+        speaker = "DEV"
+        text = "Then you know I don't belong where you are."
+        effects = {}
+    },
+    ExtResource("1") {
+        id = "gayatri_5"
+        speaker = "GAYATRI"
+        text = "I know you have mistaken a sentence you passed on yourself for a law of the universe."
+        effects = {}
+    },
+    ExtResource("1") {
+        id = "dev_6"
+        speaker = "DEV"
+        text = "I hurt people."
+        effects = {}
+    },
+    ExtResource("1") {
+        id = "gayatri_6"
+        speaker = "GAYATRI"
+        text = "Yes."
+        effects = {}
+    },
+    ExtResource("1") {
+        id = "dev_7"
+        speaker = "DEV"
+        text = "I hurt you."
+        effects = {}
+    },
+    ExtResource("1") {
+        id = "gayatri_7"
+        speaker = "GAYATRI"
+        text = "Yes."
+        effects = {}
+    },
+    ExtResource("1") {
+        id = "dev_8"
+        speaker = "DEV"
+        text = "And you still—"
+        effects = {}
+    },
+    ExtResource("1") {
+        id = "gayatri_8"
+        speaker = "GAYATRI"
+        text = "Love you. Don't make me say it as if I am defending a position in one of your essays."
+        effects = {}
+    },
+    ExtResource("1") {
+        id = "dev_9"
+        speaker = "DEV"
+        text = "I don't know what to do with that."
+        effects = {}
+    },
+    ExtResource("1") {
+        id = "gayatri_9"
+        speaker = "GAYATRI"
+        text = "You don't have to do anything with it. You can let it be true."
+        effects = {}
+    }
+]

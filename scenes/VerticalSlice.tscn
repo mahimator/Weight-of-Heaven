@@ -6,6 +6,8 @@
 [ext_resource path="res://scripts/puzzle/PuzzleGate.gd" type="Script" id="6_puzzle_gate"]
 [ext_resource path="res://scripts/interaction/PhysicalObject.gd" type="Script" id="4_physical_object"]
 [ext_resource path="res://scripts/ui/InteractionPromptUI.gd" type="Script" id="5_interaction_prompt"]
+[ext_resource path="res://scripts/ui/DialogueUI.gd" type="Script" id="7_dialogue_ui"]
+[ext_resource path="res://scripts/narrative/DialogueManager.gd" type="Script" id="8_dialogue_manager"]
 
 [node name="VerticalSlice" type="Node3D"]
 
@@ -173,6 +175,12 @@ door = NodePath("PuzzleDoor")
 # --- UI ---
 [node name="InteractionPromptUI" type="CanvasLayer" parent="."]
 script = ExtResource("5_interaction_prompt")
+
+[node name="DialogueUI" type="CanvasLayer" parent="."]
+script = ExtResource("7_dialogue_ui")
+
+[node name="DialogueManager" type="Node" parent="."]
+script = ExtResource("8_dialogue_manager")
 
 # --- SubResources ---
 [sub_resource type="BoxShape3D" id="1_floor_box"]
