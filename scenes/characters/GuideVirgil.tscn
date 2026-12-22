@@ -50,9 +50,11 @@ dialogue_scene_id = "INF-01-S01"
 dialogue_script = "DEV|Hello?\nDEV|Are you real?\nVIRGIL|I have been asked that before. The people asking were rarely in a position to check.\nDEV|Who sent you?\nVIRGIL|Someone who is not here.\nDEV|My wife?\nVIRGIL|You said her name before you opened your eyes.\nDEV|Can you take me to her?\nVIRGIL|I can take you where the path goes. I cannot promise what waits at the end.\nDEV|That's not an answer.\nVIRGIL|It is the first honest one you're likely to hear.\nDEV|How far?\nVIRGIL|Far enough that asking how far will become tiresome.\nDEV|You always this helpful?\nVIRGIL|Only when the traveller begins with questions that cannot be answered."
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+position = Vector3(0, 0.9, 0)
 shape = SubResource("CapsuleShape")
 
 [node name="VisualRoot" type="Node3D" parent="."]
+position = Vector3(0, 0.9, 0)
 script = ExtResource("2_visual")
 model_root_path = NodePath("ModelRoot")
 fallback_root_path = NodePath("Fallback")
