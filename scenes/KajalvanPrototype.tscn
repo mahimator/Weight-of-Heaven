@@ -203,7 +203,7 @@ scale = Vector3(2.0, 2.0, 2.0)
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Banner"]
 shape = SubResource("BannerShape")
 
-[node name="PuzzleDoor" type="StaticBody3D" parent="."]
+[node name="PuzzleDoor" type="AnimatableBody3D" parent="."]
 position = Vector3(0, 1.6, -7.5)
 script = ExtResource("3_puzzle_door")
 puzzle_id = "kajalvan_gate"
