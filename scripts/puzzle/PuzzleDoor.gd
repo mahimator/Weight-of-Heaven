@@ -1,4 +1,4 @@
-extends StaticBody3D
+extends AnimatableBody3D
 class_name PuzzleDoor
 
 ## Slides the physical door clear when its associated puzzle is completed.
