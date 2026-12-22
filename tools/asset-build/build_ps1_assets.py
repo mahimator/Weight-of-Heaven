@@ -153,11 +153,31 @@ def bind(mo, ao):
 
 
 def export_glb(ob, fp):
+    # Character export must include both the armature and every mesh bound to it.
     bpy.ops.object.select_all(action='DESELECT')
-    ob.select_set(True)
+    export_objects = [ob]
+    if ob.type == 'ARMATURE':
+        export_objects.extend([
+            obj for obj in bpy.context.scene.objects
+            if obj.type == 'MESH' and any(
+                modifier.type == 'ARMATURE' and modifier.object == ob
+                for modifier in obj.modifiers
+            )
+        ])
+        if len(export_objects) == 1:
+            raise RuntimeError(
+                "No mesh is bound to armature %s; refusing to export a skeleton-only GLB" % ob.name
+            )
+    for obj in export_objects:
+        obj.select_set(True)
     bpy.context.view_layer.objects.active = ob
-    bpy.ops.export_scene.gltf(filepath=fp, export_format='GLB', use_selection=True)
-
+    bpy.ops.export_scene.gltf(
+        filepath=fp,
+        export_format='GLB',
+        use_selection=True,
+        export_skins=True,
+        export_animations=True
+    )
 
 def anim_idle(ao, h, fr=30):
     ac = bpy.data.actions.new(ao.name + '_Idle')
