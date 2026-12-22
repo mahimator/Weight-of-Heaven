@@ -66,5 +66,5 @@ Before calling this a validated build:
 1. Run the character re-export command above.
 2. Open the project in the target Godot 4.8 editor.
 3. Fix any import/parser warnings.
-4. Test pickup/drop, plate occupancy, gate opening and save/reload.
+4. Test Virgil dialogue, banner observation, latch activation, gate opening and save/reload.
 5. Check camera collision, movement, mouse capture and input remapping.
