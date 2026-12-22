@@ -1,5 +1,4 @@
 extends Node
-class_name SettingsManager
 
 ## SettingsManager - persistent game settings with safe defaults.
 ##
