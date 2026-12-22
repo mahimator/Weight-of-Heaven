@@ -20,6 +20,9 @@ func _ready() -> void:
 
 func restore_from_save(states: Dictionary) -> void:
 	_puzzle_states = states.duplicate(true)
+	for puzzle_id in _puzzle_states:
+		if is_complete(String(puzzle_id)):
+			EventBus.puzzle_completed.emit(String(puzzle_id))
 
 func set_component_state(puzzle_id: String, component_id: String, state: Variant) -> void:
 	var state_dict = _puzzle_states.get(puzzle_id, {})
