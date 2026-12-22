@@ -18,6 +18,9 @@ func _ready() -> void:
 			for key in saved:
 				_puzzle_states[key] = saved[key]
 
+func restore_from_save(states: Dictionary) -> void:
+	_puzzle_states = states.duplicate(true)
+
 func set_component_state(puzzle_id: String, component_id: String, state: Variant) -> void:
 	var state_dict = _puzzle_states.get(puzzle_id, {})
 	if typeof(state_dict) != TYPE_DICTIONARY:
