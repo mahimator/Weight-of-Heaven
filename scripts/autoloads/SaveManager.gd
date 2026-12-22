@@ -144,6 +144,9 @@ func _apply_loaded_state(data: Dictionary) -> void:
 	EventBus.load_completed.emit()
 
 func _apply_state(data: Dictionary) -> void:
+	if get_node_or_null("/root/PuzzleManager"):
+		PuzzleManager.restore_from_save(_get_dict(data, "puzzles"))
+
 	var player = GameManager.get_player()
 	if player:
 		var pos_data = _get_dict(data, "player").get("position", [])
