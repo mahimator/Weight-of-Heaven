@@ -1,21 +1,67 @@
-[gd_scene load_steps=5 format=3 uid="d6e9f3a1-1111-2222-3333-444455556666"]
+[gd_scene load_steps=12 format=3 uid="d6e9f3a1-1111-2222-3333-444455556666"]
 
-[ext_resource path="res://scripts/player/PlayerController.gd" type="Script" id="1_player_controller"]
-[ext_resource path="res://scripts/camera/CameraDirector.gd" type="Script" id="2_camera_director"]
-[ext_resource path="res://scripts/interaction/InteractionDetector.gd" type="Script" id="3_interaction_detector"]
-[ext_resource path="res://scripts/inventory/PhysicalInventory.gd" type="Script" id="4_physical_inventory"]
+[ext_resource type="Script" path="res://scripts/player/PlayerController.gd" id="1_player_controller"]
+[ext_resource type="Script" path="res://scripts/camera/CameraDirector.gd" id="2_camera_director"]
+[ext_resource type="Script" path="res://scripts/interaction/InteractionDetector.gd" id="3_interaction_detector"]
+[ext_resource type="Script" path="res://scripts/inventory/PhysicalInventory.gd" id="4_physical_inventory"]
+[ext_resource type="PackedScene" path="res://assets/models/characters/exports/CH-001_Dev.glb" id="5_dev_model"]
+[ext_resource type="Script" path="res://scripts/characters/CharacterVisual.gd" id="6_character_visual"]
 
 [node name="Player" type="CharacterBody3D"]
 script = ExtResource("1_player_controller")
 camera_pivot = NodePath("CameraPivot")
+visual_root_path = NodePath("VisualRoot")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="."]
-shape = SubResource("1_capsule")
+shape = SubResource("CapsuleShape_player")
+
+[node name="VisualRoot" type="Node3D" parent="."]
+script = ExtResource("6_character_visual")
+model_root_path = NodePath("ModelRoot")
+fallback_root_path = NodePath("Fallback")
+
+[node name="ModelRoot" parent="VisualRoot" instance=ExtResource("5_dev_model")]
+
+[node name="Fallback" type="Node3D" parent="VisualRoot"]
+
+[node name="Torso" type="MeshInstance3D" parent="VisualRoot/Fallback"]
+position = Vector3(0, 0, 0)
+mesh = SubResource("CapsuleMesh_torso")
+surface_material_override/0 = SubResource("Material_cloth")
+
+[node name="Head" type="MeshInstance3D" parent="VisualRoot/Fallback"]
+position = Vector3(0, 0.62, 0)
+mesh = SubResource("SphereMesh_head")
+surface_material_override/0 = SubResource("Material_skin")
+
+[node name="LeftLeg" type="MeshInstance3D" parent="VisualRoot/Fallback"]
+position = Vector3(-0.12, -0.55, 0)
+mesh = SubResource("CylinderMesh_leg")
+surface_material_override/0 = SubResource("Material_cloth")
+
+[node name="RightLeg" type="MeshInstance3D" parent="VisualRoot/Fallback"]
+position = Vector3(0.12, -0.55, 0)
+mesh = SubResource("CylinderMesh_leg")
+surface_material_override/0 = SubResource("Material_cloth")
+
+[node name="LeftArm" type="MeshInstance3D" parent="VisualRoot/Fallback"]
+position = Vector3(-0.31, 0.05, 0)
+rotation_degrees = Vector3(0, 0, -12)
+mesh = SubResource("CylinderMesh_arm")
+surface_material_override/0 = SubResource("Material_cloth")
+
+[node name="RightArm" type="MeshInstance3D" parent="VisualRoot/Fallback"]
+position = Vector3(0.31, 0.05, 0)
+rotation_degrees = Vector3(0, 0, 12)
+mesh = SubResource("CylinderMesh_arm")
+surface_material_override/0 = SubResource("Material_cloth")
 
 [node name="CameraPivot" type="Node3D" parent="."]
-position = Vector3(0, 1.4, 0)
+position = Vector3(0, 1.35, 0)
 
 [node name="Camera3D" type="Camera3D" parent="CameraPivot"]
+current = true
+fov = 65.0
 
 [node name="CameraDirector" type="Node" parent="CameraPivot"]
 script = ExtResource("2_camera_director")
@@ -23,24 +69,57 @@ camera_path = NodePath("../Camera3D")
 
 [node name="InteractionDetector" type="Node3D" parent="."]
 script = ExtResource("3_interaction_detector")
+camera_path = NodePath("../CameraPivot/Camera3D")
 
 [node name="ProximityArea" type="Area3D" parent="InteractionDetector"]
 monitorable = true
 monitoring = true
 
-[node name="ProximityShape" type="CollisionShape3D" parent="ProximityArea"]
-shape = SubResource("2_sphere")
+[node name="ProximityShape" type="CollisionShape3D" parent="InteractionDetector/ProximityArea"]
+shape = SubResource("SphereShape_proximity")
 
 [node name="PhysicalInventory" type="Node" parent="."]
 script = ExtResource("4_physical_inventory")
 hand_node_path = NodePath("HandMarker")
 
 [node name="HandMarker" type="Marker3D" parent="PhysicalInventory"]
-position = Vector3(0.5, -0.2, 0.6)
+position = Vector3(0.42, 0.25, -0.42)
 
-[sub_resource type="CapsuleShape3D" id="1_capsule"]
-radius = 0.35
+[sub_resource type="CapsuleShape3D" id="CapsuleShape_player"]
+radius = 0.32
 height = 1.8
 
-[sub_resource type="SphereShape3D" id="2_sphere"]
-radius = 2.5
+[sub_resource type="SphereShape3D" id="SphereShape_proximity"]
+radius = 2.75
+
+[sub_resource type="CapsuleMesh" id="CapsuleMesh_torso"]
+radius = 0.23
+height = 0.95
+radial_segments = 6
+rings = 2
+
+[sub_resource type="SphereMesh" id="SphereMesh_head"]
+radius = 0.17
+height = 0.34
+radial_segments = 8
+rings = 4
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_leg"]
+top_radius = 0.09
+bottom_radius = 0.10
+height = 0.62
+radial_segments = 6
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_arm"]
+top_radius = 0.055
+bottom_radius = 0.07
+height = 0.58
+radial_segments = 6
+
+[sub_resource type="StandardMaterial3D" id="Material_cloth"]
+albedo_color = Color(0.28, 0.24, 0.23, 1)
+roughness = 1.0
+
+[sub_resource type="StandardMaterial3D" id="Material_skin"]
+albedo_color = Color(0.72, 0.52, 0.38, 1)
+roughness = 1.0
