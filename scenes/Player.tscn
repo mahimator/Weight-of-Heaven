@@ -1,0 +1,46 @@
+[gd_scene load_steps=5 format=3 uid="d6e9f3a1-1111-2222-3333-444455556666"]
+
+[ext_resource path="res://scripts/player/PlayerController.gd" type="Script" id="1_player_controller"]
+[ext_resource path="res://scripts/camera/CameraDirector.gd" type="Script" id="2_camera_director"]
+[ext_resource path="res://scripts/interaction/InteractionDetector.gd" type="Script" id="3_interaction_detector"]
+[ext_resource path="res://scripts/inventory/PhysicalInventory.gd" type="Script" id="4_physical_inventory"]
+
+[node name="Player" type="CharacterBody3D"]
+script = ExtResource("1_player_controller")
+camera_pivot = NodePath("CameraPivot")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+shape = SubResource("1_capsule")
+
+[node name="CameraPivot" type="Node3D" parent="."]
+position = Vector3(0, 1.4, 0)
+
+[node name="Camera3D" type="Camera3D" parent="CameraPivot"]
+
+[node name="CameraDirector" type="Node" parent="CameraPivot"]
+script = ExtResource("2_camera_director")
+camera_path = NodePath("../Camera3D")
+
+[node name="InteractionDetector" type="Node3D" parent="."]
+script = ExtResource("3_interaction_detector")
+
+[node name="ProximityArea" type="Area3D" parent="InteractionDetector"]
+monitorable = true
+monitoring = true
+
+[node name="ProximityShape" type="CollisionShape3D" parent="ProximityArea"]
+shape = SubResource("2_sphere")
+
+[node name="PhysicalInventory" type="Node" parent="."]
+script = ExtResource("4_physical_inventory")
+hand_node_path = NodePath("HandMarker")
+
+[node name="HandMarker" type="Marker3D" parent="PhysicalInventory"]
+position = Vector3(0.5, -0.2, 0.6)
+
+[sub_resource type="CapsuleShape3D" id="1_capsule"]
+radius = 0.35
+height = 1.8
+
+[sub_resource type="SphereShape3D" id="2_sphere"]
+radius = 2.5
