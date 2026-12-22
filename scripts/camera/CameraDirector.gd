@@ -1,199 +1,137 @@
 extends Node
 class_name CameraDirector
 
-## CameraDirector - priority-based dynamic camera system (SRS Section 6).
-##
-## Systems request a profile; the director resolves conflicts by priority and
-## transitions smoothly. Requests are cancellable and restore the previous
-## valid profile. Cinematic overrides cannot permanently corrupt player state.
-##
-## Profiles are data-driven: distance, height, shoulder offset, FOV,
-## transition duration, collision behavior, target tracking.
-##
-## Initial profiles:
-##   exploration, inspection, interaction, dialogue, combat, traversal, cinematic
+## Third-person orbit camera. Profiles remain available for future authored
+## framing, while the default exploration camera follows the player pivot.
 
-@export_group("Profiles")
+@export var camera_path: NodePath = NodePath("../Camera3D")
+@export var mouse_sensitivity: float = 0.12
+@export var min_pitch_degrees: float = -35.0
+@export var max_pitch_degrees: float = 18.0
+@export var collision_padding: float = 0.18
+
 @export var exploration: Dictionary = {
-	"distance": 3.5, "height": 1.0, "shoulder_offset": 0.6, "fov": 65.0,
-	"transition": 0.4, "collision": true, "tracking": "smooth"
+	"distance": 3.7, "height": 0.45, "shoulder_offset": 0.55, "fov": 65.0, "transition": 0.35
 }
 @export var inspection: Dictionary = {
-	"distance": 2.2, "height": 0.6, "shoulder_offset": 0.2, "fov": 55.0,
-	"transition": 0.6, "collision": true, "tracking": "locked"
+	"distance": 2.2, "height": 0.35, "shoulder_offset": 0.15, "fov": 55.0, "transition": 0.4
 }
 @export var interaction: Dictionary = {
-	"distance": 2.0, "height": 0.8, "shoulder_offset": 0.3, "fov": 60.0,
-	"transition": 0.5, "collision": true, "tracking": "object"
+	"distance": 2.4, "height": 0.35, "shoulder_offset": 0.25, "fov": 60.0, "transition": 0.35
 }
 @export var dialogue: Dictionary = {
-	"distance": 2.8, "height": 0.7, "shoulder_offset": 0.4, "fov": 60.0,
-	"transition": 0.6, "collision": true, "tracking": "character"
+	"distance": 3.0, "height": 0.4, "shoulder_offset": 0.0, "fov": 60.0, "transition": 0.5
 }
 @export var combat: Dictionary = {
-	"distance": 4.5, "height": 1.2, "shoulder_offset": 0.8, "fov": 70.0,
-	"transition": 0.3, "collision": true, "tracking": "target"
+	"distance": 4.6, "height": 0.8, "shoulder_offset": 0.7, "fov": 70.0, "transition": 0.25
 }
 @export var traversal: Dictionary = {
-	"distance": 4.0, "height": 1.5, "shoulder_offset": 0.5, "fov": 70.0,
-	"transition": 0.5, "collision": true, "tracking": "authored"
+	"distance": 4.1, "height": 0.8, "shoulder_offset": 0.35, "fov": 68.0, "transition": 0.4
 }
 @export var cinematic: Dictionary = {
-	"distance": 5.0, "height": 2.0, "shoulder_offset": 0.0, "fov": 55.0,
-	"transition": 1.0, "collision": false, "tracking": "scripted"
+	"distance": 5.0, "height": 1.0, "shoulder_offset": 0.0, "fov": 55.0, "transition": 0.8
 }
 
-@export_group("References")
-@export var camera_path: NodePath = NodePath("Camera3D")
-
-# --- Internal ---
+var _camera: Camera3D
+var _pivot: Node3D
+var _pitch: float = -10.0
 var _active_profile_name: String = "exploration"
 var _active_profile: Dictionary = {}
-var _target_position: Vector3 = Vector3(0, 2, -4)
-var _target_look_at: Vector3 = Vector3(0, 1, 0)
-var _current_position: Vector3 = Vector3(0, 2, -4)
-var _current_look_at: Vector3 = Vector3(0, 1, 0)
-
-var _request_stack: Array = []
-var _next_cookie: int = 0
-
-var _target_node: Node3D = null
-var _camera_node: Camera3D = null
-
-var _is_cinematic_override: bool = false
+var _requests: Array[Dictionary] = []
+var _next_cookie: int = 1
+var _desired_local_position: Vector3 = Vector3(0.55, 0.45, 3.7)
 
 func _ready() -> void:
-	_camera_node = get_node_or_null(camera_path)
-	if not _camera_node:
-		push_error("CameraDirector: Camera3D not found at %s" % camera_path)
-	_apply_profile("exploration", true, -1.0)
+	_pivot = get_parent() as Node3D
+	_camera = get_node_or_null(camera_path) as Camera3D
+	if not _camera or not _pivot:
+		push_error("CameraDirector: camera or pivot is missing.")
+		return
 
-## Request a camera profile. Higher priority wins. Returns a cookie to cancel.
-func request_profile(profile_name: String, priority: int = 0, transition_duration: float = -1.0, target: Node3D = null) -> int:
-	var cookie = _next_cookie
-	_next_cookie += 1
+	_camera.make_current()
+	_apply_profile("exploration", true)
+	Input.mouse_mode = Input.MOUSE_MODE_CAPTURED
 
-	_request_stack = _request_stack.filter(func(r): return r["cookie"] != cookie)
-
-	var profile = _get_profile_dict(profile_name)
-	var dur: float
-	if transition_duration >= 0:
-		dur = transition_duration
-	else:
-		dur = profile.get("transition", 0.4)
-
-	_request_stack.append({
-		"name": profile_name,
-		"profile": profile,
-		"priority": priority,
-		"transition": dur,
-		"cookie": cookie,
-		"target": target
-	})
-	_request_stack.sort_custom(func(a, b): return a["priority"] > b["priority"])
-
-	_apply_request_stack()
-	return cookie
-
-## Cancel a previously issued request by cookie.
-func cancel_request(cookie: int) -> void:
-	var before = _request_stack.size()
-	_request_stack = _request_stack.filter(func(r): return r["cookie"] != cookie)
-	if _request_stack.size() != before:
-		_apply_request_stack()
-
-## Release the top request.
-func release_top() -> void:
-	if _request_stack.size() > 0:
-		_request_stack.pop_back()
-		_apply_request_stack()
-
-## Enter a cinematic override (takes highest priority).
-func enter_cinematic(profile_name: String = "cinematic", transition_duration: float = 1.0, target: Node3D = null) -> int:
-	_is_cinematic_override = true
-	return request_profile(profile_name, 1000, transition_duration, target)
-
-## Exit cinematic override, restoring previous valid profile.
-func exit_cinematic(cookie: int) -> void:
-	cancel_request(cookie)
-	_is_cinematic_override = false
-	_apply_request_stack()
-
-func _process(_delta: float) -> void:
-	if _transition_timer() > 0:
-		_apply_transition(_delta)
-
-	var target = _resolve_target()
-	if target:
-		_look_at_target(target)
+func _unhandled_input(event: InputEvent) -> void:
+	if event is InputEventMouseButton and event.pressed:
+		if Input.mouse_mode == Input.MOUSE_MODE_VISIBLE:
+			Input.mouse_mode = Input.MOUSE_MODE_CAPTURED
+	elif event.is_action_pressed("ui_cancel"):
+		Input.mouse_mode = Input.MOUSE_MODE_VISIBLE if Input.mouse_mode == Input.MOUSE_MODE_CAPTURED else Input.MOUSE_MODE_CAPTURED
+		get_viewport().set_input_as_handled()
+	elif event is InputEventMouseMotion and Input.mouse_mode == Input.MOUSE_MODE_CAPTURED:
+		_pivot.rotation.y -= event.relative.x * mouse_sensitivity * 0.01
+		_pitch = clampf(_pitch - event.relative.y * mouse_sensitivity * 0.01, min_pitch_degrees, max_pitch_degrees)
+		_camera.rotation.x = deg_to_rad(_pitch)
 
 func _physics_process(_delta: float) -> void:
-	_update_camera()
+	_correct_camera_collision()
 
-var _transition_start_time: float = 0.0
-var _transition_duration: float = 0.0
+func request_profile(profile_name: String, priority: int = 0, transition_duration: float = -1.0, target: Node3D = null) -> int:
+	var profile := _get_profile(profile_name)
+	if profile.is_empty():
+		push_warning("CameraDirector: unknown profile '%s'." % profile_name)
+		return -1
 
-func _transition_timer() -> float:
-	if _transition_duration <= 0:
-		return 0.0
-	var elapsed = Time.get_ticks_msec() / 1000.0 - _transition_start_time
-	var remaining = _transition_duration - elapsed
-	return clamp(remaining, 0.0, _transition_duration)
+	var cookie := _next_cookie
+	_next_cookie += 1
+	_requests.append({
+		"name": profile_name,
+		"priority": priority,
+		"duration": transition_duration if transition_duration >= 0.0 else float(profile.get("transition", 0.35)),
+		"target": target,
+		"cookie": cookie
+	})
+	_requests.sort_custom(func(a: Dictionary, b: Dictionary) -> bool: return int(a["priority"]) > int(b["priority"]))
+	_apply_top_request()
+	return cookie
 
-func _apply_transition(_delta: float) -> void:
-	var t: float
-	if _transition_duration > 0:
-		t = 1.0 - (_transition_timer() / _transition_duration)
-	else:
-		t = 1.0
-	t = _ease(t)
-	_current_position = _current_position.lerp(_target_position, t)
-	_current_look_at = _current_look_at.lerp(_target_look_at, t)
-	_update_camera()
+func cancel_request(cookie: int) -> void:
+	for i in range(_requests.size() - 1, -1, -1):
+		if int(_requests[i]["cookie"]) == cookie:
+			_requests.remove_at(i)
+	_apply_top_request()
 
-func _apply_request_stack() -> void:
-	if _request_stack.size() == 0:
-		_apply_profile("exploration", true, -1.0)
+func release_top() -> void:
+	if not _requests.is_empty():
+		_requests.remove_at(0)
+	_apply_top_request()
+
+func enter_cinematic(profile_name: String = "cinematic", transition_duration: float = 0.8, target: Node3D = null) -> int:
+	return request_profile(profile_name, 1000, transition_duration, target)
+
+func exit_cinematic(cookie: int) -> void:
+	cancel_request(cookie)
+
+func _apply_top_request() -> void:
+	if _requests.is_empty():
+		_apply_profile("exploration")
+		return
+	_apply_profile(String(_requests[0]["name"]), false, float(_requests[0]["duration"]))
+
+func _apply_profile(profile_name: String, immediate: bool = false, duration: float = -1.0) -> void:
+	var profile := _get_profile(profile_name)
+	if profile.is_empty() or not _camera:
 		return
 
-	var top = _request_stack[0]
-	var profile_name = top["name"]
-	if profile_name == _active_profile_name and not _is_cinematic_override:
-		_target_node = top["target"]
-		return
-
-	_apply_profile(profile_name, false, top["transition"])
 	_active_profile_name = profile_name
-	_target_node = top["target"]
-
-	EventBus.camera_profile_requested.emit(profile_name, top["priority"], top["transition"])
-
-func _apply_profile(name: String, immediate: bool = false, duration: float = -1.0) -> void:
-	var profile = _get_profile_dict(name)
-	if profile == null:
-		push_warning("CameraDirector: unknown profile %s" % name)
-		return
-
 	_active_profile = profile.duplicate()
-	var dur: float
-	if duration >= 0:
-		dur = duration
+	_desired_local_position = Vector3(
+		float(profile.get("shoulder_offset", 0.0)),
+		float(profile.get("height", 0.45)),
+		float(profile.get("distance", 3.7))
+	)
+	_camera.fov = float(profile.get("fov", 65.0))
+
+	var tween_duration := duration if duration >= 0.0 else float(profile.get("transition", 0.35))
+	var tween := create_tween().set_trans(Tween.TRANS_SINE).set_ease(Tween.EASE_OUT)
+	if immediate or tween_duration <= 0.0:
+		_camera.position = _desired_local_position
 	else:
-		dur = profile.get("transition", 0.4)
-	_transition_duration = dur
-	_transition_start_time = Time.get_ticks_msec() / 1000.0
+		tween.tween_property(_camera, "position", _desired_local_position, tween_duration)
 
-	var target = _resolve_target()
-	if target:
-		_compute_camera_target(profile, target)
-
-	if immediate:
-		_current_position = _target_position
-		_current_look_at = _target_look_at
-		_update_camera()
-
-func _get_profile_dict(name: String) -> Dictionary:
-	match name:
+func _get_profile(profile_name: String) -> Dictionary:
+	match profile_name:
 		"exploration": return exploration
 		"inspection": return inspection
 		"interaction": return interaction
@@ -203,75 +141,18 @@ func _get_profile_dict(name: String) -> Dictionary:
 		"cinematic": return cinematic
 		_: return {}
 
-func _resolve_target() -> Node3D:
-	if _target_node:
-		return _target_node
-	var player = GameManager.get_player()
-	if player:
-		return player
-	# Fallback: find a player node directly in the scene (for MVP greybox).
-	var root = get_tree().get_root()
-	if root:
-		var found = root.find_child("Player", true, false)
-		if found is CharacterBody3D:
-			return found
-	return null
-
-func _compute_camera_target(profile: Dictionary, target: Node3D) -> void:
-	var distance = profile.get("distance", 3.5)
-	var height = profile.get("height", 1.0)
-	var shoulder = profile.get("shoulder_offset", 0.0)
-
-	var target_pos = target.global_position
-	var look_at = target_pos + Vector3(0, height, 0)
-
-	var basis = Basis.IDENTITY
-	if target is Node3D:
-		basis = target.global_transform.basis
-
-	var back = -basis.z
-	var up = Vector3.UP
-	var right = basis.x
-
-	var offset = back * distance + up * height + right * shoulder
-	_target_position = target_pos + offset
-	_target_look_at = look_at
-
-func _update_camera() -> void:
-	if not _camera_node:
+func _correct_camera_collision() -> void:
+	if not _camera or not _pivot:
 		return
-	_camera_node.global_position = _current_position
-	_camera_node.look_at(_current_look_at, Vector3.UP)
-
-	var fov = _active_profile.get("fov", 65.0)
-	_camera_node.fov = fov
-
-	if _active_profile.get("collision", true):
-		_camera_collision_correction(_current_position, _target_look_at)
-
-func _camera_collision_correction(desired: Vector3, look_at: Vector3) -> void:
-	if not _camera_node:
-		return
-	var space = get_world_3d().direct_space_state
-	var from = look_at
-	var to = desired
-	var query = PhysicsRayQueryParameters3D.create(from, to)
-	query.exclude = [get_node_or_null("..")]
-	var result = space.intersect_ray(query)
-	if result.has("collider"):
-		var hit = result.position
-		var normal = result.normal
-		_camera_node.global_position = hit + normal * 0.15
-
-func _look_at_target(target: Node3D) -> void:
-	var tracking = _active_profile.get("tracking", "smooth")
-	if tracking in ["smooth", "character", "dialogue"]:
-		var direction = (target.global_position - _current_position).normalized()
-		direction.y = 0
-		if direction.length() > 0.001:
-			var angle = atan2(direction.x, direction.z)
-			_camera_node.rotation = Vector3(_camera_node.rotation.x, angle, _camera_node.rotation.z)
-
-func _ease(t: float) -> float:
-	return t * t * (3.0 - 2.0 * t)
-
+	var origin := _pivot.global_position + Vector3.UP * 0.35
+	var desired := _camera.global_position
+	var query := PhysicsRayQueryParameters3D.create(origin, desired)
+	var player := _pivot.get_parent()
+	if player is CollisionObject3D:
+		query.exclude = [player.get_rid()]
+	var hit := get_world_3d().direct_space_state.intersect_ray(query)
+	if hit.is_empty():
+		_camera.position = _desired_local_position
+	else:
+		var safe_point: Vector3 = hit.position + hit.normal * collision_padding
+		_camera.global_position = safe_point
