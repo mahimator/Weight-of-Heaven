@@ -1,5 +1,4 @@
 extends Node
-class_name PuzzleManager
 
 ## PuzzleManager - tracks puzzle state and emits completion events (SRS Section 9).
 ##
