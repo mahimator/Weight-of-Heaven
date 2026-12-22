@@ -49,6 +49,7 @@ func _ready() -> void:
 		return
 
 	_camera.make_current()
+	_camera.rotation.x = deg_to_rad(_pitch)
 	_apply_profile("exploration", true)
 	Input.mouse_mode = Input.MOUSE_MODE_CAPTURED
 
