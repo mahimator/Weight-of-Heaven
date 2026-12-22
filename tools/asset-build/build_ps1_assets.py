@@ -2,7 +2,7 @@
 The Weight of Heaven - PS1/PSX Asset Builder
 Builds character models (single mesh, vertex-shaded) and object props,
 with minimal Godot-friendly rigs and Blender-authored animations (no Mixamo).
-Exports GLB per asset into category folders under ./models/
+Exports editable sources and Godot-ready GLBs into the repository's assets/models folders.
 
 Run from the repository root: blender --background --python tools/asset-build/build_ps1_assets.py
 """
