@@ -1,0 +1,209 @@
+[gd_scene load_steps=12 format=3 uid="v5lcsl1c-1111-2222-3333-444455556666"]
+
+[ext_resource path="res://scenes/Player.tscn" type="PackedScene" id="1_player_scene"]
+[ext_resource path="res://scripts/puzzle/PressurePlate.gd" type="Script" id="2_pressure_plate"]
+[ext_resource path="res://scripts/puzzle/PuzzleDoor.gd" type="Script" id="3_puzzle_door"]
+[ext_resource path="res://scripts/puzzle/PuzzleGate.gd" type="Script" id="6_puzzle_gate"]
+[ext_resource path="res://scripts/interaction/PhysicalObject.gd" type="Script" id="4_physical_object"]
+[ext_resource path="res://scripts/ui/InteractionPromptUI.gd" type="Script" id="5_interaction_prompt"]
+
+[node name="VerticalSlice" type="Node3D"]
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="."]
+direction = Vector3(0.5, -1, 0.3)
+energy = 1.5
+
+# --- Floor ---
+[node name="Floor" type="StaticBody3D" parent="."]
+position = Vector3(0, 0, 0)
+
+[node name="FloorShape" type="CollisionShape3D" parent="Floor"]
+shape = SubResource("1_floor_box")
+
+[node name="FloorMesh" type="MeshInstance3D" parent="Floor"]
+mesh = SubResource("2_floor_mesh")
+
+# --- Walls (tall, at the edges of the room) ---
+[node name="WallBack" type="StaticBody3D" parent="."]
+position = Vector3(0, 3, -10)
+
+[node name="WallBackShape" type="CollisionShape3D" parent="WallBack"]
+shape = SubResource("3_wall_box")
+
+[node name="WallBackMesh" type="MeshInstance3D" parent="WallBack"]
+mesh = SubResource("4_wall_mesh")
+
+[node name="WallFront" type="StaticBody3D" parent="."]
+position = Vector3(0, 3, 10)
+
+[node name="WallFrontShape" type="CollisionShape3D" parent="WallFront"]
+shape = SubResource("3_wall_box")
+
+[node name="WallFrontMesh" type="MeshInstance3D" parent="WallFront"]
+mesh = SubResource("4_wall_mesh")
+
+[node name="WallLeft" type="StaticBody3D" parent="."]
+position = Vector3(-10, 3, 0)
+
+[node name="WallLeftShape" type="CollisionShape3D" parent="WallLeft"]
+shape = SubResource("5_wall_box")
+
+[node name="WallLeftMesh" type="MeshInstance3D" parent="WallLeft"]
+mesh = SubResource("4_wall_mesh")
+
+[node name="WallRight" type="StaticBody3D" parent="."]
+position = Vector3(10, 3, 0)
+
+[node name="WallRightShape" type="CollisionShape3D" parent="WallRight"]
+shape = SubResource("5_wall_box")
+
+[node name="WallRightMesh" type="MeshInstance3D" parent="WallRight"]
+mesh = SubResource("4_wall_mesh")
+
+# --- Player instance ---
+[node name="Player" type="CharacterBody3D" parent="." instance=ExtResource("1_player_scene")]
+position = Vector3(0, 1.4, 6)
+
+# --- Physical Objects (3 interactables) ---
+[node name="ObjectA" type="StaticBody3D" parent="."]
+script = ExtResource("4_physical_object")
+position = Vector3(-1, 0.25, 2)
+interaction_id = "obj_a"
+display_name = "Stone Weight A"
+object_id = "obj_a"
+persist_state = true
+
+[node name="ObjectAMesh" type="MeshInstance3D" parent="ObjectA"]
+mesh = SubResource("6_object_mesh")
+
+[node name="ObjectAShape" type="CollisionShape3D" parent="ObjectA"]
+shape = SubResource("7_object_box")
+
+[node name="ObjectB" type="StaticBody3D" parent="."]
+script = ExtResource("4_physical_object")
+position = Vector3(1, 0.25, 2)
+interaction_id = "obj_b"
+display_name = "Stone Weight B"
+object_id = "obj_b"
+persist_state = true
+
+[node name="ObjectBMesh" type="MeshInstance3D" parent="ObjectB"]
+mesh = SubResource("6_object_mesh")
+
+[node name="ObjectBShape" type="CollisionShape3D" parent="ObjectB"]
+shape = SubResource("7_object_box")
+
+[node name="ObjectC" type="StaticBody3D" parent="."]
+script = ExtResource("4_physical_object")
+position = Vector3(3, 0.25, 2)
+interaction_id = "obj_c"
+display_name = "Stone Weight C"
+object_id = "obj_c"
+persist_state = true
+
+[node name="ObjectCMesh" type="MeshInstance3D" parent="ObjectC"]
+mesh = SubResource("6_object_mesh")
+
+[node name="ObjectCShape" type="CollisionShape3D" parent="ObjectC"]
+shape = SubResource("7_object_box")
+
+# --- Pressure Plates (puzzle components) ---
+[node name="PlateA" type="Area3D" parent="."]
+script = ExtResource("2_pressure_plate")
+position = Vector3(-1, 0, 4)
+puzzle_id = "slice_puzzle_1"
+component_id = "plate_a"
+required_object_id = "obj_a"
+
+[node name="PlateAMesh" type="MeshInstance3D" parent="PlateA"]
+mesh = SubResource("8_plate_mesh")
+position = Vector3(0, 0, 0)
+
+[node name="PlateACol" type="CollisionShape3D" parent="PlateA"]
+shape = SubResource("9_plate_box")
+
+[node name="PlateB" type="Area3D" parent="."]
+script = ExtResource("2_pressure_plate")
+position = Vector3(1, 0, 4)
+puzzle_id = "slice_puzzle_1"
+component_id = "plate_b"
+
+[node name="PlateBMesh" type="MeshInstance3D" parent="PlateB"]
+mesh = SubResource("8_plate_mesh")
+position = Vector3(0, 0, 0)
+
+[node name="PlateBCol" type="CollisionShape3D" parent="PlateB"]
+shape = SubResource("9_plate_box")
+
+[node name="PlateC" type="Area3D" parent="."]
+script = ExtResource("2_pressure_plate")
+position = Vector3(3, 0, 4)
+puzzle_id = "slice_puzzle_1"
+component_id = "plate_c"
+
+[node name="PlateCMesh" type="MeshInstance3D" parent="PlateC"]
+mesh = SubResource("8_plate_mesh")
+position = Vector3(0, 0, 0)
+
+[node name="PlateCCol" type="CollisionShape3D" parent="PlateC"]
+shape = SubResource("9_plate_box")
+
+# --- Puzzle Door (opens when all plates pressed) ---
+[node name="PuzzleDoor" type="StaticBody3D" parent="."]
+script = ExtResource("3_puzzle_door")
+position = Vector3(0, 1.5, 7)
+puzzle_id = "slice_puzzle_1"
+open_distance = 4.0
+axis = Vector3(0, 0, -1)
+
+[node name="DoorShape" type="CollisionShape3D" parent="PuzzleDoor"]
+shape = SubResource("10_door_box")
+
+[node name="DoorMesh" type="MeshInstance3D" parent="PuzzleDoor"]
+mesh = SubResource("11_door_mesh")
+
+[node name="PuzzleGate" type="Node3D" parent="."]
+script = ExtResource("6_puzzle_gate")
+puzzle_id = "slice_puzzle_1"
+plate_a = NodePath("PlateA")
+plate_b = NodePath("PlateB")
+plate_c = NodePath("PlateC")
+door = NodePath("PuzzleDoor")
+
+# --- UI ---
+[node name="InteractionPromptUI" type="CanvasLayer" parent="."]
+script = ExtResource("5_interaction_prompt")
+
+# --- SubResources ---
+[sub_resource type="BoxShape3D" id="1_floor_box"]
+size = Vector3(20, 1, 20)
+
+[sub_resource type="BoxShape3D" id="3_wall_box"]
+size = Vector3(22, 6, 1)
+
+[sub_resource type="BoxShape3D" id="5_wall_box"]
+size = Vector3(1, 6, 22)
+
+[sub_resource type="BoxMesh" id="2_floor_mesh"]
+size = Vector3(20, 1, 20)
+
+[sub_resource type="BoxMesh" id="4_wall_mesh"]
+size = Vector3(22, 6, 1)
+
+[sub_resource type="BoxMesh" id="6_object_mesh"]
+size = Vector3(0.5, 0.5, 0.5)
+
+[sub_resource type="BoxShape3D" id="7_object_box"]
+size = Vector3(0.5, 0.5, 0.5)
+
+[sub_resource type="BoxMesh" id="8_plate_mesh"]
+size = Vector3(1.2, 0.16, 1.2)
+
+[sub_resource type="BoxShape3D" id="9_plate_box"]
+size = Vector3(1.2, 0.16, 1.2)
+
+[sub_resource type="BoxShape3D" id="10_door_box"]
+size = Vector3(1.6, 3, 0.2)
+
+[sub_resource type="BoxMesh" id="11_door_mesh"]
+size = Vector3(1.6, 3, 0.2)
