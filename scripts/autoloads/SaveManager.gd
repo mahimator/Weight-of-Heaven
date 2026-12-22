@@ -1,5 +1,4 @@
 extends Node
-class_name SaveManager
 
 ## SaveManager - versioned save / load with safe writes and migration.
 ##
@@ -27,7 +26,7 @@ var current_slot: String = DEFAULT_SLOT
 var save_data: Dictionary = {}
 
 func _ready() -> void:
-	DirAccess.make_dir_recursive_absolute(SAVE_DIR)
+	DirAccess.make_dir_recursive_absolute(ProjectSettings.globalize_path(SAVE_DIR))
 
 func _get_slot_path(slot: String) -> String:
 	return SAVE_DIR.path_join(slot + ".json")
@@ -55,7 +54,7 @@ func save_game(slot: String = "") -> bool:
 	if da == null:
 		push_error("SaveManager: cannot open save dir %s" % SAVE_DIR)
 		return false
-	var err = da.rename(temp, path)
+	var err = da.rename(temp.get_file(), path.get_file())
 	if err != OK:
 		push_error("SaveManager: failed to finalize save %s (error %d)" % [path, err])
 		return false
@@ -100,7 +99,7 @@ func clear_save(slot: String = "") -> bool:
 	if FileAccess.file_exists(path):
 		var da = DirAccess.open(SAVE_DIR)
 		if da:
-			da.remove(path)
+			da.remove(path.get_file())
 		save_data = {}
 		return true
 	return false
@@ -113,7 +112,7 @@ func _capture_state() -> Dictionary:
 	var player_scene = ""
 	if player:
 		player_pos = player.global_position
-		player_scene = player.scene_file_path or ""
+		player_scene = player.scene_file_path if not player.scene_file_path.is_empty() else ""
 
 	return {
 		"schema_version": SAVE_SCHEMA_VERSION,
