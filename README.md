@@ -33,7 +33,7 @@ The project uses the GL Compatibility renderer for the current retro-oriented pr
 | Q | Drop carried object |
 | Z / X | Rotate carried object |
 
-The Kajalvan tutorial currently asks the player to inspect the moving banner, then operate the gate latch. The banner is animated by a simple wind sway. This records the observation and unlocks the latch interaction.
+The Kajalvan tutorial currently asks the player to meet Virgil, inspect the moving banner, then operate the gate latch. The banner is animated by a simple wind sway. This records the observation and unlocks the latch interaction. The dialogue panel pauses exploration while a conversation is open and advances with E or Enter.
 
 ## Assets
 
