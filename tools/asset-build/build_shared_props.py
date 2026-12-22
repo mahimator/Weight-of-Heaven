@@ -6,8 +6,9 @@ Organized by subcategory folders under shared_props/.
 import bpy, bmesh, math, os
 from mathutils import Vector
 
-ROOT = '/Users/madhavtrivedi/weight-of-heaven/models'
-SP = os.path.join(ROOT, 'shared_props')
+PROJECT_ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
+PROP_SOURCE = os.path.join(PROJECT_ROOT, "assets", "models", "props", "source")
+PROP_EXPORTS = os.path.join(PROJECT_ROOT, "assets", "models", "props", "exports")
 
 
 def reset():
@@ -55,10 +56,10 @@ def build_prop(oid, bfn, sub, color=(0.8, 0.8, 0.8)):
     for p in me.polygons:
         for li in p.loop_indices:
             cl.data[li].color = (*color, 1.0)
-    od = os.path.join(SP, sub)
-    os.makedirs(od, exist_ok=True)
-    glb = os.path.join(od, oid + '.glb')
-    blend = os.path.join(od, oid + '.blend')
+    os.makedirs(PROP_SOURCE, exist_ok=True)
+    os.makedirs(PROP_EXPORTS, exist_ok=True)
+    glb = os.path.join(PROP_EXPORTS, oid + '.glb')
+    blend = os.path.join(PROP_SOURCE, oid + '.blend')
     ob.select_set(True); bpy.context.view_layer.objects.active = ob
     export_glb(ob, glb)
     bpy.ops.wm.save_as_mainfile(filepath=blend)
