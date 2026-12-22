@@ -1,30 +1,24 @@
 extends StaticBody3D
 class_name PuzzleDoor
 
-## PuzzleDoor - opens when its puzzle is complete (SRS Section 9).
-##
-## Listens to PuzzleManager for puzzle_completed on its puzzle_id and slides
-## open. Emits an environmental event for narrative/audio consumers.
+## Slides the physical door clear when its associated puzzle is completed.
 
 @export_group("Door")
 @export var puzzle_id: String = ""
 @export var open_distance: float = 3.0
 @export var open_speed: float = 3.0
-@export var axis: Vector3 = Vector3(0, 1, 0)
+@export var axis: Vector3 = Vector3(0.0, 1.0, 0.0)
 
-var _original_position: Vector3
-var _target_position: Vector3
+var _closed_position: Vector3
+var _open_position: Vector3
 var _is_open: bool = false
 
 func _ready() -> void:
-	_original_position = global_position
-	_target_position = _original_position + axis.normalized() * open_distance
-
+	_closed_position = global_position
+	_open_position = _closed_position + axis.normalized() * open_distance
 	PuzzleManager.puzzle_completed.connect(_on_puzzle_completed)
 	PuzzleManager.puzzle_reset.connect(_on_puzzle_reset)
-
-	if PuzzleManager.is_complete(puzzle_id):
-		_is_open = true
+	_is_open = PuzzleManager.is_complete(puzzle_id)
 
 func _on_puzzle_completed(completed_id: String) -> void:
 	if completed_id == puzzle_id:
@@ -35,11 +29,6 @@ func _on_puzzle_reset(reset_id: String) -> void:
 	if reset_id == puzzle_id:
 		_is_open = false
 
-func _process(delta: float) -> void:
-	var target: Vector3
-	if _is_open:
-		target = _target_position
-	else:
-		target = _original_position
-	global_position = global_position.lerp(target, open_speed * delta)
-
+func _physics_process(delta: float) -> void:
+	var target := _open_position if _is_open else _closed_position
+	global_position = global_position.move_toward(target, open_speed * delta)
