@@ -4,7 +4,7 @@ Builds character models (single mesh, vertex-shaded) and object props,
 with minimal Godot-friendly rigs and Blender-authored animations (no Mixamo).
 Exports GLB per asset into category folders under ./models/
 
-Usage in Blender: exec(open('build_ps1_assets.py').read())
+Run from the repository root: blender --background --python tools/asset-build/build_ps1_assets.py
 """
 import bpy, bmesh, math, os
 from mathutils import Vector
