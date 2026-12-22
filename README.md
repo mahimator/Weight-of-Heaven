@@ -6,7 +6,7 @@ A third-person narrative adventure inspired by Dante's *Divine Comedy*, set in t
 
 This repository contains the narrative and production documentation, a Godot 4.8 prototype project, source Blender assets, GLB exports and the first playable Kajalvan interaction prototype.
 
-The active boot scene is `scenes/Boot.tscn`, which loads `scenes/KajalvanPrototype.tscn`.
+The main scene is `scenes/KajalvanPrototype.tscn`. `scenes/Boot.tscn` remains available as an optional wrapper scene.
 
 This is an early playable prototype, not a complete game build. The main chapter environments, dialogue implementation, full animation coverage, audio, save/load playtesting and remaining 61-scene sequence implementation are still in production.
 
