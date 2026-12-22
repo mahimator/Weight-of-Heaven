@@ -16,7 +16,7 @@
 | Interactive/mechanism exports | 34 GLB files | Sampled GLBs contain visible mesh primitives |
 | Shared prop sources | 55 Blender files | Source assets present |
 | Shared prop exports | 55 GLB files | Sampled GLBs contain visible mesh primitives |
-| Environment model kit | No dedicated modular environment kit yet | Kajalvan prototype currently combines Godot primitives and selected prop GLBs |
+| Environment model kit | 12-module starter environment kit generator committed; generated exports appear after running Blender | Kajalvan prototype currently combines Godot primitives and selected prop GLBs |
 
 The exact inventory should be refreshed from the repository tree when new assets are added.
 
@@ -43,6 +43,10 @@ After export, inspect a character GLB in Godot or Blender and confirm that:
 - the model is visible at the expected 1.6–1.8 metre scale.
 
 The player scene currently uses a simple procedural fallback body if the imported Dev GLB still has no visible mesh. That fallback is only for controller testing, not final character art.
+
+## Environment kit generation
+
+A Blender generator now exists at `tools/asset-build/build_environment_kit.py`. It creates 12 modular environment assets (walls, floor, arch, column, stairs, bridge, cliff, retaining wall, counter, gate frame and tomb) in the environment source/export folders. The generator has been committed but was not executed in the current environment because Blender is unavailable.
 
 ## Current playable integration
 
