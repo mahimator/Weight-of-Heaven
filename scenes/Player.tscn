@@ -7,6 +7,45 @@
 [ext_resource type="PackedScene" path="res://assets/models/characters/exports/CH-001_Dev.glb" id="5_dev_model"]
 [ext_resource type="Script" path="res://scripts/characters/CharacterVisual.gd" id="6_character_visual"]
 
+[sub_resource type="CapsuleShape3D" id="CapsuleShape_player"]
+radius = 0.32
+height = 1.8
+
+[sub_resource type="SphereShape3D" id="SphereShape_proximity"]
+radius = 2.75
+
+[sub_resource type="CapsuleMesh" id="CapsuleMesh_torso"]
+radius = 0.23
+height = 0.95
+radial_segments = 6
+rings = 2
+
+[sub_resource type="SphereMesh" id="SphereMesh_head"]
+radius = 0.17
+height = 0.34
+radial_segments = 8
+rings = 4
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_leg"]
+top_radius = 0.09
+bottom_radius = 0.10
+height = 0.62
+radial_segments = 6
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_arm"]
+top_radius = 0.055
+bottom_radius = 0.07
+height = 0.58
+radial_segments = 6
+
+[sub_resource type="StandardMaterial3D" id="Material_cloth"]
+albedo_color = Color(0.28, 0.24, 0.23, 1)
+roughness = 1.0
+
+[sub_resource type="StandardMaterial3D" id="Material_skin"]
+albedo_color = Color(0.72, 0.52, 0.38, 1)
+roughness = 1.0
+
 [node name="Player" type="CharacterBody3D"]
 script = ExtResource("1_player_controller")
 camera_pivot = NodePath("CameraPivot")
@@ -84,42 +123,3 @@ hand_node_path = NodePath("HandMarker")
 
 [node name="HandMarker" type="Marker3D" parent="PhysicalInventory"]
 position = Vector3(0.42, 0.25, -0.42)
-
-[sub_resource type="CapsuleShape3D" id="CapsuleShape_player"]
-radius = 0.32
-height = 1.8
-
-[sub_resource type="SphereShape3D" id="SphereShape_proximity"]
-radius = 2.75
-
-[sub_resource type="CapsuleMesh" id="CapsuleMesh_torso"]
-radius = 0.23
-height = 0.95
-radial_segments = 6
-rings = 2
-
-[sub_resource type="SphereMesh" id="SphereMesh_head"]
-radius = 0.17
-height = 0.34
-radial_segments = 8
-rings = 4
-
-[sub_resource type="CylinderMesh" id="CylinderMesh_leg"]
-top_radius = 0.09
-bottom_radius = 0.10
-height = 0.62
-radial_segments = 6
-
-[sub_resource type="CylinderMesh" id="CylinderMesh_arm"]
-top_radius = 0.055
-bottom_radius = 0.07
-height = 0.58
-radial_segments = 6
-
-[sub_resource type="StandardMaterial3D" id="Material_cloth"]
-albedo_color = Color(0.28, 0.24, 0.23, 1)
-roughness = 1.0
-
-[sub_resource type="StandardMaterial3D" id="Material_skin"]
-albedo_color = Color(0.72, 0.52, 0.38, 1)
-roughness = 1.0
