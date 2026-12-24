@@ -15,7 +15,14 @@ class_name PhysicalObject
 var _carried: bool = false
 var _placement_snap_points: Array = []
 
+var _event_bus: EventBus
+var _save_manager: SaveManager
+var _game_manager: GameManager
+
 func _ready() -> void:
+	_event_bus = get_node("/root/EventBus")
+	_save_manager = get_node("/root/SaveManager")
+	_game_manager = get_node("/root/GameManager")
 	if not get_node_or_null("CollisionShape3D"):
 		push_warning("PhysicalObject %s: no CollisionShape3D; raycast may not hit" % interaction_id)
 
@@ -58,8 +65,27 @@ func try_snap_to_placement() -> bool:
 	return false
 
 func _get_inventory() -> PhysicalInventory:
-	var player = GameManager.get_player()
+	var player = _game_manager.get_player()
 	if player:
 		return player.get_node_or_null("PhysicalInventory")
 	return null
 
+func interact() -> bool:
+	if not is_available():
+		return false
+	var handled = _on_interact()
+	if handled:
+		_event_bus.interaction_completed.emit(get_interaction_id())
+		if persist_state and object_id != "":
+			_save_manager.set_object_state(object_id, _get_persist_state())
+		return true
+	return false
+
+func _get_persist_state() -> Dictionary:
+	return {"available": available}
+
+func restore_state(state: Dictionary) -> void:
+	available = state.get("available", true)
+
+func _get_interaction_method() -> String:
+	return interaction_method

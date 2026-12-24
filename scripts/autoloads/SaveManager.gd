@@ -26,8 +26,13 @@ const DEFAULT_SLOT: String = "autosave"
 var current_slot: String = DEFAULT_SLOT
 var save_data: Dictionary = {}
 
+var _event_bus: EventBus
+var _game_manager: GameManager
+
 func _ready() -> void:
 	DirAccess.make_dir_recursive_absolute(SAVE_DIR)
+	_event_bus = get_node("/root/EventBus")
+	_game_manager = get_node("/root/GameManager")
 
 func _get_slot_path(slot: String) -> String:
 	return SAVE_DIR.path_join(slot + ".json")
@@ -62,7 +67,7 @@ func save_game(slot: String = "") -> bool:
 
 	current_slot = target
 	save_data = payload.duplicate()
-	EventBus.save_completed.emit(target)
+	_event_bus.save_completed.emit(target)
 	return true
 
 func load_game(slot: String = "") -> bool:
@@ -87,7 +92,7 @@ func load_game(slot: String = "") -> bool:
 	_apply_state(migrated)
 
 	current_slot = target
-	EventBus.load_completed.emit()
+	_event_bus.load_completed.emit()
 	return true
 
 func has_save(slot: String = "") -> bool:
@@ -108,7 +113,7 @@ func clear_save(slot: String = "") -> bool:
 ## ---- State capture / apply ----
 
 func _capture_state() -> Dictionary:
-	var player = GameManager.get_player()
+	var player = _game_manager.get_player()
 	var player_pos = Vector3.ZERO
 	var player_scene = ""
 	if player:
@@ -131,7 +136,7 @@ func _capture_state() -> Dictionary:
 	}
 
 func _apply_state(data: Dictionary) -> void:
-	var player = GameManager.get_player()
+	var player = _game_manager.get_player()
 	if player:
 		var pos_data = _get_dict(data, "player").get("position", [])
 		if pos_data.size() >= 3:
@@ -140,7 +145,7 @@ func _apply_state(data: Dictionary) -> void:
 	for key in ["world_state", "puzzles", "narrative_flags", "discoveries", "objects", "guides", "ending_state"]:
 		var sub = _get_dict(data, key)
 		for entry in sub:
-			EventBus.state_changed.emit(entry.key, entry.value)
+			_event_bus.state_changed.emit(entry.key, entry.value)
 
 ## ---- Migration ----
 
@@ -167,7 +172,7 @@ func set_world_state(entity_id: String, value: Variant) -> void:
 	var ws = _get_dict(save_data, "world_state")
 	ws[entity_id] = value
 	save_data["world_state"] = ws
-	EventBus.state_changed.emit(entity_id, value)
+	_event_bus.state_changed.emit(entity_id, value)
 
 func get_world_state(entity_id: String, default: Variant = null) -> Variant:
 	return _get_dict(save_data, "world_state").get(entity_id, default)
@@ -176,7 +181,7 @@ func set_puzzle_state(puzzle_id: String, state: Variant) -> void:
 	var ps = _get_dict(save_data, "puzzles")
 	ps[puzzle_id] = state
 	save_data["puzzles"] = ps
-	EventBus.state_changed.emit(puzzle_id, state)
+	_event_bus.state_changed.emit(puzzle_id, state)
 
 func get_puzzle_state(puzzle_id: String, default: Variant = null) -> Variant:
 	return _get_dict(save_data, "puzzles").get(puzzle_id, default)
@@ -185,7 +190,7 @@ func set_narrative_flag(flag_id: String, value: Variant) -> void:
 	var nf = _get_dict(save_data, "narrative_flags")
 	nf[flag_id] = value
 	save_data["narrative_flags"] = nf
-	EventBus.narrative_flag_set.emit(flag_id, value)
+	_event_bus.narrative_flag_set.emit(flag_id, value)
 
 func get_narrative_flag(flag_id: String, default: Variant = false) -> Variant:
 	return _get_dict(save_data, "narrative_flags").get(flag_id, default)
@@ -208,4 +213,3 @@ func set_guide_data(guide_id: String, name: String, portrait_path: String = "") 
 
 func get_guide_data(guide_id: String) -> Dictionary:
 	return _get_dict(save_data, "guides").get(guide_id, {})
-

@@ -33,12 +33,20 @@ var current_level_index: int = -1
 var current_realm: String = ""
 var _realms_completed: Array = []
 
+var _save_manager: SaveManager
+var _game_manager: GameManager
+var _narrative_flags: NarrativeFlags
+
 func _ready() -> void:
 	# Resume from save if available
-	var saved_index = int(SaveManager.get_narrative_flag("current_level_index", "-1"))
+	_save_manager = get_node("/root/SaveManager")
+	_game_manager = get_node("/root/GameManager")
+	_narrative_flags = get_node("/root/NarrativeFlags")
+
+	var saved_index = int(_save_manager.get_narrative_flag("current_level_index", "-1"))
 	if saved_index >= 0:
 		current_level_index = saved_index
-		current_realm = SaveManager.get_narrative_flag("current_realm", "")
+		current_realm = _save_manager.get_narrative_flag("current_realm", "")
 
 func get_current_level() -> Dictionary:
 	if current_level_index < 0 or current_level_index >= _level_sequence.size():
@@ -71,7 +79,7 @@ func load_level_by_id(level_id: String) -> bool:
 			_save_progress()
 			var scene = ResourceLoader.load(_level_sequence[i].scene)
 			if scene:
-				GameManager.load_scene(scene)
+				_game_manager.load_scene(scene)
 				return true
 			return false
 	return false
@@ -88,26 +96,26 @@ func _load_level(level: Dictionary) -> bool:
 
 	var scene = ResourceLoader.load(level.scene)
 	if scene:
-		GameManager.load_scene(scene)
+		_game_manager.load_scene(scene)
 		return true
 	return false
 
 func complete_realm(realm: String) -> void:
 	if not _realms_completed.has(realm):
 		_realms_completed.append(realm)
-		SaveManager.set_narrative_flag("realm_%s_complete" % realm, true)
+		_save_manager.set_narrative_flag("realm_%s_complete" % realm, true)
 		realm_completed.emit(realm)
 
 func is_realm_completed(realm: String) -> bool:
-	return _realms_completed.has(realm) or SaveManager.get_narrative_flag("realm_%s_complete" % realm, false)
+	return _realms_completed.has(realm) or _save_manager.get_narrative_flag("realm_%s_complete" % realm, false)
 
 func _save_progress() -> void:
-	SaveManager.set_narrative_flag("current_realm", current_realm)
-	SaveManager.set_narrative_flag("current_level_index", current_level_index)
-	SaveManager.save_game()
+	_save_manager.set_narrative_flag("current_realm", current_realm)
+	_save_manager.set_narrative_flag("current_level_index", current_level_index)
+	_save_manager.save_game()
 
 func _end_game() -> bool:
-	var ending_data = NarrativeFlags.ending_b_eligible()
+	var ending_data = _narrative_flags.ending_b_eligible()
 	var ending: String
 	if ending_data.eligible:
 		ending = "embrace"
@@ -115,8 +123,8 @@ func _end_game() -> bool:
 		ending = "fall"
 
 	var target_id = "END-%s" % ending.to_upper()
-	SaveManager.set_narrative_flag("ending_state", {"ending": ending})
-	SaveManager.save_game()
+	_save_manager.set_narrative_flag("ending_state", {"ending": ending})
+	_save_manager.save_game()
 
 	# Load the ending scene directly
 	for i in range(_level_sequence.size()):
@@ -125,11 +133,10 @@ func _end_game() -> bool:
 			current_realm = "ending"
 			var scene = ResourceLoader.load(_level_sequence[i].scene)
 			if scene:
-				GameManager.load_scene(scene)
+				_game_manager.load_scene(scene)
 				game_ended.emit(ending)
 				return true
 	return false
 
 func end_game() -> void:
 	_end_game()
-

@@ -25,14 +25,17 @@ var _gloss_label: Label = null
 var _choices_container: VBoxContainer = null
 var _visible: bool = false
 
+var _dialogue_manager: DialogueManager
+
 func _ready() -> void:
 	_build_ui()
 	_visible = false
-	_panel.visible = false
+	_panel.visible = False
 
-	DialogueManager.node_changed.connect(_on_node_changed)
-	DialogueManager.choices_available.connect(_on_choices_available)
-	DialogueManager.dialogue_ended.connect(_on_dialogue_ended)
+	_dialogue_manager = get_node("/root/DialogueManager")
+	_dialogue_manager.node_changed.connect(_on_node_changed)
+	_dialogue_manager.choices_available.connect(_on_choices_available)
+	_dialogue_manager.dialogue_ended.connect(_on_dialogue_ended)
 
 func _build_ui() -> void:
 	# Main panel
@@ -139,11 +142,11 @@ func _on_choices_available(choices: Array) -> void:
 
 func _on_choice_selected(choice: DialogueChoice) -> void:
 	_choices_container.visible = false
-	var node = DialogueManager.get_current_node()
+	var node = _dialogue_manager.get_current_node()
 	if node:
 		for i in range(node.choices.size()):
 			if node.choices[i] == choice:
-				DialogueManager.select_choice(i)
+				_dialogue_manager.select_choice(i)
 				break
 
 func _on_dialogue_ended(_scene_id: String) -> void:
@@ -155,5 +158,4 @@ func _process(_delta: float) -> void:
 	if _visible and Input.is_action_just_pressed("ui_accept"):
 		if _choices_container.visible:
 			return  # wait for choice
-		DialogueManager.advance()
-
+		_dialogue_manager.advance()

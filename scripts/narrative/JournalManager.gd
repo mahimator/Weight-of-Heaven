@@ -14,8 +14,11 @@ signal discovery_updated(discovery_id: String)
 
 var _discoveries: Dictionary = {}
 
+var _save_manager: SaveManager
+
 func _ready() -> void:
-	var saved = SaveManager.save_data.get("discoveries", {})
+	_save_manager = get_node("/root/SaveManager")
+	var saved = _save_manager.save_data.get("discoveries", {})
 	if typeof(saved) == TYPE_DICTIONARY:
 		_discoveries = saved.duplicate()
 
@@ -60,5 +63,5 @@ func mark_reviewed(discovery_id: String) -> void:
 		discovery_updated.emit(discovery_id)
 
 func _save() -> void:
-	SaveManager.save_data["discoveries"] = _discoveries.duplicate()
-
+	_save_manager.save_data["discoveries"] = _discoveries.duplicate()
+	_save_manager.save_game()

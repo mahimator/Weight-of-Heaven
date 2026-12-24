@@ -20,12 +20,16 @@ var _pressed: bool = false
 var _original_position: Vector3
 var _mesh: MeshInstance3D
 
+var _puzzle_manager: PuzzleManager
+
 func _ready() -> void:
 	_original_position = global_position
 	_mesh = get_node_or_null("Mesh")
 
+	_puzzle_manager = get_node("/root/PuzzleManager")
+
 	if puzzle_id != "" and component_id != "":
-		PuzzleManager.set_component_state(puzzle_id, component_id, false)
+		_puzzle_manager.set_component_state(puzzle_id, component_id, false)
 
 func _process(_delta: float) -> void:
 	var satisfy = false
@@ -49,13 +53,13 @@ func _press() -> void:
 	_pressed = true
 	if _mesh:
 		_mesh.global_position = _original_position - Vector3(0, depression_distance, 0)
-	PuzzleManager.set_component_state(puzzle_id, component_id, true)
+	_puzzle_manager.set_component_state(puzzle_id, component_id, true)
 
 func _release() -> void:
 	_pressed = false
 	if _mesh:
 		_mesh.global_position = _original_position
-	PuzzleManager.set_component_state(puzzle_id, component_id, false)
+	_puzzle_manager.set_component_state(puzzle_id, component_id, false)
 
 func is_pressed() -> bool:
 	return _pressed
@@ -66,5 +70,4 @@ func reset() -> void:
 	if _mesh:
 		_mesh.global_position = _original_position
 	if puzzle_id != "" and component_id != "":
-		PuzzleManager.set_component_state(puzzle_id, component_id, false)
-
+		_puzzle_manager.set_component_state(puzzle_id, component_id, false)

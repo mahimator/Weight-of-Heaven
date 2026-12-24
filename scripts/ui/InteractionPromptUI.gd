@@ -15,6 +15,8 @@ class_name InteractionPromptUI
 var _label: Label = null
 var _visible: bool = false
 
+var _event_bus: EventBus
+
 func _ready() -> void:
 	_label = Label.new()
 	_label.anchor_left = 0.0
@@ -37,8 +39,9 @@ func _ready() -> void:
 	add_child(_label)
 	_label.visible = false
 
-	EventBus.interaction_available.connect(_on_available)
-	EventBus.interaction_unavailable.connect(_on_unavailable)
+	_event_bus = get_node("/root/EventBus")
+	_event_bus.interaction_available.connect(_on_available)
+	_event_bus.interaction_unavailable.connect(_on_unavailable)
 
 func _on_available(interactable: Interactable) -> void:
 	var text = interactable.get_display_name()
@@ -51,4 +54,3 @@ func _on_available(interactable: Interactable) -> void:
 func _on_unavailable(_interactable: Interactable) -> void:
 	_label.visible = false
 	_visible = false
-

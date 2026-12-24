@@ -16,20 +16,26 @@ var _original_position: Vector3
 var _target_position: Vector3
 var _is_open: bool = false
 
+var _puzzle_manager: PuzzleManager
+var _event_bus: EventBus
+
 func _ready() -> void:
 	_original_position = global_position
 	_target_position = _original_position + axis.normalized() * open_distance
 
-	PuzzleManager.puzzle_completed.connect(_on_puzzle_completed)
-	PuzzleManager.puzzle_reset.connect(_on_puzzle_reset)
+	_puzzle_manager = get_node("/root/PuzzleManager")
+	_event_bus = get_node("/root/EventBus")
 
-	if PuzzleManager.is_complete(puzzle_id):
+	_puzzle_manager.puzzle_completed.connect(_on_puzzle_completed)
+	_puzzle_manager.puzzle_reset.connect(_on_puzzle_reset)
+
+	if _puzzle_manager.is_complete(puzzle_id):
 		_is_open = true
 
 func _on_puzzle_completed(completed_id: String) -> void:
 	if completed_id == puzzle_id:
 		_is_open = true
-		EventBus.state_changed.emit(puzzle_id + "_door", "open")
+		_event_bus.state_changed.emit(puzzle_id + "_door", "open")
 
 func _on_puzzle_reset(reset_id: String) -> void:
 	if reset_id == puzzle_id:
@@ -42,4 +48,3 @@ func _process(delta: float) -> void:
 	else:
 		target = _original_position
 	global_position = global_position.lerp(target, open_speed * delta)
-

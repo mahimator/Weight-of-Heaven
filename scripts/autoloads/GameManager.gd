@@ -20,18 +20,23 @@ var current_player: Node = null
 var current_scene_path: String = ""
 var is_transitioning: bool = false
 
+var _event_bus: EventBus
+var _save_manager: SaveManager
+
 func _ready() -> void:
 	# Wire up core system signals
-	EventBus.save_requested.connect(_on_save_requested)
-	EventBus.load_requested.connect(_on_load_requested)
+	_event_bus = get_node("/root/EventBus")
+	_save_manager = get_node("/root/SaveManager")
+	_event_bus.save_requested.connect(_on_save_requested)
+	_event_bus.load_requested.connect(_on_load_requested)
 	if start_scene:
 		load_scene(start_scene)
 
 func _on_save_requested() -> void:
-	SaveManager.save_game()
+	_save_manager.save_game()
 
 func _on_load_requested(slot: String = "") -> void:
-	SaveManager.load_game(slot)
+	_save_manager.load_game(slot)
 
 func load_scene(scene: PackedScene, player_start_transform: Transform3D = Transform3D.IDENTITY) -> void:
 	if is_transitioning:
@@ -61,7 +66,7 @@ func load_scene(scene: PackedScene, player_start_transform: Transform3D = Transf
 				current_player.global_transform = spawn.global_transform
 
 	is_transitioning = false
-	EventBus.scene_loaded.emit(current_scene_path)
+	_event_bus.scene_loaded.emit(current_scene_path)
 
 func reload_scene() -> void:
 	var scene = ResourceLoader.load(current_scene_path)
@@ -70,4 +75,3 @@ func reload_scene() -> void:
 
 func get_player() -> Node:
 	return current_player
-

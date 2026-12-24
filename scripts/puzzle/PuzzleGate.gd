@@ -17,15 +17,19 @@ class_name PuzzleGate
 
 var _checked: bool = false
 
+var _puzzle_manager: PuzzleManager
+
+func _ready() -> void:
+	_puzzle_manager = get_node("/root/PuzzleManager")
+
 func _process(_delta: float) -> void:
 	if _checked:
 		return
 	if _all_pressed():
-		PuzzleManager.complete_puzzle(puzzle_id)
+		_puzzle_manager.complete_puzzle(puzzle_id)
 		_checked = true
 
 func _all_pressed() -> bool:
 	if not plate_a or not plate_b or not plate_c:
 		return false
 	return plate_a.is_pressed() and plate_b.is_pressed() and plate_c.is_pressed()
-

@@ -23,25 +23,31 @@ var _ray_direction: Node3D
 
 var _candidates: Array = []
 
+var _event_bus: EventBus
+
 func _ready() -> void:
 	_proximity_area = get_node_or_null("ProximityArea")
 	_ray_from = get_node_or_null("..")
-	_ray_direction = get_node_or_null("..")
+	_ray_direction = get_node_or_null("../CameraPivot/Camera3D")
+	if not _ray_direction:
+		_ray_direction = _ray_from  # fall back to the player if no camera
 
 	if _proximity_area:
 		_proximity_area.body_entered.connect(_on_body_entered)
 		_proximity_area.body_exited.connect(_on_body_exited)
+
+	_event_bus = get_node("/root/EventBus")
 
 func _process(_delta: float) -> void:
 	var candidate = _pick_best_candidate()
 	if candidate != _current_candidate:
 		if _current_candidate:
 			_current_candidate._on_availability_changed(false)
-			EventBus.interaction_unavailable.emit(_current_candidate)
+			_event_bus.interaction_unavailable.emit(_current_candidate)
 		_current_candidate = candidate
 		if candidate:
 			candidate._on_availability_changed(true)
-			EventBus.interaction_available.emit(candidate)
+			_event_bus.interaction_available.emit(candidate)
 
 func _pick_best_candidate():
 	var best = null
@@ -66,9 +72,11 @@ func _pick_best_candidate():
 func _raycast_interactable():
 	if not _ray_from:
 		return null
-	var space = get_world_3d().direct_space_state
+	var space = get_viewport().get_world_3d().direct_space_state
 	var from = _ray_from.global_position
-	var to = from + (_ray_direction.global_transform.basis.z * ray_length)
+	# Godot's local -Z is forward; cast from the camera/player looking forward.
+	var dir = -_ray_direction.global_transform.basis.z
+	var to = from + (dir * ray_length)
 	var query = PhysicsRayQueryParameters3D.create(from, to)
 	query.collision_mask = ray_collision_mask
 	var result = space.intersect_ray(query)
@@ -91,7 +99,7 @@ func _find_interactable(node: Node):
 func _has_line_of_sight(target: Interactable) -> bool:
 	if not _ray_from:
 		return true
-	var space = get_world_3d().direct_space_state
+	var space = get_viewport().get_world_3d().direct_space_state
 	var from = _ray_from.global_position
 	var to = target.global_position
 	var query = PhysicsRayQueryParameters3D.create(from, to)
@@ -114,7 +122,6 @@ func get_current_candidate():
 func interact_with_current() -> bool:
 	if _current_candidate:
 		var id = _current_candidate.get_interaction_id()
-		EventBus.interaction_started.emit(id)
+		_event_bus.interaction_started.emit(id)
 		return _current_candidate.interact()
 	return false
-

@@ -9,6 +9,9 @@ class_name MenuScript
 @onready var _btn_load_game: Button = get_node("BtnLoadGame")
 @onready var _btn_settings: Button = get_node("BtnSettings")
 @onready var _btn_quit: Button = get_node("BtnQuit")
+@onready var _save_manager: SaveManager = get_node("/root/SaveManager")
+@onready var _game_flow_manager: GameFlowManager = get_node("/root/GameFlowManager")
+@onready var _game_manager: GameManager = get_node("/root/GameManager")
 
 func _ready() -> void:
 	_btn_new_game.pressed.connect(_on_new_game)
@@ -17,27 +20,27 @@ func _ready() -> void:
 	_btn_quit.pressed.connect(_on_quit)
 
 	# Disable load if no save exists
-	if not SaveManager.has_save():
+	if not _save_manager.has_save():
 		_btn_load_game.disabled = true
 
 func _on_new_game() -> void:
 	# Start fresh - clear any existing save and start at PRO-01
-	SaveManager.clear_save()
-	GameFlowManager.load_level_by_id("PRO-01")
+	_save_manager.clear_save()
+	_game_flow_manager.load_level_by_id("PRO-01")
 
 func _on_load_game() -> void:
-	if SaveManager.has_save():
-		SaveManager.load_game()
+	if _save_manager.has_save():
+		_save_manager.load_game()
 		# Resume at saved level
-		var realm = SaveManager.get_narrative_flag("current_realm", "")
-		var index = int(SaveManager.get_narrative_flag("current_level_index", "-1"))
+		var realm = _save_manager.get_narrative_flag("current_realm", "")
+		var index = int(_save_manager.get_narrative_flag("current_level_index", "-1"))
 		if index >= 0:
-			GameFlowManager.current_level_index = index
-			GameFlowManager.current_realm = realm
-			var level = GameFlowManager.get_current_level()
+			_game_flow_manager.current_level_index = index
+			_game_flow_manager.current_realm = realm
+			var level = _game_flow_manager.get_current_level()
 			var scene = ResourceLoader.load(level.scene)
 			if scene:
-				GameManager.load_scene(scene)
+				_game_manager.load_scene(scene)
 
 func _on_settings() -> void:
 	# Settings would open a settings panel
@@ -45,4 +48,3 @@ func _on_settings() -> void:
 
 func _on_quit() -> void:
 	get_tree().quit()
-

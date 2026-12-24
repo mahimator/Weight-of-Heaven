@@ -14,7 +14,11 @@ class_name NPCInteraction
 var _player_in_range: bool = false
 var _interactable: Interactable
 
+var _dialogue_manager: DialogueManager
+
 func _ready() -> void:
+	_dialogue_manager = get_node("/root/DialogueManager")
+
 	# Create an Interactable proxy so the detection system finds us
 	var proxy = Interactable.new()
 	proxy.interaction_id = "npc_%s" % dialogue_scene_id
@@ -40,7 +44,6 @@ func interact() -> bool:
 	if not _player_in_range:
 		return false
 	if dialogue_scene_id != "":
-		DialogueManager.start_scene(dialogue_scene_id)
+		_dialogue_manager.start_scene(dialogue_scene_id)
 		return true
 	return false
-

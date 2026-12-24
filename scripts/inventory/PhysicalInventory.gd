@@ -19,11 +19,16 @@ var _original_parent: Node = null
 var _original_transform: Transform3D
 var _attach_marker: Node3D = null
 
+var _event_bus: EventBus
+var _save_manager: SaveManager
+
 func _ready() -> void:
 	if hand_node_path != NodePath(""):
 		var node = get_node_or_null(hand_node_path)
 		if node is Node3D:
 			_attach_marker = node
+	_event_bus = get_node("/root/EventBus")
+	_save_manager = get_node("/root/SaveManager")
 
 func pick_up(obj: PhysicalObject) -> bool:
 	if _carried_object:
@@ -47,7 +52,7 @@ func pick_up(obj: PhysicalObject) -> bool:
 			obj.global_position = owner.global_position
 
 	_carried_object = obj
-	EventBus.player_pickup.emit(obj.get_interaction_id())
+	_event_bus.player_pickup.emit(obj.get_interaction_id())
 	obj._set_carried(true)
 	return true
 
@@ -68,11 +73,11 @@ func drop_at(transform: Transform3D = Transform3D.IDENTITY) -> bool:
 	elif scene:
 		scene.add_child(obj)
 
-	EventBus.player_drop.emit(obj.get_interaction_id())
+	_event_bus.player_drop.emit(obj.get_interaction_id())
 	obj._set_carried(false)
 
 	if obj.persist_state and obj.object_id != "":
-		SaveManager.set_object_state(obj.object_id, {
+		_save_manager.set_object_state(obj.object_id, {
 			"position": [obj.global_position.x, obj.global_position.y, obj.global_position.z],
 			"rotation": [obj.global_rotation.x, obj.global_rotation.y, obj.global_rotation.z],
 			"owner": "world"
@@ -105,7 +110,6 @@ func rotate_carried(angle_deg: float) -> void:
 	if not _carried_object or not _attach_marker:
 		return
 	_carried_object.global_rotate_object_local(Vector3.UP, deg_to_rad(angle_deg))
-	EventBus.state_changed.emit(_carried_object.get_interaction_id(), {
+	_event_bus.state_changed.emit(_carried_object.get_interaction_id(), {
 		"rotation_y": _carried_object.global_rotation.y
 	})
-

@@ -22,6 +22,11 @@ var _current_node: DialogueNode = null
 var _node_index: int = -1
 var _is_active: bool = false
 
+var _narrative_flags: NarrativeFlags
+
+func _ready() -> void:
+	_narrative_flags = get_node("/root/NarrativeFlags")
+
 ## Start a dialogue scene by scene ID. Returns false if not found or
 ## the scene's condition is not met.
 func start_scene(scene_id: String) -> bool:
@@ -54,7 +59,7 @@ func select_choice(choice_index: int) -> bool:
 	var choice = choices[choice_index]
 
 	# Check choice condition
-	if choice.condition != "" and not NarrativeFlags.is_set(choice.condition):
+	if choice.condition != "" and not _narrative_flags.is_set(choice.condition):
 		return false
 
 	# Apply choice effects
@@ -103,7 +108,7 @@ func _advance() -> bool:
 	while _node_index < _current_scene.nodes.size():
 		var node = _current_scene.nodes[_node_index]
 		if node is DialogueNode:
-			if node.condition != "" and not NarrativeFlags.is_set(node.condition):
+			if node.condition != "" and not _narrative_flags.is_set(node.condition):
 				_node_index += 1
 				continue
 			# Apply node effects
@@ -119,7 +124,7 @@ func _advance() -> bool:
 	if _current_node != null and _current_node.choices.size() > 0:
 		var valid_choices: Array = []
 		for c in _current_node.choices:
-			if c.condition == "" or NarrativeFlags.is_set(c.condition):
+			if c.condition == "" or _narrative_flags.is_set(c.condition):
 				valid_choices.append(c)
 		if valid_choices.size() > 0:
 			choices_available.emit(valid_choices)
@@ -139,7 +144,7 @@ func _apply_effects(effects: Dictionary) -> void:
 	if typeof(effects) != TYPE_DICTIONARY:
 		return
 	for key in effects:
-		NarrativeFlags.set_flag(key, effects[key])
+		_narrative_flags.set_flag(key, effects[key])
 
 func _end_dialogue() -> void:
 	if _current_scene != null:
@@ -148,4 +153,3 @@ func _end_dialogue() -> void:
 	_current_node = null
 	_node_index = -1
 	_is_active = false
-

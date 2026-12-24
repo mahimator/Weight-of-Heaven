@@ -46,6 +46,9 @@ class_name CameraDirector
 @export_group("References")
 @export var camera_path: NodePath = NodePath("Camera3D")
 
+var _event_bus: EventBus
+var _game_manager: GameManager
+
 # --- Internal ---
 var _active_profile_name: String = "exploration"
 var _active_profile: Dictionary = {}
@@ -66,6 +69,8 @@ func _ready() -> void:
 	_camera_node = get_node_or_null(camera_path)
 	if not _camera_node:
 		push_error("CameraDirector: Camera3D not found at %s" % camera_path)
+	_event_bus = get_node("/root/EventBus")
+	_game_manager = get_node("/root/GameManager")
 	_apply_profile("exploration", true, -1.0)
 
 ## Request a camera profile. Higher priority wins. Returns a cookie to cancel.
@@ -166,7 +171,7 @@ func _apply_request_stack() -> void:
 	_active_profile_name = profile_name
 	_target_node = top["target"]
 
-	EventBus.camera_profile_requested.emit(profile_name, top["priority"], top["transition"])
+	_event_bus.camera_profile_requested.emit(profile_name, top["priority"], top["transition"])
 
 func _apply_profile(name: String, immediate: bool = false, duration: float = -1.0) -> void:
 	var profile = _get_profile_dict(name)
@@ -206,7 +211,7 @@ func _get_profile_dict(name: String) -> Dictionary:
 func _resolve_target() -> Node3D:
 	if _target_node:
 		return _target_node
-	var player = GameManager.get_player()
+	var player = _game_manager.get_player()
 	if player:
 		return player
 	# Fallback: find a player node directly in the scene (for MVP greybox).
@@ -252,7 +257,7 @@ func _update_camera() -> void:
 func _camera_collision_correction(desired: Vector3, look_at: Vector3) -> void:
 	if not _camera_node:
 		return
-	var space = get_world_3d().direct_space_state
+	var space = get_viewport().get_world_3d().direct_space_state
 	var from = look_at
 	var to = desired
 	var query = PhysicsRayQueryParameters3D.create(from, to)
@@ -274,4 +279,3 @@ func _look_at_target(target: Node3D) -> void:
 
 func _ease(t: float) -> float:
 	return t * t * (3.0 - 2.0 * t)
-

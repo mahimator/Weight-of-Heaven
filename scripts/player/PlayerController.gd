@@ -39,6 +39,7 @@ class_name PlayerController
 @export var camera_pivot: Node3D  # the camera's pivot / root; used for camera-relative input
 
 @onready var _interaction_detector: InteractionDetector = get_node_or_null("InteractionDetector")
+@onready var _event_bus: EventBus = get_node("/root/EventBus")
 
 # --- Internal state ---
 var is_grounded: bool = false
@@ -63,21 +64,21 @@ func _input(event: InputEvent) -> void:
 			if Input.is_action_just_pressed(action_crouch):
 				_toggle_crouch()
 
-	_input_vector = Vector2(
-		Input.get_action_strength(action_move_right) - Input.get_action_strength(action_move_left),
-		Input.get_action_strength(action_move_back) - Input.get_action_strength(action_move_forward)
-	)
-	_input_vector = _input_vector.clamp(Vector2(-1, -1), Vector2(1, 1))
-	is_running = Input.is_action_pressed(action_run)
-
 	if Input.is_action_just_pressed(action_interact):
 		if _interaction_detector:
 			_interaction_detector.interact_with_current()
 
 func _physics_process(delta: float) -> void:
+	_read_input()
+
 	is_grounded = is_on_floor()
-	var target_velocity = _calculate_target_velocity(delta)
-	velocity = velocity.lerp(target_velocity, acceleration * delta)
+	var target_velocity = _calculate_target_velocity()
+
+	# Frame-rate-independent acceleration / deceleration.
+	var accel = acceleration
+	if target_velocity == Vector3.ZERO:
+		accel = deceleration
+	velocity = velocity.move_toward(target_velocity, accel * delta)
 
 	if not is_grounded:
 		velocity.y += gravity * delta
@@ -92,9 +93,17 @@ func _physics_process(delta: float) -> void:
 	move_and_slide()
 	current_speed = velocity.length()
 
-	EventBus.player_moved.emit(global_position)
+	_event_bus.player_moved.emit(global_position)
 
-func _calculate_target_velocity(delta: float) -> Vector3:
+func _read_input() -> void:
+	_input_vector = Vector2(
+		Input.get_action_strength(action_move_right) - Input.get_action_strength(action_move_left),
+		Input.get_action_strength(action_move_back) - Input.get_action_strength(action_move_forward)
+	)
+	_input_vector = _input_vector.clamp(Vector2(-1, -1), Vector2(1, 1))
+	is_running = Input.is_action_pressed(action_run)
+
+func _calculate_target_velocity() -> Vector3:
 	var forward: float = _input_vector.y
 	var right: float = _input_vector.x
 	var wish_dir: Vector3 = Vector3.ZERO
@@ -119,7 +128,7 @@ func _calculate_target_velocity(delta: float) -> Vector3:
 		speed = walk_speed
 
 	if wish_dir.length() < 0.01:
-		return velocity.slide(Vector3.UP).lerp(Vector3.ZERO, deceleration * delta)
+		return Vector3.ZERO
 
 	var target = wish_dir * speed
 
@@ -143,4 +152,3 @@ func _toggle_crouch() -> void:
 func interact() -> void:
 	if _interaction_detector:
 		_interaction_detector.interact_with_current()
-
