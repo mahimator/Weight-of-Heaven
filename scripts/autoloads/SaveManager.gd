@@ -155,8 +155,8 @@ func _apply_state(data: Dictionary) -> void:
 
 	for key in ["world_state", "puzzles", "narrative_flags", "discoveries", "objects", "guides", "ending_state"]:
 		var sub = _get_dict(data, key)
-		for entry in sub:
-			EventBus.state_changed.emit(entry.key, entry.value)
+		for entry_key in sub:
+			EventBus.state_changed.emit(String(entry_key), sub[entry_key])
 
 ## ---- Migration ----
 
@@ -224,4 +224,3 @@ func set_guide_data(guide_id: String, name: String, portrait_path: String = "") 
 
 func get_guide_data(guide_id: String) -> Dictionary:
 	return _get_dict(save_data, "guides").get(guide_id, {})
-
