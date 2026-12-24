@@ -57,7 +57,7 @@ func try_snap_to_placement() -> bool:
 		return true
 	return false
 
-func _get_inventory() -> PhysicalInventory:
+func _get_inventory() -> Variant:
 	var player = GameManager.get_player()
 	if player:
 		return player.get_node_or_null("PhysicalInventory")
