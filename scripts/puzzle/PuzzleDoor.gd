@@ -16,9 +16,15 @@ var _is_open: bool = false
 func _ready() -> void:
 	_closed_position = global_position
 	_open_position = _closed_position + axis.normalized() * open_distance
-	PuzzleManager.puzzle_completed.connect(_on_puzzle_completed)
-	PuzzleManager.puzzle_reset.connect(_on_puzzle_reset)
+	EventBus.puzzle_completed.connect(_on_puzzle_completed)
+	EventBus.puzzle_reset.connect(_on_puzzle_reset)
 	_is_open = PuzzleManager.is_complete(puzzle_id)
+
+func _exit_tree() -> void:
+	if EventBus.puzzle_completed.is_connected(_on_puzzle_completed):
+		EventBus.puzzle_completed.disconnect(_on_puzzle_completed)
+	if EventBus.puzzle_reset.is_connected(_on_puzzle_reset):
+		EventBus.puzzle_reset.disconnect(_on_puzzle_reset)
 
 func _on_puzzle_completed(completed_id: String) -> void:
 	if completed_id == puzzle_id:
